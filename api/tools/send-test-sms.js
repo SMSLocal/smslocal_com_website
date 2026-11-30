@@ -24,7 +24,15 @@ const HOUR = 60 * 60 * 1000
 // to text a stranger repeatedly from different networks.
 const LIMITS = { perIp: 3, perNumber: 2, perHour: 300 }
 
+const isConfigured = () => Boolean(process.env.SMSLOCAL_TOKEN && process.env.TURNSTILE_SECRET_KEY)
+
 export default async function handler(req, res) {
+  // The page asks this on load, so visitors aren't asked for their details when
+  // the tool can't send. It only says yes or no, never which setting is missing.
+  if (req.method === 'GET') {
+    res.setHeader('Cache-Control', 'no-store')
+    return res.status(200).json({ ok: true, available: isConfigured() })
+  }
   if (req.method !== 'POST') return methodNotAllowed(res)
 
   const { tool, name, email, country, number, token } = req.body ?? {}
@@ -42,7 +50,7 @@ export default async function handler(req, res) {
   const type = phone.getType()
   if (type && type !== 'MOBILE' && type !== 'FIXED_LINE_OR_MOBILE') return fail(400, 'not_mobile')
 
-  if (!process.env.SMSLOCAL_TOKEN || !process.env.TURNSTILE_SECRET_KEY) {
+  if (!isConfigured()) {
     console.error('send-test-sms: SMSLOCAL_TOKEN or TURNSTILE_SECRET_KEY is not set')
     return fail(503, 'unavailable')
   }

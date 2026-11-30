@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import PhoneCountrySelect from '../PhoneCountrySelect.jsx'
 import { DIAL_CODES } from '../../data/dialCodes.js'
 import Turnstile from './Turnstile.jsx'
@@ -38,6 +38,24 @@ export default function SmsTestForm({ tool }) {
   const [captchaKey, setCaptchaKey] = useState(0)
   const [status, setStatus] = useState('idle') // idle | sending | sent | error
   const [code, setCode] = useState('')
+  const [offline, setOffline] = useState(false)
+
+  // Say so up front when sending is switched off. If this check itself fails,
+  // the form stays usable and reports any error when sending.
+  useEffect(() => {
+    let live = true
+    fetch('/api/tools/send-test-sms/')
+      .then((res) => res.json())
+      .then((data) => {
+        if (!live || data.available !== false) return
+        setOffline(true)
+        track('test_sms_unavailable_shown', { tool })
+      })
+      .catch(() => {})
+    return () => {
+      live = false
+    }
+  }, [tool])
 
   const dial = DIAL_CODES.find((c) => c.code === country)?.dial || ''
   // A number typed with its own +country code wins over the picker, same as
@@ -101,7 +119,7 @@ export default function SmsTestForm({ tool }) {
 
   return (
     <div className="tool-card">
-      <div className="tool-card-head">
+      <div className="tool-card-head" hidden={offline}>
         {/* Whole sentences, one per step, so each translates as a unit. */}
         {Array.from({ length: total }, (_, i) => (
           <span key={i} className="tool-step-count" hidden={shownStep !== i + 1}>
@@ -113,8 +131,13 @@ export default function SmsTestForm({ tool }) {
         </div>
       </div>
 
+      <div className="tool-step" hidden={!offline} role="status">
+        <p className="tool-error">{MESSAGES.unavailable}</p>
+        <ToolTrialCta variant="sms" />
+      </div>
+
       {withDetails && (
-        <form className="tool-step" hidden={step !== 1 || status === 'sent'} onSubmit={nextFromDetails}>
+        <form className="tool-step" hidden={offline || step !== 1 || status === 'sent'} onSubmit={nextFromDetails}>
           <h3 className="tool-step-title">Your details</h3>
           <div className="contact-field">
             <label htmlFor={`${tool}-name`}>Full name</label>
@@ -146,7 +169,7 @@ export default function SmsTestForm({ tool }) {
         </form>
       )}
 
-      <form className="tool-step" hidden={step !== 2 || status === 'sent'} onSubmit={nextFromNumber}>
+      <form className="tool-step" hidden={offline || step !== 2 || status === 'sent'} onSubmit={nextFromNumber}>
         <h3 className="tool-step-title">{withDetails ? 'Your mobile number' : 'Text my phone'}</h3>
         {!withDetails && (
           <p className="tool-step-sub">Enter your mobile number to receive a test message from SMSLocal.</p>
@@ -176,7 +199,7 @@ export default function SmsTestForm({ tool }) {
         </div>
       </form>
 
-      <div className="tool-step" hidden={step !== 3 || status === 'sent'}>
+      <div className="tool-step" hidden={offline || step !== 3 || status === 'sent'}>
         <h3 className="tool-step-title">Send your test message</h3>
         <dl className="tool-summary">
           {withDetails && (
