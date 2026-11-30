@@ -28,6 +28,17 @@
   },
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "smslocal-com-website.vercel.app"
+        }
+      ],
+      "destination": "https://www.smslocal.com/:path",
+      "permanent": true
+    },
+    {
       "source": "/zh-CN/tools/send-text/",
       "destination": "/zh/tools/send-text/",
       "permanent": true
