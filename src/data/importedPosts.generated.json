@@ -5356,23 +5356,7 @@
    {
     "type": "p",
     "rich": [
-     "Breaking the barriers of traditional ",
-     {
-      "a": "/blog/how-recognize-and-report-spam-text-messages/",
-      "x": false,
-      "c": [
-       "text messaging"
-      ]
-     },
-     ", free mass text messaging has revolutionized the way we communicate. With cost-effective solutions, users can now ",
-     {
-      "a": "/blog/the-art-of-sending-long-text-messages-crafting-masterpieces/",
-      "x": false,
-      "c": [
-       "send unlimited text messages"
-      ]
-     },
-     " without incurring additional charges. This innovation has opened up new opportunities for individuals and businesses alike to connect with their target audience in a more efficient and affordable manner."
+     "Web-based messaging tools let you send one text to many people from your computer. Free options usually have limits, so check them before you start."
     ]
    },
    {
@@ -5426,13 +5410,7 @@
    {
     "type": "p",
     "rich": [
-     "• ",
-     {
-      "b": [
-       "Track opens and clicks."
-      ]
-     },
-     " Some mass texting services provide analytics that allow you to see who opened your message and which links were clicked. This kind of data can help you create even more effective messages in the future."
+     "• Track delivery and clicks. Some mass texting services provide delivery reports and show which links were clicked. This data can help you improve your next message."
     ]
    },
    {
@@ -5492,21 +5470,13 @@
    {
     "type": "p",
     "rich": [
-     "There are a few good options for free SMS messaging services. We recommend a reputable service like Smslocal, Plivo, or Nexmo. These services provide APIs to send SMS messages from your computer."
+     "Several services let you send SMS from a web browser or an API. Compare their current prices, sending limits and terms before you sign up."
     ]
    },
    {
     "type": "p",
     "rich": [
-     "Once you sign up for an account, you’ll get access to an SMS messaging API and a phone number (or multiple numbers) to use as the ",
-     {
-      "a": "/resources/insights/how-and-when-do-i-need-to-register-a-sender-id/",
-      "x": false,
-      "c": [
-       "sender ID"
-      ]
-     },
-     " for your text messages. The messaging is free for small volumes, so you can get started without paying a dime."
+     "Once you sign up, you may get access to an SMS API and a phone number or sender ID for your messages. Check the service’s pricing page to see what is free."
     ]
    },
    {
@@ -5535,18 +5505,6 @@
       ]
      },
      ", Python, Ruby, and Node.js to help get your SMS messaging up and running."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "While these services provide free SMS messaging for low volumes, if you need to send a high volume of texts, you’ll need to pay for a subscription plan. Pricing varies but often starts around $30 to $50 per month for several thousand messages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For most people just getting started, the free options should work great. Give one of these SMS services a try and you’ll be sending mass texts in no time!"
     ]
    },
    {
@@ -5721,102 +5679,6 @@
     "alt": "2-7-1-1 (1)",
     "width": 1536,
     "height": 719
-   },
-   {
-    "type": "h2",
-    "text": "Free Bulk SMS Providers: The Best Options for Businesses and Individuals",
-    "anchor": "Free_Bulk_SMS_Providers_The_Best_Options_for_Businesses_and_Individuals"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "When it comes to sending mass text messages for free, you have several good options to choose from. Here are some of the top free SMS providers:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "SmsLocal",
-    "anchor": "SmsLocal"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMSLocal offers ",
-     {
-      "a": "/products/channels/sms-broadcasting/",
-      "x": false,
-      "c": [
-       "bulk SMS"
-      ]
-     },
-     " for sending messages from your computer. To try it, ",
-     {
-      "a": "/signup/",
-      "x": false,
-      "c": [
-       "create a free account"
-      ]
-     },
-     " and follow the on-screen steps. Check the ",
-     {
-      "a": "/pricing/",
-      "x": false,
-      "c": [
-       "pricing page"
-      ]
-     },
-     " for current rates."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "EZ Texting",
-    "anchor": "EZ_Texting"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "EZ Texting allows you to send up to 1,000 texts per month at no cost. It’s easy to use, with a simple interface to upload contact lists and customize your messages. EZ Texting is a popular choice for small businesses, churches, schools, and clubs."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Textedly",
-    "anchor": "Textedly"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Textedly is a free SMS service that provides 2,500 messages per month. It has useful features for managing contacts and scheduling messages to be sent at a later date. Textedly also has paid plans with more advanced tools for drip campaigns, surveys, and two-way messaging."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Trumpia",
-    "anchor": "Trumpia"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Trumpia has both free and paid SMS plans for businesses and individuals. With the free plan, you can send 500 texts per month within the U.S. and Canada. Trumpia is known for fast delivery of SMS messages and an easy-to-use interface. They also offer tools to track opens and clicks to see how your messages are being received."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Twilio",
-    "anchor": "Twilio"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Twilio is a popular communications API platform that includes SMS messaging. They offer a free trial with 1,000 messages per month to get started. Twilio is a robust, enterprise-level solution, so the learning curve may be steeper compared to other free SMS providers. However, Twilio is a trusted, reputable company used by major tech companies worldwide."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In summary, you have several excellent free SMS providers to choose from, depending on your specific needs. Compare each option based on the number of free messages offered, available features, ease of use, and potential to scale up to a paid plan as your messaging needs increase. With the right provider, you’ll be sending mass SMS messages in no time."
-    ]
    },
    {
     "type": "h2",
@@ -6163,366 +6025,13 @@
    {
     "type": "p",
     "rich": [
-     "So there you have it, sending mass ",
-     {
-      "a": "/blog/sending-text-message-from-computer/",
-      "x": false,
-      "c": [
-       "text messages for free from your computer"
-      ]
-     },
-     " is easier than you thought. With free web-based tools like TextIt and ClickSend, you can quickly create and send text blasts to your customers, friends, or anyone else."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Whether you have a small business and want to send promotions or you just need an easy way to message a group for your sports team or club, these services make it simple. Stop wasting time sending individual texts or paying for expensive ",
-     {
-      "a": "/blog/texting-app/",
-      "x": false,
-      "c": [
-       "texting apps"
-      ]
-     },
-     "."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Take advantage of these free options and get your messages out to the masses in just a few clicks. Your recipients will appreciate the convenience and you’ll love how much time it saves. Give one of these free text messaging services a try today!"
+     "Sending mass text messages from your computer is simple with a web-based SMS service. Compare current prices and limits before you choose one."
     ]
    },
    {
     "type": "p",
     "rich": [
      "Sending mass text messages from your computer is easy and affordable if you use a reputable free service. Be sure to follow all laws and best practices for SMS marketing to get the most out of your mass texting campaigns."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Pro Tip:",
-    "anchor": null
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "b": [
-       "“"
-      ]
-     },
-     " Look for providers that offer integration with other marketing tools to help businesses leverage their existing infrastructure. ",
-     {
-      "b": [
-       "“"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Free Bulk SMS Providers: The Best Options for Businesses and Individuals",
-    "anchor": "Free_Bulk_SMS_Providers_The_Best_Options_for_Businesses_and_Individuals-2"
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "a": "#1_SmsLocal_The_Best_Overall_Bulk_SMS_Provider",
-       "x": false,
-       "c": [
-        "SmsLocal"
-       ]
-      }
-     ],
-     [
-      {
-       "a": "#2_Textedly",
-       "x": false,
-       "c": [
-        "Textedly"
-       ]
-      }
-     ],
-     [
-      "SlickText"
-     ],
-     [
-      "SimpleTexting"
-     ],
-     [
-      "TextMagic"
-     ],
-     [
-      "SimpleTexting"
-     ],
-     [
-      "EZ Texting"
-     ]
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "1. SmsLocal: The Best Overall Bulk SMS Provider",
-    "anchor": "1_SmsLocal_The_Best_Overall_Bulk_SMS_Provider"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SmsLocal is a leading bulk SMS provider that offers a wide range of features and services to help businesses of all sizes reach their target audiences. With smsLocal, you can send automated text messages, track the performance of your campaigns, and shorten text links."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "A multi-faceted marketing tool, Smslocal encompasses not only SMS solutions but also extends support to email, MMS, and voice messaging campaigns, all under one unified platform."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Turning our focus back to SMS marketing, Smslocal is replete with features tailored to help businesses scale. From automated workflows to a range of personalization options, it provides a comprehensive toolkit to meet diverse needs."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Complementing these features, Smslocal has established a commendable customer service system known for its prompt responses. It’s worth noting, however, that Smslocal currently lacks a mobile solution."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Features:",
-    "anchor": "Features"
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "b": [
-        "Mass text messaging:"
-       ]
-      },
-      " Send text messages to large groups of people, both SMS and MMS, with up to 1600 characters per message."
-     ],
-     [
-      {
-       "b": [
-        {
-         "a": "/blog/schedule-text-message-on-iphone/",
-         "x": false,
-         "c": [
-          "Text message scheduling"
-         ]
-        },
-        " and auto-replies:"
-       ]
-      },
-      " Schedule text messages to be sent at a later date and time, or create auto-replies to common questions."
-     ],
-     [
-      {
-       "b": [
-        "Drip campaigns:"
-       ]
-      },
-      " Automate the sending of delayed text messages to subscribers, such as a welcome series or a reminder series."
-     ],
-     [
-      {
-       "b": [
-        "Two-way text messaging:"
-       ]
-      },
-      " Interact with customers in real time through text messaging."
-     ],
-     [
-      {
-       "b": [
-        "Opt-in links and double opt-ins:"
-       ]
-      },
-      " Collect consent from subscribers before sending them text messages."
-     ],
-     [
-      {
-       "b": [
-        "Integrations with Zapier, Facebook, Shopify, etc.:"
-       ]
-      },
-      " Connect your mass text messaging service with other apps to automate your workflows."
-     ],
-     [
-      {
-       "b": [
-        "Free incoming texts:"
-       ]
-      },
-      " Receive free incoming texts from your subscribers."
-     ],
-     [
-      "Automated replies, alerts, and notifications, such as emergencies or appointments"
-     ],
-     [
-      "Global coverage for approximately 1000 mobile networks in 200+ countries"
-     ],
-     [
-      "Two-factor authentication for extra security"
-     ],
-     [
-      "Invalid phone number and carrier identification"
-     ],
-     [
-      "Inbound Multimedia Messaging for optimal interaction with customers"
-     ],
-     [
-      "Click-through tracking and data capture."
-     ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Pricing:",
-    "anchor": "Pricing"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Smslocal pricing varies depending on the volume of messages you need to send, the destination country, and the features you require. Smslocal.com offers a variety of pricing plans to fit your needs, including prepaid credits, monthly subscriptions, and custom packages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Prepaid credits are the most flexible option, as you only pay for the messages you send. The cost per message is typically lower for prepaid credits than for monthly subscriptions. However, you must purchase a minimum amount of credits in advance, and you may not use them all if you do not send a lot of messages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Custom packages are available for businesses that have high volume SMS needs. These packages can be tailored to your specific requirements, and the cost per message is typically lower than for prepaid credits or monthly subscriptions."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In addition to the cost per message, you may also need to pay for additional features, such as delivery reports, blacklist management, and white labeling. Smslocal.com offers a variety of features to choose from, so you can customize your pricing plan to fit your needs."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You can also get a 14-day free trial to try out SmsLocal and see if it is a good fit for your business."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "2. Textedly",
-    "anchor": "2_Textedly"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Textedly is a powerful bulk SMS tool that allows businesses to manage message campaigns and user analytics from its clean web interface. It offers a wide range of features, making it a great choice for businesses of all sizes. Textedly is easy to use, affordable, and offers excellent customer support."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Features:",
-    "anchor": "Features-2"
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "b": [
-        "Mass text messaging:"
-       ]
-      },
-      " Send text messages to large groups of people, both SMS and MMS, with up to 1600 characters per message."
-     ],
-     [
-      {
-       "b": [
-        "Text message scheduling and auto-replies:"
-       ]
-      },
-      " Schedule text messages to be sent at a later date and time, or create auto-replies to common questions."
-     ],
-     [
-      {
-       "b": [
-        "Drip campaigns:"
-       ]
-      },
-      " Automate the sending of delayed text messages to subscribers, such as a welcome series or a reminder series."
-     ],
-     [
-      {
-       "b": [
-        "Two-way text messaging:"
-       ]
-      },
-      " Interact with customers in real time through text messaging."
-     ],
-     [
-      {
-       "b": [
-        "Opt-in links and double opt-ins:"
-       ]
-      },
-      " Collect consent from subscribers before sending them text messages."
-     ],
-     [
-      {
-       "b": [
-        "Integrations with Zapier, Facebook, Shopify, etc.:"
-       ]
-      },
-      " Connect your mass text messaging service with other apps to automate your workflows."
-     ],
-     [
-      {
-       "b": [
-        "Free incoming texts:"
-       ]
-      },
-      " Receive free incoming texts from your subscribers."
-     ],
-     [
-      "Automated replies, alerts, and notifications, such as emergencies or appointments"
-     ],
-     [
-      "Global coverage for approximately 1000 mobile networks in 200+ countries"
-     ],
-     [
-      "Two-factor authentication for extra security"
-     ],
-     [
-      "Invalid phone number and carrier identification"
-     ],
-     [
-      "Inbound Multimedia Messaging for optimal interaction with customers"
-     ],
-     [
-      "Click-through tracking and data capture."
-     ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Pricing:",
-    "anchor": "Pricing-2"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Check Textedly’s website for its current prices and plans."
     ]
    }
   ],
@@ -6542,25 +6051,13 @@
    {
     "q": "How to send mass text messages from computer free or How much does it cost?",
     "rich": [
-     "Using a free web-based mass texting service, the actual sending of mass text messages costs nothing. However, standard text messaging rates may apply to your recipients. You should disclose this in your opt-in message and terms and conditions."
-    ]
-   },
-   {
-    "q": "How fast are mass texts delivered?",
-    "rich": [
-     "Mass texts are delivered nearly instantly. Most are received within 3 seconds of sending. This makes mass texting ideal for time-sensitive communications."
+     "Costs and free limits depend on the service, so check its current pricing page. Recipients may also pay standard messaging rates, which you should mention in your opt-in message and terms."
     ]
    },
    {
     "q": "Can I personalize mass texts?",
     "rich": [
      "Yes, most free mass texting services allow you to personalize your messages using fields like first name, last name, city, etc. This helps to make your mass texts more targeted and relevant to each recipient."
-    ]
-   },
-   {
-    "q": "What’s the best mass texting service?",
-    "rich": [
-     "Some of the top free mass texting services are Smslocal, SlickText, Textedly, and Trumpia. They all offer user-friendly web interfaces, fast delivery, personalization options, opt-in management, and analytics. The best service for you depends on the size of your contact list and specific needs. Compare a few options to determine which is the best fit."
     ]
    }
   ]
@@ -6670,35 +6167,35 @@
    {
     "type": "p",
     "rich": [
-     "There are also other options you may come across. While these methods aren’t as straightforward as the built-in feature, they can still make managing your texts more convenient. Using Shortcuts to Schedule Texts"
+     "There are also other options you may come across. While these methods aren’t as straightforward as the built-in feature, they can still make managing your texts more convenient."
     ]
    },
    {
     "type": "p",
     "rich": [
-     "Shortcuts, available on iOS 12 and later, can help. You can make a shortcut to send texts at a set time. This involves creating a shortcut that writes the message and sets the send time."
+     "The Shortcuts app can also send a message at a set time with a personal automation. A time-of-day automation repeats daily, weekly or monthly, so turn it off or delete it after a one-time message."
     ]
    },
    {
     "type": "ol",
     "items": [
      [
-      "Open the Shortcuts app on your iPhone."
+      "Open the Shortcuts app and tap Automation."
      ],
      [
-      "Tap the “+” icon to create a new shortcut."
+      "Create a new personal automation and choose Time of Day."
      ],
      [
-      "Add the “Send Message” action and set up the message."
+      "Set the time and how often it should repeat."
      ],
      [
-      "Add the “Delay” action to choose when to send it."
+      "Add the “Send Message” action, then enter the recipient and your message."
      ],
      [
-      "Save the shortcut and name it."
+      "By default, your iPhone asks before it runs the automation. Change this setting if you want it to run without asking."
      ],
      [
-      "Run the shortcut to send your text at the set time."
+      "Save the automation."
      ]
     ]
    },
@@ -6726,14 +6223,14 @@
       "Set the reminder for the right time."
      ],
      [
-      "When the reminder goes off, your message will be sent."
+      "When the reminder goes off, open Messages and send the text yourself."
      ]
     ]
    },
    {
     "type": "p",
     "rich": [
-     "These methods aren’t perfect but can help. By using Shortcuts and Reminders, you can schedule your texting. This keeps your messaging organized."
+     "These methods aren’t perfect but can help. Shortcuts is useful for repeating messages, and Reminders prompts you to send a message yourself."
     ]
    },
    {
@@ -6791,82 +6288,6 @@
     "alt": "Can you schedule an iMessage?",
     "width": 1280,
     "height": 720
-   },
-   {
-    "type": "h2",
-    "text": "How can we schedule a text on iPhone using the Shortcuts app",
-    "anchor": "How_can_we_schedule_a_text_on_iPhone_using_the_Shortcuts_app"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If you use an iPhone and want to make messaging easier, the Shortcuts app is a great choice. It lets you schedule texts in advance. This means you can send messages whenever you want, not just when you’re online."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To start scheduling texts on your iPhone with Shortcuts, just follow these steps:"
-    ]
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Open the Shortcuts app on your iPhone."
-     ],
-     [
-      "Tap on the “+” icon to create a new shortcut."
-     ],
-     [
-      "Search for the “Send Message” action and add it to your shortcut."
-     ],
-     [
-      "Configure the message details, including the recipient’s phone number and the text content you want to send."
-     ],
-     [
-      "Tap on the “Delay” action and set the desired send time for your message."
-     ],
-     [
-      "Give your shortcut a descriptive name, such as “Schedule Text Message”."
-     ],
-     [
-      "Save the shortcut and add it to your iPhone’s home screen for quick access."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Now, whenever you want to send a text later, just open the Shortcuts app. Choose your “Schedule Text Message” shortcut. Your message will then be sent at the time you set. This is great for sending reminders or birthday wishes without forgetting."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The Shortcuts app lets you customize your messaging even more. You can make different shortcuts for various messages. Each can have its own send time and content. Try out different settings to find what works best for you."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/schedule-text-message-on-iphone/How-can-we-schedule-a-text-on-iPhone-using-the-Shortcuts-app.webp",
-    "alt": "How can we schedule a text on iPhone using the Shortcuts app",
-    "width": 1280,
-    "height": 720
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Using the Shortcuts app, you can manage your iPhone’s messaging better. Make sure your important",
-     {
-      "a": "/",
-      "x": false,
-      "c": [
-       "texts"
-      ]
-     },
-     " are sent right on time. This tool makes messaging on your iPhone much easier."
-    ]
    },
    {
     "type": "h2",
@@ -6963,119 +6384,6 @@
    },
    {
     "type": "h2",
-    "text": "Apps for Scheduling Non-Recurring Text Messages on iPhone",
-    "anchor": "Apps_for_Scheduling_Non-Recurring_Text_Messages_on_iPhone"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "There are many third-party apps on the App Store for scheduling text messages. These apps are great for sending ",
-     {
-      "a": "https://www.youtube.com/watch?v=sYdiqC1o4tg",
-      "x": true,
-      "c": [
-       "messages"
-      ]
-     },
-     " at specific times or just once. They offer more than what iPhones can do on their own."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Some ",
-     {
-      "a": "/blog/text-abbreviations/",
-      "x": false,
-      "c": [
-       "popular apps for scheduling text"
-      ]
-     },
-     " messages on iPhones include:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "b": [
-        "Moxy Messenger:"
-       ]
-      },
-      " Easily schedule text messages, emails, and social media posts with Moxy Messenger. The app is free to download, with a one-time lifetime subscription available for $14.99."
-     ],
-     [
-      {
-       "b": [
-        "Carrier Messaging:"
-       ]
-      },
-      " Compose ",
-      {
-       "a": "https://www.linkedin.com/pulse/smslocal-advantages-text-messaging-how-maximize-efficiency-qhwsf",
-       "x": true,
-       "c": [
-        "text messages"
-       ]
-      },
-      " when it’s convenient and schedule them to send at the perfect time. Carrier Messaging offers free basic scheduling, with a pro version available for $9.99."
-     ],
-     [
-      {
-       "b": [
-        "Reminderbase"
-       ]
-      },
-      " – SMS Scheduler: Designed for businesses, Reminderbase lets you send scheduled text messages, email reminders, invoices, and appointment notifications. The app is free to download, with subscription plans starting at $2.99 per month."
-     ],
-     [
-      {
-       "b": [
-        "TextExpander:"
-       ]
-      },
-      " This app lets you schedule text messages. It also has features like text expansion and automation tools."
-     ],
-     [
-      {
-       "b": [
-        "Scheduled:"
-       ]
-      },
-      " A dedicated app for scheduling text messages. It has customizable schedules, recurring messages, and lets you delay sending an iMessage until a specific time."
-     ],
-     [
-      {
-       "b": [
-        "Do It Later:"
-       ]
-      },
-      " Another app that offers iphone text scheduling capabilities. It also has tools for managing tasks, notes, and reminders."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "When picking a third-party app for scheduling scheduled texts on ios, think about its ease of use, price, and features. Some apps let you delay sending imessage or set recurring messages. These can be very useful for some users."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The best app for scheduling text messages on an iPhone depends on what you need. By looking at the options and what features matter most to you, you can find the perfect app. This way, you can make sure your messages are sent at the right time."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/schedule-text-message-on-iphone/2.webp",
-    "alt": "Apps for Scheduling Non-Recurring Text Messages on iPhone",
-    "width": 1280,
-    "height": 720
-   },
-   {
-    "type": "h2",
     "text": "Conclusion",
     "anchor": "Conclusion"
    },
@@ -7127,7 +6435,7 @@
    {
     "q": "How do I use the Shortcuts app to schedule a text message?",
     "rich": [
-     "To schedule a text message with the Shortcuts app, create a new shortcut, add the “Send Message” action, set the desired time with a “Delay” action, and save it. When you run the shortcut, the message will be sent at the scheduled time."
+     "In the Shortcuts app, tap Automation, create a personal automation with the Time of Day trigger, and add the “Send Message” action. It repeats daily, weekly or monthly, so turn it off after a one-time message."
     ]
    },
    {
@@ -7140,12 +6448,6 @@
     "q": "Can I schedule iMessages on my iPhone?",
     "rich": [
      "Yes. In Messages, tap the Add button, then Send Later, and choose a time up to 14 days ahead."
-    ]
-   },
-   {
-    "q": "What are the best apps for scheduling text messages on iPhone?",
-    "rich": [
-     "Some of the top apps for scheduling text messages on iPhone include Moxy Messenger, Carrier Messaging, Reminderbase, and Scheduled. These apps offer various features like recurring messages and delayed iMessage sending."
     ]
    }
   ]
@@ -25295,9 +24597,9 @@
   "routePath": "/blog/sms-tracker",
   "sourceUrl": "https://www.smslocal.com/blog/sms-tracker/",
   "sourceType": "post",
-  "title": "SMS Tracker: Top Tools for Secure Message and Call Monitoring",
-  "metaTitle": "SMS Tracker Tools for Effective Message & Call Monitoring",
-  "metaDescription": "Discover the best SMS tracker tools. Explore apps that offer real-time tracking, call monitoring, and message analytics for reliable communication management",
+  "title": "SMS Tracker: How Business SMS Delivery Tracking Works",
+  "metaTitle": "SMS Tracker: How SMS Delivery Tracking Works",
+  "metaDescription": "Learn how SMS tracking works for business messages: delivery statuses, common failure reasons, link click tracking and how to read your delivery reports.",
   "keywords": "SMS Tracker",
   "category": "SMS Insights",
   "categories": [],
@@ -25319,7 +24621,7 @@
   "excerpt": "Introduction SMS tracker tools offer powerful insights into the delivery and content of text and picture messages. They analyze delivery paths, encoding details, and identify where issues occur. This ability makes them invaluable for ensuring messages are d…",
   "cover": "/blog/sms-tracker/SMS-Tracker_-Top-Tools-for-Secure-Message-and-Call-Monitorin.webp",
   "sourceCover": "/blog/sms-tracker/SMS-Tracker_-Top-Tools-for-Secure-Message-and-Call-Monitorin.webp",
-  "coverAlt": "SMS Tracker: Top Tools for Secure Message and Call Monitoring",
+  "coverAlt": "SMS Tracker: How Business SMS Delivery Tracking Works",
   "body": [
    {
     "type": "h2",
@@ -25346,9 +24648,7 @@
    {
     "type": "p",
     "rich": [
-     "In addition to tracking ",
-     "delivery status",
-     ", these tools provide metrics such as open rates, click-through rates, and user engagement. They help businesses gain visibility into how recipients interact with their messages, enabling the refinement of marketing strategies."
+     "In addition to delivery status, many tools report link clicks and replies. These show how people respond, so you can improve your messages. Standard SMS does not report whether a message was opened."
     ]
    },
    {
@@ -25369,10 +24669,10 @@
       "Real-time delivery updates pinpoint issues and status changes."
      ],
      [
-      "Analyze content to ensure proper encoding and offer sentiment insights."
+      "Check message length and encoding."
      ],
      [
-      "Monitor conversations and user interactions to optimize campaigns."
+      "Use link clicks and replies to improve campaigns."
      ],
      [
       "Improve delivery speed, reliability, and content accuracy."
@@ -25394,15 +24694,7 @@
    {
     "type": "p",
     "rich": [
-     "SMS tracking is a method used to monitor the performance of text message ",
-     "marketing campaigns",
-     " by analyzing delivery rates, open rates, click-through rates (CTR), and overall customer engagement. As mobile devices become a primary channel for customer interaction—66% of consumers now engage with brands through their phones—SMS marketing offers a powerful opportunity to connect with a wide audience."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Despite this potential, the sheer volume of messages, including two-factor authentication (2FA) codes, delivery notifications, promotional texts, and unsolicited political outreach, has left many consumers overwhelmed. Research shows that 84% of individuals report receiving texts from companies they don’t recall subscribing to. With this saturation, it’s more difficult than ever for brands to break through and capture meaningful customer attention."
+     "SMS tracking is a method used to monitor how business text message campaigns perform, using delivery status, link click-through rates (CTR), replies and opt-outs."
     ]
    },
    {
@@ -25498,22 +24790,6 @@
       ]
      },
      ". Different carriers have varied encoding methods, impacting message appearance on different devices. With tracking, we ensure that content, whether text, emojis, or images, is processed correctly. Additionally, these tools can provide analysis, helping us grasp the sentiments and keywords used without going through each message individually."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "b": [
-       "Monitoring Conversations"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Tracking tools can also keep an eye on exchanges between specific numbers using cookies. Each interaction between numbers can be logged with a unique cookie, helping us maintain an organized record of ongoing conversations. This setup ensures every exchange is distinct, enhancing the ability to trace interactions between any two numbers."
     ]
    },
    {
@@ -25656,7 +24932,7 @@
    {
     "type": "p",
     "rich": [
-     "Tools like can signal our applications about SMS delivery status. which are user-defined HTTP callbacks. This helps us monitor the process more efficiently. Detailed message information is available through online dashboards, offering a closer look at each step of the delivery sequence."
+     "Many SMS platforms can send delivery status updates to your application through webhooks, which are HTTP callbacks. Message details are also usually available in the provider’s online dashboard."
     ]
    },
    {
@@ -25668,103 +24944,6 @@
     "type": "p",
     "rich": [
      "The type and format of content in messages, such as text, emojis, or pictures, can affect how they are dispatched, whether through SMS or MMS, and how they are encoded. Carriers use varied encoding systems worldwide, which can sometimes result in discrepancies in how a message appears to the recipient compared to how it was sent."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS trackers help us understand how message content is formatted and encoded and allow us to record message content for compliance purposes. Additionally, with services integrated with ",
-     {
-      "a": "/blog/best-sms-apis/",
-      "x": false,
-      "c": [
-       "SMS APIs"
-      ]
-     },
-     ", we can even analyze the sentiment and keywords of messages to gain insights without reading each one individually. Once you’ve accessed the ",
-     {
-      "b": [
-       "SMS tracker login"
-      ]
-     },
-     ", you’ll be able to view comprehensive message data and track key metrics in real-time."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Tracking Conversations",
-    "anchor": "Tracking_Conversations"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "It’s possible to follow conversations between two specific numbers through HTTP cookies. We create a unique cookie for each pair of phone numbers, storing messages exchanged between them. For example, the cookie for messages between numbers 650-555-2222 and 212-555-9999 will differ from the cookie used in conversations between numbers 408-555-3333 and 925-555-1111. This system helps us track conversations effectively and maintain the context."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Feedback from Users",
-    "anchor": "Feedback_from_Users"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "While the infrastructure provides valuable delivery and content insights, direct user feedback is crucial. For example, using smslocal’s API, we can develop applications that:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Send a passcode via SMS, allowing users to enter it on a website or app."
-     ],
-     [
-      "Allow users to input a temporary password."
-     ],
-     [
-      "Let users reply with a call or SMS."
-     ],
-     [
-      "Enable users to click on a unique link in a message."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By processing these actions, we can identify network problems and enhance message delivery rates, keeping everything running smoothly."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "An SMS tracker utilizes network data, monitoring methods, and user feedback to fine-tune delivery, giving us a comprehensive view of our messaging activities. This data helps guide carrier routing decisions, ensuring that our messages are sent swiftly and without issues."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In summary, SMS trackers are invaluable in providing transparency and control over our messaging flows. This helps us address potential hurdles and improve the overall effectiveness of message delivery. Utilizing ",
-     {
-      "a": "https://softwarefinder.com/customer-service-software/communications-management",
-      "x": true,
-      "c": [
-       "these tools"
-      ]
-     },
-     " allows us to remain confident in the reliability and speed at which our communications reach their intended recipients."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may also know:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS Character Counter – Optimize Your Messages Stay Within Limits, Maximize Impact!"
     ]
    },
    {
@@ -25814,90 +24993,6 @@
     ]
    },
    {
-    "type": "h3",
-    "text": "Top SMS Tracker Tools: Key Features",
-    "anchor": "Top_SMS_Tracker_Tools_Key_Features"
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      {
-       "b": [
-        "Tool"
-       ]
-      }
-     ],
-     [
-      {
-       "b": [
-        "Description"
-       ]
-      }
-     ],
-     [
-      {
-       "b": [
-        "Key Features"
-       ]
-      }
-     ]
-    ],
-    "rows": [
-     [
-      [
-       {
-        "b": [
-         "SMSLocal"
-        ]
-       }
-      ],
-      [
-       "A comprehensive solution that provides real-time delivery insights, analytics, and user interaction monitoring."
-      ],
-      [
-       "Advanced analytics, real-time delivery updates, user engagement tracking."
-      ]
-     ],
-     [
-      [
-       {
-        "b": [
-         "Twilio"
-        ]
-       }
-      ],
-      [
-       "Popular communication API with built-in SMS tracking and integration options."
-      ],
-      [
-       "Delivery receipts, error codes, platform integration flexibility."
-      ]
-     ],
-     [
-      [
-       {
-        "b": [
-         "LeadSquared Call and SMS Tracker"
-        ]
-       }
-      ],
-      [
-       "Sales-focused tracker that integrates SMS and call tracking with CRM systems."
-      ],
-      [
-       "CRM integration, call recording, SMS activity logs."
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "These tools vary in pricing, features, and target users, making it easy to find one that suits your specific tracking needs."
-    ]
-   },
-   {
     "type": "h2",
     "text": "How to Choose an SMS Tracking Platform: Best Practices and Tips",
     "anchor": "How_to_Choose_an_SMS_Tracking_Platform_Best_Practices_and_Tips"
@@ -25919,7 +25014,7 @@
     "type": "ul",
     "items": [
      [
-      "Look for detailed delivery reports, open rates, and click-through data."
+      "Look for detailed delivery reports and click-through data."
      ],
      [
       "Consider platforms that integrate with tools like smslocal for advanced engagement metrics."
@@ -25976,7 +25071,7 @@
       "Set specific objectives: driving traffic, collecting preferences, or boosting conversions."
      ],
      [
-      "Establish KPIs such as open rates, opt-out rates, or conversion metrics."
+      "Set measures such as delivery rate, click rate, opt-out rate and conversions."
      ],
      [
       "Use a combination of tools (Google Analytics, CRM data) to track these performance indicators."
@@ -26339,18 +25434,6 @@
     "type": "p",
     "rich": [
      "Total Billed SMS: Indicates the number of messages billed."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may also know:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Text To Speech online free unlimited Made Simple"
     ]
    },
    {
@@ -26761,7 +25844,7 @@
    {
     "type": "p",
     "rich": [
-     "It tracks critical metrics such as open rates, click-through rates, and overall engagement."
+     "Useful measures include delivery status, link click-through rates, replies and opt-outs."
     ]
    },
    {
@@ -42665,13 +41748,10 @@
       "22395 Shortcode is a 5-digit number used by businesses for sending and receiving SMS messages, especially for services like 2FA authentication."
      ],
      [
-      "Popular platforms like Shop Pay, Twilio, and Robinhood use the 22395 shortcode to communicate with users."
-     ],
-     [
       "While 22395 shortcodes are generally safe, it’s always wise to remain cautious when receiving messages from this number."
      ],
      [
-      "Benefits of using the 22395 shortcode include high open rates, mobile optimization, cost-effectiveness, scalability, and the ability to fully customize messages."
+      "Possible benefits for businesses include mobile-friendly messages and the ability to send to many people."
      ],
      [
       "Businesses need to adhere to legal regulations, including The Telephone Consumer Protection Act (TCPA) and Federal Communications Commission (FCC) guidelines when using shortcodes like 22395."
@@ -42748,18 +41828,6 @@
     "type": "p",
     "rich": [
      "For example, when logging into your bank account or social media profile, you may receive a text message from 22395 containing a unique code. This code serves as an added verification step. This ensures that only the rightful user is accessing the account, even if someone else has the correct login credentials. The use of the 22395 short code is a vital tool in protecting sensitive information and preventing unauthorized access."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may also know:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "How to Block Text Messages on iPhone and Android Devices?"
     ]
    },
    {
@@ -43107,121 +42175,6 @@
    },
    {
     "type": "h2",
-    "text": "Which Companies Use the 22395 Short Code for Text Messages?",
-    "anchor": "Which_Companies_Use_the_22395_Short_Code_for_Text_Messages"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The 22395 short code is widely used by businesses to enhance communication, secure transactions, and notify customers. Let’s explore some notable companies leveraging this shortcode:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Shop Pay (Shopify) – Secure Checkout for E-commerce",
-    "anchor": "Shop_Pay_Shopify_%E2%80%93_Secure_Checkout_for_E-commerce"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Shop Pay, part of"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Shopify"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     ", uses the 22395 short code to send one-time verification codes during checkout. This extra layer of security helps prevent fraud and ensures smooth transactions for users."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "The Frye Company – Keeping Customers Informed",
-    "anchor": "The_Frye_Company_%E2%80%93_Keeping_Customers_Informed"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The Frye Company, a luxury retailer, uses the 22395 shortcode to notify customers about sales, promotions, and special offers. It keeps subscribers engaged and informed about discounts, improving customer loyalty and driving sales."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Twilio – SMS Services for Businesses",
-    "anchor": "Twilio_%E2%80%93_SMS_Services_for_Businesses"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Twilio, a leading SMS service provider, uses 22395 to send two-factor authentication (2FA) messages for businesses that integrate its platform. This helps ensure secure access for users across various platforms."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Robinhood – Securing Investment Accounts",
-    "anchor": "Robinhood_%E2%80%93_Securing_Investment_Accounts"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Robinhood uses 22395 to send verification codes and security alerts to protect users’ investment accounts from unauthorized access, adding an essential layer of protection during financial transactions."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Why Do Companies Use the 22395 Short Code?",
-    "anchor": "Why_Do_Companies_Use_the_22395_Short_Code"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Businesses use the 22395 shortcode for several key reasons:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "b": [
-        "Security"
-       ]
-      },
-      ": It provides an extra layer of protection through two-factor authentication (2FA)."
-     ],
-     [
-      {
-       "b": [
-        "Customer Engagement"
-       ]
-      },
-      ": It’s ideal for sending promotions, offers, and notifications directly to users."
-     ],
-     [
-      {
-       "b": [
-        "Efficiency"
-       ]
-      },
-      ": The shortcode allows businesses to send bulk messages quickly and effectively."
-     ],
-     [
-      {
-       "b": [
-        "Trust"
-       ]
-      },
-      ": Established companies use 22395 to build credibility and ensure secure communications with customers."
-     ]
-    ]
-   },
-   {
-    "type": "h2",
     "text": "Is the 22395 Short Code Safe?",
     "anchor": "Is_the_22395_Short_Code_Safe"
    },
@@ -43235,18 +42188,7 @@
    {
     "type": "p",
     "rich": [
-     "The 22395 short code is generally considered safe, as it’s widely used by reputable companies for two-factor authentication (2FA) and sending verification codes. However, the safety of using this shortcode depends on the specific company or service using it."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Trusted Use by Reputable Companies",
-    "anchor": "Trusted_Use_by_Reputable_Companies"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Trusted brands like Shopify, Twilio, and Robinhood use 22395 for secure communications, ensuring its safety when used by legitimate services."
+     "A short code number alone does not prove that a message is safe. Check which company the message names, and whether you expected it, before you act on it."
     ]
    },
    {
@@ -43326,7 +42268,7 @@
    {
     "type": "p",
     "rich": [
-     "SMS messages sent via shortcodes have an impressive 98% open rate, far higher than traditional methods like email (26.8%). This means your messages are more likely to be read, resulting in better customer engagement and conversion rates."
+     "Short code messages arrive in the recipient’s normal text inbox, so people can read them without an app or an internet connection."
     ]
    },
    {
@@ -43869,18 +42811,6 @@
     ]
    },
    {
-    "q": "What is the short code 22345?",
-    "rich": [
-     "Short code 22345 is another number used by businesses for similar purposes as 22395, such as sending verification codes or promotional messages. It’s a part of the short code directory used for customer engagement."
-    ]
-   },
-   {
-    "q": "Who manages the 22395 short code?",
-    "rich": [
-     "The 22395 short code is managed by the SMS service provider or the business using it for communication. For example, companies may partner with providers like Twilio or SMSLocal to manage their short codes and ensure messages are sent securely and efficiently."
-    ]
-   },
-   {
     "q": "What is the verification number 22395?",
     "rich": [
      "The verification number 22395 is a short code used by businesses to send one-time passwords (OTPs) or other verification codes, typically as part of two-factor authentication (2FA). It ensures that users are verifying their identity securely before completing an action."
@@ -43890,12 +42820,6 @@
     "q": "What types of messages can I expect from 22395?",
     "rich": [
      "You can expect to receive verification codes for logging into accounts, banking alerts, transaction notifications, and security updates from short code 22395. Additionally, businesses may use it for promotional messages or loyalty program notifications."
-    ]
-   },
-   {
-    "q": "What companies use the 22395 code?",
-    "rich": [
-     "Several companies use the 22395 short code, including those offering two-factor authentication services like SMSLocal, Twilio, and others in industries such as banking, healthcare, and e-commerce. This short code is commonly used for secure communications, OTPs, and alerts."
     ]
    }
   ]
@@ -50973,8 +49897,8 @@
    },
    {
     "type": "h3",
-    "text": "7. Enable “Send as SMS” on iPhone",
-    "anchor": "7_Enable_%E2%80%9CSend_as_SMS%E2%80%9D_on_iPhone"
+    "text": "7. Turn On “Reply as Text Message” on iPhone",
+    "anchor": "7_Turn_On_Reply_as_Text_Message_on_iPhone"
    },
    {
     "type": "p",
@@ -51148,30 +50072,6 @@
     ]
    },
    {
-    "type": "p",
-    "rich": [
-     {
-      "b": [
-       "Tap Mobile networks (it may be buried in a More Settings menu):"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Tap Access point names. On some models, this will be in a SIM menu."
-     ],
-     [
-      "Tap the three-dot menu and select Reset access points or Reset to default."
-     ],
-     [
-      "Tap Reset access points or Reset to confirm."
-     ]
-    ]
-   },
-   {
     "type": "h3",
     "text": "11. Contact Your Mobile Carrier",
     "anchor": "11_Contact_Your_Mobile_Carrier"
@@ -51243,18 +50143,6 @@
      [
       "If the number is different and you’re not on T-Mobile, contact your carrier to find the correct SMSC number for your provider."
      ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may also know:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "How to Block Text Messages on iPhone and Android Devices?"
     ]
    },
    {
@@ -88352,7 +87240,7 @@
    {
     "type": "p",
     "rich": [
-     "Analyzing open rates and click-through rates provides insights into the level of engagement and interest generated by your messages. Utilizing analytics tools offered by your chosen service provider enables you to gain valuable insights and make informed decisions to optimize future campaigns."
+     "Click-through rates and replies show how interested people are. Use your provider’s reports to check delivery and link clicks, and to improve later campaigns. Standard SMS does not tell you whether a message was opened."
     ]
    },
    {
@@ -88395,20 +87283,6 @@
     "type": "h2",
     "text": "Send text messages from your computer",
     "anchor": "Send_text_messages_from_your_computer"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Bulk SMS, or mass text messaging, has the highest open and click-through rates of any marketing channel. In fact, research by FunMobility found that SMS messages have an open rate of 98% and a click-through rate of over 36%, compared to just 3.4% for ",
-     {
-      "a": "https://mailtrap.io/email-marketing/",
-      "x": true,
-      "c": [
-       "email marketing"
-      ]
-     },
-     "."
-    ]
    },
    {
     "type": "p",
@@ -88590,267 +87464,7 @@
    {
     "type": "p",
     "rich": [
-     {
-      "b": [
-       "Which category does this option apply to: Personal, Business, or Both?"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "This option is applicable to both personal and business use."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Businesses can difscover a multitude o applications for sending text messages to their customers. Additionally, many individuals enjoy utilizing SMS software for tasks like sending daily reminders or coordinating weddings."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
      "To learn more about the various industries that can benefit from utilizing text message sending, please visit our industries page."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "send SMS with the MXT Platform:",
-    "anchor": "send_SMS_with_the_MXT_Platform"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "MXT is SMSGlobal’s online platform, which can be used for ",
-     {
-      "a": "https://pin.it/3F4JhkZ",
-      "x": true,
-      "c": [
-       "sending bulk SMS marketing campaigns"
-      ]
-     },
-     ". With MXT, you can schedule your best SMS messages for your target audiences. Below are the steps for sending Sms through MXT platform:"
-    ]
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      {
-       "b": [
-        "Create an account."
-       ]
-      },
-      " Sign up for a free MXT account and log in."
-     ],
-     [
-      {
-       "b": [
-        "Choose your SMS type."
-       ]
-      },
-      " MXT offers three different SMS types: Send, Merge Send, and Upload Send."
-     ],
-     [
-      {
-       "b": [
-        "Set up your ‘From’ number."
-       ]
-      },
-      " You can choose to send your SMS from a Shared Number, Virtual Number, or Custom Word."
-     ],
-     [
-      {
-       "b": [
-        "Choose your recipients."
-       ]
-      },
-      " You can choose from pre-existing contact groups or enter individual numbers."
-     ],
-     [
-      {
-       "b": [
-        "Enter your message."
-       ]
-      },
-      " Make sure your message is clear and concise."
-     ],
-     [
-      {
-       "b": [
-        "Send or schedule your message."
-       ]
-      },
-      " You can send your message immediately or schedule it for a later date."
-     ],
-     [
-      {
-       "b": [
-        "Track your results."
-       ]
-      },
-      " MXT allows you to track the delivery and engagement of your SMS messages."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Here are some additional tips for sending bulk SMS with MXT:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      {
-       "b": [
-        "Use a clear and concise message."
-       ]
-      },
-      " Your message should be easy to read and understand."
-     ],
-     [
-      {
-       "b": [
-        "Personalize your message."
-       ]
-      },
-      " If possible, use the recipient’s name in your message."
-     ],
-     [
-      {
-       "b": [
-        "Make your message relevant."
-       ]
-      },
-      " Send messages that are relevant to your recipient’s interests."
-     ],
-     [
-      {
-       "b": [
-        "Use a call to action."
-       ]
-      },
-      " Tell your recipient what you want them to do, such as visit your website or make a purchase."
-     ],
-     [
-      {
-       "b": [
-        "Track your results."
-       ]
-      },
-      " Use MXT’s tracking features to see how your SMS messages are performing."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By following these tips, you can use MXT to send effective bulk SMS messages that reach your target audience and achieve your business goals."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/send-bulk-text-messages-from-computer/new-3-1.webp",
-    "alt": "new-3 (1)",
-    "width": 1920,
-    "height": 1080
-   },
-   {
-    "type": "h3",
-    "text": "MXT’s SMS Conversation Window:",
-    "anchor": "MXTs_SMS_Conversation_Window"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "MXT’s SMS Conversation Window is a powerful tool that allows you to view, manage, and track all of your SMS messages with individual contacts. The Conversation Window displays all inbound and outbound messages, making it easy to keep track of customer support queries and provide excellent customer service."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The Conversation Window also provides insights into ",
-     {
-      "a": "/blog/creative-sms-marketing-ideas-for-businesses-texting-your-way-to-success/",
-      "x": false,
-      "c": [
-       "your SMS marketing campaigns"
-      ]
-     },
-     ". You can see how many messages were sent to each contact, how many were delivered, and how many were opened and clicked. This data can help you optimize your SMS campaigns and improve your results."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To use the SMS Conversation Window, you need to set up a Dedicated Virtual Number. This will give you a unique phone number that you can use to send and receive SMS messages with your contacts. Once you have a Dedicated Virtual Number, you can enable the Conversation Window in the MXT dashboard."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The SMS Conversation Window is a valuable tool for businesses of all sizes. It can help you improve customer service, track SMS marketing campaigns, and provide better insights into your SMS data."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "How to use the Email to SMS gateway service:",
-    "anchor": "How_to_use_the_Email_to_SMS_gateway_service"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The Email to SMS gateway service allows you to ",
-     {
-      "a": "/blog/communication-how-to-send-an-sms-message/",
-      "x": false,
-      "c": [
-       "send and receive SMS messages"
-      ]
-     },
-     " directly from your email address. This is a great way to send bulk text messages from computer quickly and easily."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To use the Email to SMS gateway service, you first need to activate it. You can do this by following the instructions in the tutorial. Once the service is activated, you can start ",
-     {
-      "a": "/blog/send-sms-messages-on-ipad/",
-      "x": false,
-      "c": [
-       "sending SMS messages"
-      ]
-     },
-     " from your email address."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To send an SMS message to an individual contact, you need to type their phone number into the recipient field. The phone number should be in the format [phonenumber]@email.smslocal.com."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To send an SMS message to a group of contacts, you need to type the group keyword into the recipient field. The group keyword should be in the format [groupkeyword]@groups.smslocal.com."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You can also set up contact groups to save time and reach larger contact volumes. To do this, go to the Contact Groups section of your SmsLocal account and create a new group. Once you have created a group, you can add contacts to it by typing their phone numbers into the Add Contact field."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To complete the Email to SMS process, write your message in the body of the email and click send. Please note that you do not need to include a subject line for Email to SMS."
     ]
    },
    {
@@ -88867,19 +87481,7 @@
    {
     "type": "p",
     "rich": [
-     "API integration is a seamless transition, and SmsLocal offers a range of robust and secure APIs that make it easy to integrate your software. You can also develop and test your API integration for free, so you can be sure it’s the right fit for your needs."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
      "To get started with API integration, contact SmsLocal’s technical support team. They will help you set up your API integration and answer any questions you have."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SmsLocal’s customer care team is also available 24/7 to help you with any aspect of the API integration process."
     ]
    },
    {
@@ -89000,7 +87602,7 @@
    {
     "type": "p",
     "rich": [
-     "Log into your software dashboard to monitor real-time results as your campaign goes out. Check open rate data to see percentage of recipients opening your text. Monitor click rate for any links. Review overall engagement and responses."
+     "Log into your software dashboard to follow results as your campaign goes out. Check delivery reports, monitor clicks on any links, and read the replies."
     ]
    },
    {
@@ -89016,7 +87618,17 @@
    {
     "type": "p",
     "rich": [
-     "Once your campaign wraps up, dive deeper into the results. See which message variations performed best. Check for differences in open rates among your segments. Learn what worked well to improve future efforts."
+     "Once your campaign wraps up, look closer at the results. See which message variations performed best, and compare clicks and replies between your segments."
+    ]
+   },
+   {
+    "type": "p",
+    "rich": [
+     {
+      "b": [
+       "Step 8 – Follow Up"
+      ]
+     }
     ]
    },
    {
@@ -89147,12 +87759,7 @@
       "."
      ],
      [
-      {
-       "b": [
-        "Analytics"
-       ]
-      },
-      ": In-depth reporting on open rates, clicks, and other engagement metrics."
+      "Reporting on delivery, link clicks and replies."
      ],
      [
       {
