@@ -31,7 +31,6 @@ const SAME_AS = [
   'https://www.linkedin.com/company/sms-local',
   'https://www.facebook.com/smslocal.official',
   'https://www.instagram.com/sms_local',
-  'https://twitter.com/smslocal01',
   'https://www.youtube.com/@smslocal',
 ]
 

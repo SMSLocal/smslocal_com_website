@@ -22,6 +22,7 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-12 lg:grid-cols-2 lg:pb-20 lg:pt-12">
         <div>
           <DropText
+            eager
             as="h1"
             className="text-4xl font-medium leading-tight tracking-tight text-heading sm:text-5xl lg:text-[3.25rem]"
             segments={[
@@ -49,7 +50,7 @@ export default function Hero() {
 
           <div className="mt-8 flex flex-wrap gap-3 sm:gap-4">
             <a
-              href="#signup"
+              href="/signup/"
               className="group rounded-full bg-gradient-brand p-[1.5px] shadow-lg shadow-primary/20 transition hover:shadow-xl hover:shadow-secondary/25"
             >
               {/* Fill stays white on hover — the lift comes from the outer
@@ -61,7 +62,7 @@ export default function Hero() {
               </span>
             </a>
             <a
-              href="#demo"
+              href="/contact-us/"
               className="rounded-full border-2 border-border bg-white px-4 py-2.5 text-[13px] font-semibold text-foreground transition hover:border-primary hover:text-primary sm:px-6 sm:py-3 sm:text-sm"
             >
               Book a demo

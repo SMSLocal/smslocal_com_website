@@ -43,6 +43,7 @@ function Contact() {
       reason: form['contact-reason'].value,
       phone: `${dial} ${form['contact-phone'].value}`.trim(),
       message: form['contact-message'].value,
+      website: form['contact-website'].value,
     }
 
     try {
@@ -100,6 +101,10 @@ function Contact() {
 
           <div className="contact-form-card">
             <form className="contact-form" onSubmit={handleSubmit}>
+              {/* Hidden from people; only automated spam fills it in. */}
+              <div className="contact-trap" aria-hidden="true">
+                <input id="contact-website" name="contact-website" type="text" tabIndex={-1} autoComplete="off" />
+              </div>
               <div className="contact-form-split">
                 <div className="contact-field">
                   <label htmlFor="contact-name">Full name</label>

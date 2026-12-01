@@ -76,7 +76,7 @@ export default function FAQ() {
                 week.
               </p>
               <a
-                href="#contact"
+                href="/contact-us/"
                 className="mt-6 inline-flex rounded-full bg-gradient-brand px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-start/25 transition hover:shadow-xl hover:shadow-brand-start/35"
               >
                 Contact Us

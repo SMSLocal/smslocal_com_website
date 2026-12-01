@@ -9,6 +9,7 @@
 //
 // Usage:
 //   POST /api/send-email
+//   Header: x-api-key: <EMAIL_API_KEY>   (required)
 //   Body: { "to": "user@example.com", "subject": "Hello", "html": "<p>Hello world</p>" }
 //
 // To test SMTP connection without sending:
@@ -16,6 +17,7 @@
 //   Body: { "action": "verify" }
 
 import { sendSmtpEmail, verifySmtpConnection, getSmtpConfig } from './_lib/email.js'
+import { createHash, timingSafeEqual } from 'node:crypto'
 import { clientIp, rateLimited } from './_lib/tools.js'
 
 const HOUR = 60 * 60 * 1000
@@ -29,6 +31,16 @@ export default async function handler(req, res) {
   const body = req.body || {}
   const ip = clientIp(req)
 
+  // Every use needs the secret key. Without it anyone could send mail with any
+  // content, to anyone, from the company's mailbox. No page on the site calls
+  // this endpoint.
+  const apiKey = req.headers['x-api-key'] || body.apiKey
+  const expectedKey = process.env.EMAIL_API_KEY || process.env.GAS_SHARED_SECRET
+  const digest = (value) => createHash('sha256').update(String(value)).digest()
+  if (!expectedKey || !apiKey || !timingSafeEqual(digest(apiKey), digest(expectedKey))) {
+    return res.status(401).json({ ok: false, error: 'Not authorised.' })
+  }
+
   // Allow optional action to verify SMTP configuration
   if (body.action === 'verify' || body.action === 'test_connection') {
     const testResult = await verifySmtpConnection()
@@ -36,12 +48,8 @@ export default async function handler(req, res) {
     return res.status(status).json(testResult)
   }
 
-  // Basic abuse prevention (limit 30 emails/hr per IP unless an API key is provided)
-  const apiKey = req.headers['x-api-key'] || body.apiKey
-  const expectedKey = process.env.EMAIL_API_KEY || process.env.GAS_SHARED_SECRET
-  const isAuthorized = expectedKey && apiKey === expectedKey
-
-  if (!isAuthorized && rateLimited(`send-email-ip:${ip}`, 30, HOUR)) {
+  // A backstop in case the key ever leaks.
+  if (rateLimited(`send-email-ip:${ip}`, 30, HOUR)) {
     return res.status(429).json({ ok: false, error: 'Too many requests. Please try again later.' })
   }
 

@@ -5,7 +5,6 @@
 export const SOCIAL_LINKS = [
   { label: 'Facebook', href: 'https://www.facebook.com/smslocal.official', Icon: FacebookIcon },
   { label: 'Instagram', href: 'https://www.instagram.com/sms_local', Icon: InstagramIcon },
-  { label: 'X', href: 'https://twitter.com/smslocal01', Icon: XIcon },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/company/sms-local', Icon: LinkedinIcon },
   { label: 'YouTube', href: 'https://www.youtube.com/@smslocal', Icon: YoutubeIcon },
 ]

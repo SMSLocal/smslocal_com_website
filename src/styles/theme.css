@@ -338,3 +338,19 @@ img {
     transition: none;
   }
 }
+
+/* Headline at the top of the home page: moves, never hidden. */
+@keyframes drop-eager {
+  from {
+    transform: translateY(-0.35em);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [style*="drop-eager"] {
+    animation: none !important;
+  }
+}

@@ -115,14 +115,14 @@ export default function PricingTeaser() {
 
             {plan.popular ? (
               <a
-                href="#signup"
+                href="/signup/"
                 className="mt-8 block rounded-full bg-gradient-brand px-6 py-3 text-center text-sm font-semibold text-white shadow-md shadow-primary/20 transition hover:opacity-90"
               >
                 Choose This Plan
               </a>
             ) : (
               <a
-                href="#signup"
+                href="/signup/"
                 className="mt-8 block rounded-full border-2 border-border px-6 py-3 text-center text-sm font-semibold text-foreground transition hover:border-primary hover:text-primary"
               >
                 Choose This Plan

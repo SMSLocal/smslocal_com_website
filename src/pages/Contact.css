@@ -260,3 +260,26 @@
   color: #dc2626;
   margin-top: 0.75rem;
 }
+
+.contact-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Fixed line boxes: the fallback fonts are a little taller than the web fonts,
+   which made the title and fields shrink (and the page move) once they loaded. */
+.contact-hero-title .grad-word {
+  line-height: 1;
+}
+
+.contact-form .contact-field input,
+.contact-form .contact-field select {
+  line-height: 1.25rem;
+}
+
+.contact-form .contact-field textarea {
+  line-height: 1.4rem;
+}

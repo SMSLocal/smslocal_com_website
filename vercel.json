@@ -39,6 +39,86 @@
       "permanent": true
     },
     {
+      "source": "/about-us/management-team/",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/about-us/management-team/",
+      "destination": "/:lang/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/author/",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/about-us/author/",
+      "destination": "/:lang/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/cookie-policy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/cookie-policy/",
+      "destination": "/:lang/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/integrations/magento/",
+      "destination": "/platform/integrations/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/integrations/magento/",
+      "destination": "/:lang/platform/integrations/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study/",
+      "destination": "/resources/case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/case-study/",
+      "destination": "/:lang/resources/case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/carrier-lookup/",
+      "destination": "/tools/carrier-lookup/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/carrier-lookup/",
+      "destination": "/:lang/tools/carrier-lookup/",
+      "permanent": true
+    },
+    {
+      "source": "/career/",
+      "destination": "/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/career/",
+      "destination": "/:lang/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/new-york/",
+      "destination": "/products/channels/did/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/new-york/",
+      "destination": "/:lang/products/channels/did/",
+      "permanent": true
+    },
+    {
       "source": "/zh-CN/tools/send-text/",
       "destination": "/zh/tools/send-text/",
       "permanent": true
@@ -1774,6 +1854,10 @@
         {
           "key": "Permissions-Policy",
           "value": "geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests"
         }
       ]
     },

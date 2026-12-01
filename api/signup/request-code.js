@@ -1,4 +1,6 @@
-import { sign, sendEmail, hashCode } from './_util.js'
+import { randomInt } from 'node:crypto'
+import { sign, sendEmail, hashCode, getClientIp } from './_util.js'
+import { overLimit } from '../_lib/guard.js'
 
 const EMAIL_RE = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
 const CODE_TTL_MS = 15 * 60 * 1000
@@ -10,11 +12,20 @@ export default async function handler(req, res) {
   }
 
   const { email } = req.body || {}
-  if (!email || !EMAIL_RE.test(email)) {
+  if (!email || String(email).length > 200 || !EMAIL_RE.test(email)) {
     return res.status(400).json({ success: false, message: 'Please provide a valid email address.' })
   }
 
-  const code = String(Math.floor(100000 + Math.random() * 900000))
+  // Stops the form being used to flood someone's inbox with codes.
+  const HOUR = 60 * 60
+  if (
+    (await overLimit(`code-ip:${getClientIp(req)}`, 10, HOUR)) ||
+    (await overLimit(`code-email:${String(email).toLowerCase()}`, 5, HOUR))
+  ) {
+    return res.status(429).json({ success: false, message: 'Too many code requests. Please try again in an hour.' })
+  }
+
+  const code = String(randomInt(100000, 1000000))
   // The code itself must never travel in the token the browser receives —
   // only a keyed hash of it, so reading the API response reveals nothing.
   const token = sign({ email, codeHash: hashCode(email, code), exp: Date.now() + CODE_TTL_MS })

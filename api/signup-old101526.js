@@ -84,6 +84,12 @@ async function sendEmail(to, subject, html, text = '') {
 const reply = (res, success, message, extra = {}) => res.status(200).json({ success, message, ...extra })
 
 export default async function handler(req, res) {
+  // Switched off on 30 Nov 2026: the current signup uses api/signup/*.js.
+  // The code below is kept for reference and no longer runs.
+  if (req) {
+    return res.status(410).json({ success: false, message: 'This signup address is no longer used. Please sign up at /signup/.' })
+  }
+
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST')
     return res.status(405).json({ success: false, message: 'Method not allowed.' })

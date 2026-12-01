@@ -5,6 +5,10 @@ export default function DropText({
   as = "span",
   className = "",
   step = 110,
+  // For text at the top of the page. It is visible from the first paint (also
+  // in the prerendered HTML) and only slides into place, so a slow phone never
+  // shows an empty headline while the scripts load.
+  eager = false,
 }) {
   const ref = useRef(null);
   const [shown, setShown] = useState(false);
@@ -56,6 +60,16 @@ export default function DropText({
 
   const Tag = as;
   let wi = 0;
+  const motion = (idx) =>
+    eager
+      ? { animation: `drop-eager 0.6s ease-out ${idx * 60}ms both` }
+      : {
+          transition:
+            "transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.65s ease",
+          transitionDelay: `${idx * step}ms`,
+          transform: shown ? "translateY(0)" : "translateY(-0.6em)",
+          opacity: shown ? 1 : 0,
+        };
 
   return (
     <Tag ref={ref} className={className}>
@@ -70,13 +84,7 @@ export default function DropText({
             <span key={si}>
               <span
                 className={`inline-block ${seg.className ?? ""}`}
-                style={{
-                  transition:
-                    "transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.65s ease",
-                  transitionDelay: `${idx * step}ms`,
-                  transform: shown ? "translateY(0)" : "translateY(-0.6em)",
-                  opacity: shown ? 1 : 0,
-                }}
+                style={motion(idx)}
               >
                 {seg.node}
               </span>
@@ -93,13 +101,7 @@ export default function DropText({
                 <span key={i}>
                   <span
                     className={`inline-block ${seg.className ?? ""}`}
-                    style={{
-                      transition:
-                        "transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.65s ease",
-                      transitionDelay: `${idx * step}ms`,
-                      transform: shown ? "translateY(0)" : "translateY(-0.6em)",
-                      opacity: shown ? 1 : 0,
-                    }}
+                    style={motion(idx)}
                   >
                     {w}
                   </span>
