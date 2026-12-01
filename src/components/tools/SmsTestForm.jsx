@@ -138,7 +138,7 @@ export default function SmsTestForm({ tool }) {
 
       {withDetails && (
         <form className="tool-step" hidden={offline || step !== 1 || status === 'sent'} onSubmit={nextFromDetails}>
-          <h3 className="tool-step-title">Your details</h3>
+          <h2 className="tool-step-title">Your details</h2>
           <div className="contact-field">
             <label htmlFor={`${tool}-name`}>Full name</label>
             <input
@@ -170,7 +170,7 @@ export default function SmsTestForm({ tool }) {
       )}
 
       <form className="tool-step" hidden={offline || step !== 2 || status === 'sent'} onSubmit={nextFromNumber}>
-        <h3 className="tool-step-title">{withDetails ? 'Your mobile number' : 'Text my phone'}</h3>
+        <h2 className="tool-step-title">{withDetails ? 'Your mobile number' : 'Text my phone'}</h2>
         {!withDetails && (
           <p className="tool-step-sub">Enter your mobile number to receive a test message from SMSLocal.</p>
         )}
@@ -200,7 +200,7 @@ export default function SmsTestForm({ tool }) {
       </form>
 
       <div className="tool-step" hidden={offline || step !== 3 || status === 'sent'}>
-        <h3 className="tool-step-title">Send your test message</h3>
+        <h2 className="tool-step-title">Send your test message</h2>
         <dl className="tool-summary">
           {withDetails && (
             <>
@@ -245,7 +245,7 @@ export default function SmsTestForm({ tool }) {
       </div>
 
       <div className="tool-result tool-result-ok" hidden={status !== 'sent'} role="status">
-        <h3>Message sent!</h3>
+        <h2>Message sent!</h2>
         <p>
           Your test message is on its way to <strong data-no-translate>{fullNumber}</strong>. It usually arrives
           within a minute.

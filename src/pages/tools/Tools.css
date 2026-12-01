@@ -156,7 +156,8 @@
   align-items: center;
 }
 
-.tool-result-ok h3 {
+.tool-result-ok h2 {
+  font-size: 1.17rem;
   margin: 0;
   color: var(--success);
 }

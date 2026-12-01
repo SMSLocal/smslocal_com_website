@@ -80,7 +80,7 @@ export default function CarrierLookupForm() {
   return (
     <div className="tool-card">
       <form className="tool-step" onSubmit={lookup}>
-        <h3 className="tool-step-title">Look up a phone number</h3>
+        <h2 className="tool-step-title">Look up a phone number</h2>
         <div className="contact-field">
           <label htmlFor="carrier-number">Phone number</label>
           <div className="contact-phone-row">
