@@ -1190,6 +1190,28 @@ BANNERS['how-to-send-a-system-generated-sms'] = () => {
   )
 }
 
+/** SMS tracker — a message's delivery status, step by step. */
+BANNERS['sms-tracker'] = () => {
+  const accent = '#4f46e5'
+  return frame(
+    `${washBg}
+    ${masthead('Know What Happened to Every Message', accent)}
+    ${caps(68, 176, 'SMS Delivery Tracking', { fill: accent, size: 22 })}
+    ${txt(68, 268, 'SMS', { size: 84, family: SERIF, fill: INK })}
+    ${txt(68, 348, 'Tracker', { size: 84, family: SERIF, fill: accent })}
+    ${rule(68, 382, 480)}
+    ${txt(68, 428, 'Delivery reports, link clicks', { size: 30, family: SERIF, fill: SLATE })}
+    ${txt(68, 466, 'and replies, in one place.', { size: 30, family: SERIF, fill: SLATE })}
+    ${flowDown({
+      x: 596, y: 142, w: 350, accent,
+      items: [['Sent', 'Accepted by the API'], ['Delivered', 'Reached the handset'], ['Report', 'Posted to your app']],
+      boxH: 92, gap: 38,
+    })}
+    ${statRule(['Status for every message', 'Your own messages only'], 500)}`,
+    wash('#f7f7ff', '#ebebfb'),
+  )
+}
+
 // ─────────────────────────────────────────────────────────────────── driver
 
 async function main() {

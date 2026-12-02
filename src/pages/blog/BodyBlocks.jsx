@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { headingId } from '../../lib/posts.js'
 import { withSlash } from '../../lib/url.js'
 import styles from './BlogPost.module.css'
+import FontGenerator from './FontGenerator.jsx'
 
 /**
  * Inline runs from imported posts: a string, `{ b }` bold, `{ i }` italic, or
@@ -157,6 +158,16 @@ function BodyBlocks({ blocks }) {
             )
           case 'hr':
             return <hr key={i} className={styles.rule} />
+          case 'code':
+            // <pre> and <code> are skipped by the page translator, so code
+            // stays exactly as written on every language version.
+            return (
+              <pre key={i} className={styles.codeBlock} translate="no">
+                <code>{block.text}</code>
+              </pre>
+            )
+          case 'fontTool':
+            return <FontGenerator key={i} />
           case 'stats':
             return (
               <div key={i} className={styles.statRow}>

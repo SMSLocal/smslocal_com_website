@@ -24619,7 +24619,7 @@
   "readTime": "17 min read",
   "words": 3758,
   "excerpt": "Introduction SMS tracker tools offer powerful insights into the delivery and content of text and picture messages. They analyze delivery paths, encoding details, and identify where issues occur. This ability makes them invaluable for ensuring messages are d…",
-  "cover": "/blog/sms-tracker/SMS-Tracker_-Top-Tools-for-Secure-Message-and-Call-Monitorin.webp",
+  "cover": "/blog/sms-tracker/cover.svg",
   "sourceCover": "/blog/sms-tracker/SMS-Tracker_-Top-Tools-for-Secure-Message-and-Call-Monitorin.webp",
   "coverAlt": "SMS Tracker: How Business SMS Delivery Tracking Works",
   "body": [
@@ -58294,9 +58294,9 @@
   },
   "publishedISO": "2025-03-11T05:07:06",
   "modifiedISO": "2026-06-10T07:36:18",
-  "readTime": "11 min read",
-  "words": 2551,
-  "excerpt": "Introduction Sometimes, you just need your words to stand out. Whether you’re sharing a post, sending a message, or writing an email, bold text ensures your message gets noticed. Our Glitch Font Generator makes it easy—just type your text, pick a bold style…",
+  "readTime": "10 min read",
+  "words": 1903,
+  "excerpt": "Sometimes, you just need your words to stand out. Whether you’re sharing a post, sending a message, or writing an email, bold text ensures your message gets noticed.",
   "cover": "/blog/font-generator/Feature-Image.webp",
   "sourceCover": "/blog/font-generator/Feature-Image.webp",
   "coverAlt": "Glitch Font Generator – Create Bold & Stylish Text Instantly",
@@ -58317,6 +58317,9 @@
     "rich": [
      "Our Glitch Font Generator makes it easy—just type your text, pick a bold style, and copy it wherever you need. No fancy tricks or coding required! With multiple bold font options, you can add a unique touch and make your text pop effortlessly."
     ]
+   },
+   {
+    "type": "fontTool"
    },
    {
     "type": "h2",
@@ -58686,65 +58689,60 @@
       [
        {
         "b": [
-         "Double-Struck Bold"
+         "Double-Struck"
         ]
        }
       ],
       [
-       "Unique bold text commonly seen in mathematical and academic contexts."
+       "Letters drawn with double lines, often seen in maths and on social media."
       ],
       [
-       "𝕭𝖔𝖑𝖉 𝖉𝖔𝖚𝖇𝖑𝖊-𝖘𝖙𝖗𝖚𝖈𝖐 𝖙𝖊𝖝𝖙."
+       "𝔻𝕠𝕦𝕓𝕝𝕖-𝕤𝕥𝕣𝕦𝕔𝕜 𝕥𝕖𝕩𝕥"
       ]
      ],
      [
       [
        {
         "b": [
-         "Retro Style"
+         "Sans-Serif Bold Italic"
         ]
        }
       ],
       [
-       "A pixelated, vintage-style font often seen in classic arcade games."
+       "Slanted bold letters, often used for a retro or gaming look."
       ],
       [
-       "📺 𝙍𝙚𝙩𝙧𝙤 𝙜𝙖𝙢𝙞𝙣𝙜 𝙫𝙞𝙗𝙚𝙨!"
+       "𝙍𝙚𝙩𝙧𝙤 𝙜𝙖𝙢𝙞𝙣𝙜 𝙫𝙞𝙗𝙚𝙨!"
       ]
      ],
      [
       [
        {
         "b": [
-         "Outlined Style"
+         "Strikethrough"
         ]
        }
       ],
       [
-       "A font with a bold outline effect, making text more defined."
+       "Draws a line through each letter."
       ],
       [
-       "✒️ ",
-       {
-        "b": [
-         "O̶u̶t̶l̶i̶n̶e̶d̶ ̶T̶e̶x̶t̶ ̶S̶t̶y̶l̶e̶"
-        ]
-       }
+       "S̶t̶r̶i̶k̶e̶t̶h̶r̶o̶u̶g̶h̶ ̶t̶e̶x̶t̶"
       ]
      ],
      [
       [
        {
         "b": [
-         "Futuristic Style"
+         "Fraktur"
         ]
        }
       ],
       [
-       "Modern, uppercase text with a high-tech and sci-fi feel."
+       "Old-style blackletter letters, lighter than Fraktur Bold."
       ],
       [
-       "🚀 𝔉𝔲𝔱𝔲𝔯𝔦𝔰𝔱𝔦𝔠 𝔗𝔢𝔵𝔱 𝔖𝔱𝔶𝔩𝔢 🚀"
+       "𝔉𝔯𝔞𝔨𝔱𝔲𝔯 𝔱𝔢𝔵𝔱"
       ]
      ]
     ]
@@ -59158,7 +59156,7 @@
    },
    {
     "type": "h3",
-    "text": "Twitter / X (Outlined Style)",
+    "text": "Twitter / X (Strikethrough Style)",
     "anchor": "_Twitter_X_Outlined_Style"
    },
    {
@@ -59382,16 +59380,6 @@
      {
       "b": [
        "Example:"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "b": [
-       "CopyEdit"
       ]
      }
     ]
@@ -74743,9 +74731,9 @@
   "routePath": "/blog/google-voice-bulk-texter",
   "sourceUrl": "https://www.smslocal.com/blog/google-voice-bulk-texter/",
   "sourceType": "post",
-  "title": "How to Use Google Voice Bulk Texter for Sending Bulk Texts With SmsLocal",
-  "metaTitle": "Google Voice Bulk Texter: #1 Free Bulk SMS Messages Provider",
-  "metaDescription": "Learn how to easily send bulk text messages using Google Voice for free - with tips to maximize contacts and stay compliant with google voice bulk texter.",
+  "title": "Google Voice Bulk Texter: Limits, Rules and Better Options",
+  "metaTitle": "Google Voice Bulk Texter: Limits and Better Options",
+  "metaDescription": "Can you send bulk texts with Google Voice? Learn what Google allows, why bulk texter extensions are risky and safer ways to text many people.",
   "keywords": "google voice bulk texter,bulk text google voice,bulk text messaging google voice,bulk texting google voice,bulk texter google voice",
   "category": "Bulk sms",
   "categories": [
@@ -74765,12 +74753,12 @@
   },
   "publishedISO": "2023-09-11T10:26:37",
   "modifiedISO": "2026-11-30T12:00:00",
-  "readTime": "15 min read",
-  "words": 3397,
-  "excerpt": "Introduction As a business owner, effective communication with your customers and clients is essential. Reaching people quickly and efficiently can make a big difference in your operations and success. However, the costs of mass texting services may be proh…",
+  "readTime": "3 min read",
+  "words": 531,
+  "excerpt": "Many people search for a “Google Voice bulk texter” because they want to send one text to a long list of people for free. Google Voice is not built for that, and using it that way can get your messages blocked.",
   "cover": "/blog/google-voice-bulk-texter/cxtt-1.webp",
   "sourceCover": "/blog/google-voice-bulk-texter/cxtt-1.webp",
-  "coverAlt": "How to Use Google Voice Bulk Texter for Sending Bulk Texts With SmsLocal",
+  "coverAlt": "Google Voice Bulk Texter: Limits, Rules and Better Options",
   "body": [
    {
     "type": "h2",
@@ -74780,796 +74768,194 @@
    {
     "type": "p",
     "rich": [
-     {
-      "b": [
-       "Important before you start: "
-      ]
-     },
-     "Google’s policy for Google Voice does not allow sending commercial or promotional messages to a large number of users, sending messages in bulk, or sending messages through an automated process such as a script. Doing so can put your Google Voice account at risk. ",
-     {
-      "a": "https://support.google.com/voice/answer/9230450",
-      "x": true,
-      "c": [
-       "Read Google’s policy"
-      ]
-     },
-     " before using any bulk tool. For business campaigns, use a service made for business messaging and send only to people who have opted in."
+     "Many people search for a “Google Voice bulk texter” because they want to send one text to a long list of people for free. Google Voice is not built for that, and using it that way can get your messages blocked."
     ]
    },
    {
     "type": "p",
     "rich": [
-     "As a business owner, effective communication with your customers and clients is essential. Reaching people quickly and efficiently can make a big difference in your operations and success. However, the costs of mass texting services may be prohibitive, especially for small businesses and startups working with tight budgets. Now there’s an easy, free solution."
+     "This guide explains what Google Voice allows, why bulk texting tools for it are risky, and what to use instead."
     ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice Bulk Texter allows you send ",
-     {
-      "a": "https://www.facebook.com/permalink.php?story_fbid=pfbid025AB8nev5hTzw6njtjzgaob3hyyMsNWfzCMm8tiarVPdLn3voJHDXLYVNZgR5gQtkl&id=100088309807965",
-      "x": true,
-      "c": [
-       "bulk SMS messages"
-      ]
-     },
-     ". Note that Google Voice’s own group messages allow up to 8 participants, including you. You likely already have a Google Voice number that you can use to send the texts."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "This simple tool provides an easy way to connect with your contacts and keep them engaged with your company. In just a few simple steps, you can craft and send personalized messages to everyone on your list."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Discover how Google Voice Bulk Texter can revolutionize your messaging and take your business communications to the next level, all without impacting your bottom line. The power of mass texting is now freely available to you."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/google-voice-bulk-texter/cxtx-1.webp",
-    "alt": "google voice bulk texter",
-    "width": 1344,
-    "height": 768
    },
    {
     "type": "h3",
     "text": "Key Takeaways",
-    "anchor": null
+    "anchor": "Key_Takeaways"
    },
    {
     "type": "ul",
     "items": [
      [
-      "Google Voice Bulk Texter is a free Chrome extension that sends bulk SMS from your Google Voice number."
+      "Google says Voice messaging is meant for one-to-one, personal conversations, not bulk messaging."
      ],
      [
-      "Google Voice’s own group messages allow up to 8 participants, including you."
+      "Its Acceptable Use Policy prohibits sending messages in bulk or through an automated process."
      ],
      [
-      "It works with verified mobile numbers in the U.S. and Canada, not landlines, VoIP lines or numbers abroad."
+      "A Google Voice group message can include up to 8 people, including you."
      ],
      [
-      "It is meant for personal, non-commercial messaging, not unsolicited bulk or marketing texts."
+      "For business messages to many people, use an SMS platform built for bulk sending, and get consent first."
      ]
     ]
    },
    {
     "type": "h2",
-    "text": "What Is Google Voice Bulk Texter?",
-    "anchor": "What_Is_Google_Voice_Bulk_Texter"
+    "text": "What Google Voice allows",
+    "anchor": "What_Google_Voice_allows"
    },
    {
     "type": "p",
     "rich": [
-     "Google Voice Bulk Texter is a free mass texting service that allows you to send SMS messages to groups of contacts. To use this service, you first need a Google Voice phone number which provides you a dedicated phone number for sending and receiving texts."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Once you have your Google Voice number, you can import your contacts into groups within the Google Voice platform. These groups, which you organize and name, will allow you to send mass ",
+     "Google Voice gives you a phone number you can use for calls and texts from the Voice app or ",
      {
-      "a": "/blog/how-to-attach-a-file-to-a-text-message/",
-      "x": false,
+      "a": "https://voice.google.com/",
+      "x": true,
       "c": [
-       "text messages"
+       "voice.google.com"
       ]
      },
-     " to multiple recipients at once. Some examples of groups you may create include:"
+     ". For texting, it supports:"
     ]
    },
    {
     "type": "ul",
     "items": [
      [
-      "Family"
+      "One-to-one text messages with your contacts."
      ],
      [
-      "Friends"
+      "Group messages with up to 8 people, including you (",
+      {
+       "a": "https://support.google.com/voice/answer/115116",
+       "x": true,
+       "c": [
+        "Google Voice Help"
+       ]
+      },
+      ")."
      ],
      [
-      "Employees"
-     ],
-     [
-      "Customers"
+      "Picture messages in many cases."
      ]
     ]
    },
    {
     "type": "p",
     "rich": [
-     "To ",
-     {
-      "a": "/blog/how-to-send-a-mass-text-on-iphone/",
-      "x": false,
-      "c": [
-       "send a mass text"
-      ]
-     },
-     ", open the Google Voice app or website and select the group you want to message. Type your message and send – it will be delivered to everyone in that group. Some key things to keep in mind:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Messages are limited to 160 characters. Keep your texts short and concise."
-     ],
-     [
-      "Replies will come back to your Google Voice number, not the recipients’ individual numbers. Let your contacts know to check that number for any replies or responses."
-     ],
-     [
-      "Group messages can have up to 8 participants, including you."
-     ],
-     [
-      "Google Voice is meant for personal use and has some limits on mass messaging to prevent spam. Don’t overuse the service or your account could be restricted."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Using Google Voice to send mass texts is an easy, free ",
-     {
-      "a": "/blog/efficient-auto-text-sender-solutions/",
-      "x": false,
-      "c": [
-       "solution for personal or small business"
-      ]
-     },
-     " use. Set up your groups, craft your messages, and reach all your important contacts with just a few taps."
+     "Google does not publish a fixed daily texting limit. Its help pages say Voice may temporarily stop you from sending messages if you send many in a short time, or if people mark your messages as spam."
     ]
    },
    {
     "type": "h2",
-    "text": "Benefits of Using Google Voice for Bulk Texting",
-    "anchor": "Benefits_of_Using_Google_Voice_for_Bulk_Texting"
+    "text": "Why “bulk texter” tools for Google Voice are risky",
+    "anchor": "Why_bulk_texter_tools_for_Google_Voice_are_risky"
    },
    {
     "type": "p",
     "rich": [
-     "Using Google Voice for ",
+     "Some browser extensions and scripts promise to send hundreds of texts through Google Voice. Before you try one, know the risks:"
+    ]
+   },
+   {
+    "type": "ul",
+    "items": [
+     [
+      "It breaks Google’s rules. The ",
+      {
+       "a": "https://support.google.com/voice/answer/9230450",
+       "x": true,
+       "c": [
+        "Google Voice Acceptable Use Policy"
+       ]
+      },
+      " lists sending messages in bulk, sending them through an automated process and sending promotional messages to many people as prohibited."
+     ],
+     [
+      "Messages can be blocked. Google says bulk messaging can lead to messages being flagged as spam and blocked."
+     ],
+     [
+      "You can lose your number. The policy says Google may reclaim a Voice number that is not used as intended."
+     ],
+     [
+      "Your account security matters. Check what access any extension asks for. Never turn off two-step verification to make a tool work."
+     ]
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Better ways to text many people",
+    "anchor": "Better_ways_to_text_many_people"
+   },
+   {
+    "type": "h3",
+    "text": "For a small personal group",
+    "anchor": "For_a_small_personal_group"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "If you only need to reach a few people, send a group message of up to 8 people, or send separate messages one at a time."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "For a business",
+    "anchor": "For_a_business"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "Businesses that need to reach a list of customers should use an SMS platform designed for bulk messaging. These services are built to send to large lists, handle opt-outs and give delivery reports. SMSLocal offers ",
      {
       "a": "/products/channels/sms-broadcasting/",
       "x": false,
       "c": [
-       "bulk SMS"
+       "SMS broadcasting"
       ]
      },
-     " messaging provides several key benefits for businesses and organizations."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Cost Savings",
-    "anchor": "Cost_Savings"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice is a free service, so you can send mass texts at no cost. This can save you hundreds or even thousands of dollars per month compared to using a paid bulk SMS provider."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Reach Broad Audiences",
-    "anchor": "Reach_Broad_Audiences"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice group messages can have up to 8 participants, including you. Google says Voice isn’t intended for bulk messaging, which can result in messages being reported as spam and blocked."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Track Opens and Replies",
-    "anchor": "Track_Opens_and_Replies"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With Google Voice, you’ll receive delivery receipts for all messages sent so you know exactly how many people received your texts. You can also view replies in real time within the Google Voice interface. This helps ensure your messages are being opened and allows you to respond to questions or comments right away."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Customize Messages",
-    "anchor": "Customize_Messages"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You have full control over the content and formatting of your bulk messages. You can include links, emojis, images, and more. You can also save frequently used messages as templates to reuse and modify as needed. This flexibility allows you to craft targeted, engaging messages for your recipients."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Seamless Integrations",
-    "anchor": "Seamless_Integrations"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice integrates with Gmail and other G Suite apps, making it easy to import groups and contacts. It also offers an API for building custom integrations with your existing systems and software. These integrations can help automate your messaging workflows and save time."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/google-voice-bulk-texter/cxtv.webp",
-    "alt": "google voice bulk texter",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "h2",
-    "text": "How to Set Up Google Voice for Bulk Text Messaging",
-    "anchor": "How_to_Set_Up_Google_Voice_for_Bulk_Text_Messaging"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To use Google Voice for sending bulk text messages, you’ll first need to set up an account and enable text messaging."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Sign up for a Google Voice number",
-    "anchor": "Sign_up_for_a_Google_Voice_number"
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Go to voice.google.com and select “Get a Voice number”. Follow the prompts to get a free phone number."
-     ],
-     [
-      "Download the Google Voice app on your mobile device or computer. Sign in with your Google account to access your new number."
-     ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Enable text messaging",
-    "anchor": "Enable_text_messaging"
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "In the Google Voice app or on the website, go to Settings or Preferences."
-     ],
-     [
-      "Select “Text messaging” or “SMS”. Turn on text messaging for your Google Voice number."
-     ],
-     [
-      "Google Voice uses your mobile carrier or Wi-Fi connection to send and receive texts for free in the U.S. International texts may incur carrier charges."
-     ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Link your mobile number (optional)",
-    "anchor": "Link_your_mobile_number_optional"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You can link your mobile number to your ",
-     "Google Voice",
-     " number so that texts sent to either number will appear in the Google Voice app. This allows you to use your Google Voice number for texting while still receiving texts sent to your mobile number."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
+     " for this. Check the ",
      {
-      "b": [
-       "To link a number:"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "In the Google Voice app or on the website, go to Settings or Preferences. Select “Phones” or “Linked numbers”."
-     ],
-     [
-      "Tap “Add another number” or “Add a linked number”."
-     ],
-     [
-      "Enter your mobile number and the verification code Google Voice sends to that number."
-     ],
-     [
-      "Once verified, your mobile number will appear as a linked number. Texts to both your mobile number and your Google Voice number will appear in the Google Voice app."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice group messages can have up to 8 participants, including you, and Google says the service isn’t intended for bulk messaging."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Configuring the Google Voice Bulk Texter Chrome Extension",
-    "anchor": "Configuring_the_Google_Voice_Bulk_Texter_Chrome_Extension"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To configure the Google Voice Bulk Texter Chrome extension, follow these steps:"
-    ]
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Go to the Google Voice website and log in to your account. Then, click the menu icon in the top left corner and select “Settings”."
-     ]
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Chrome Extension Permissions",
-    "anchor": "Chrome_Extension_Permissions"
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Scroll down to the “Chrome Extension Permissions” section. Here, you’ll need to enable the Google Voice Bulk Texter extension by clicking “Allow”. This gives the extension access to your Google Voice account so it can send SMS messages on your behalf."
-     ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Default Settings",
-    "anchor": "Default_Settings"
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Next, click the extension icon in your Chrome toolbar to open its popup window. Go to the “Default Settings” tab. Here, you can configure options like:"
-     ],
-     [
-      "Default sender name: The name recipients will see for messages. Usually your full name or business name."
-     ],
-     [
-      "Message type: Choose between promotional, transactional or personal message types. This helps avoid spam filters."
-     ],
-     [
-      "Default message: A default message to use when composing new campaigns. You can leave this blank."
-     ],
-     [
-      "Character encoding: Choose between Unicode (UTF-8) or GSM 7-bit default encoding. UTF-8 supports all characters but may not work on some older phones. GSM 7-bit has more limited character support but the widest device compatibility."
-     ],
-     [
-      "Enable click tracking: Select this to track clicks on links in your messages. Link stats will show in campaign reports."
-     ],
-     [
-      "Make any changes needed to the default settings and click “Save” at the bottom of the popup window. Your ",
-      {
-       "a": "/blog/what-does-bulk-mean-in-text/",
-       "x": false,
-       "c": [
-        "Google Voice Bulk Texter"
-       ]
-      },
-      " extension is now configured and ready to use for sending mass SMS text messages."
-     ]
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/google-voice-bulk-texter/cxtr.webp",
-    "alt": "google voice bulk texter",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "h2",
-    "text": "Sending Bulk SMS Messages With Google Voice",
-    "anchor": "Sending_Bulk_SMS_Messages_With_Google_Voice"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To send bulk SMS messages with Google Voice, follow these steps:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Set up your Google Voice number",
-    "anchor": "Set_up_your_Google_Voice_number"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Sign in to voice.google.com and verify or set up your Google Voice phone number to use for sending mass texts. This number will appear as the sender for recipients."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Build your contact list",
-    "anchor": "Build_your_contact_list"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Compile the mobile numbers you want to text in a spreadsheet or text file. Only use numbers that have explicitly opted-in to receive messages from you. Each number should be on its own line."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Compose your message",
-    "anchor": "Compose_your_message"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In the Google Voice interface, click “Send SMS” to start a new text conversation. Draft your message, keeping it under 160 characters since longer messages may be split into multiple texts. Proofread carefully to ensure clarity, accuracy, and compliance with regulations."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Import and send your list",
-    "anchor": "Import_and_send_your_list"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Click the menu icon next to the recipient field. Select “Import & send SMS” to upload your contact list. Choose the file with your mobile numbers and click “Send SMS” to transmit your message to all recipients simultaneously."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Monitor delivery reports",
-    "anchor": "Monitor_delivery_reports"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Check the “History” tab in Google Voice to view delivery reports for your mass text. Any undelivered messages will be shown here so you can follow up or remove invalid numbers from your list. Record the details of your SMS campaign for compliance and optimization of future messaging."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With some setup and planning, Google Voice Bulk Texter provides an easy way to connect with many people at once. Exercise caution to avoid spamming mobile users and be transparent in your messaging practices. Used responsibly, bulk SMS can be an effective communication tool for businesses, organizations, and individuals."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Tips for Effective Bulk Text Campaigns",
-    "anchor": "Tips_for_Effective_Bulk_Text_Campaigns"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To run an effective bulk SMS campaign and achieve the best results, keep the following tips in mind:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Focus on Relevance",
-    "anchor": "Focus_on_Relevance"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Only send messages that are relevant and useful to your subscribers. Keep content targeted and avoid spamming people with irrelevant offers or announcements. Provide value by sharing important updates, news, deals, or resources your audience will appreciate receiving."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Personalize Your Messages",
-    "anchor": "Personalize_Your_Messages"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "While sending bulk messages, use personalization to make each recipient feel like the message was tailored just for them. Include their first name in the greeting or mention specific details that are relevant to them. Personalized messages tend to get higher open and click-through rates."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Optimize Message Length",
-    "anchor": "Optimize_Message_Length"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Aim for messages between 100 to 160 characters for the best results. Shorter messages are more likely to be read, but you want to include enough information to compel the reader to take action. If needed, you can split longer messages into two parts. Just be sure to clearly label them “Part 1 of 2” and “Part 2 of 2” so recipients understand it is one message."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Schedule Carefully",
-    "anchor": "Schedule_Carefully"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Consider when your audience is most likely to read and engage with your messages. For most people, mid-morning or midday during the workweek is an ideal time. Avoid sending messages too early in the morning or late in the evening. Scheduling bulk messages at optimal times will maximize your open and click rates."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Include a Call-to-Action",
-    "anchor": "Include_a_Call-to-Action"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Always end your bulk SMS messages with a clear call-to-action that tells recipients what to do next. For example, direct them to click a link to read more, visit your website, contact your business, or take advantage of an offer or promotion. A compelling CTA gives people a reason to engage further with your message."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Track and Optimize",
-    "anchor": "Track_and_Optimize"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Use your SMS service’s analytics tools to see metrics like open rates, click-through rates, and conversions for your bulk messaging campaigns. Look for any messages that underperformed and make tweaks to improve them for next time. Over time, you’ll determine the best days, times, content, length, and CTAs for your audience."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/google-voice-bulk-texter/cxtq.webp",
-    "alt": "bulk text messaging google voice",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "h2",
-    "text": "Troubleshooting Common Google Voice Bulk Texter Issues",
-    "anchor": "Troubleshooting_Common_Google_Voice_Bulk_Texter_Issues"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "At some point, you may encounter issues while using Google Voice Bulk Texter. Here are some common problems and how to resolve them:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Account Access Issues",
-    "anchor": "Account_Access_Issues"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If you’re having trouble accessing your Google Voice account through the Google Voice Bulk Texter app, try the following:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "• Make sure you’re using the correct Google Voice account email and password. Double check that there are no typos."
-     ],
-     [
-      "• Keep two-factor authentication turned on. If a tool only works when it is turned off, do not use that tool."
-     ],
-     [
-      "• Clear your browser’s cache and cookies, then try logging in again. This can fix issues caused by outdated login data."
-     ],
-     [
-      "• As a last resort, you may need to change your Google Voice password. Make sure to update it in the Google Voice Bulk Texter app as well."
-     ],
-     [
-      "SMS Not Sending"
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If your SMS messages are not sending to recipients, there are a few possibilities:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "• Double check that you have sufficient SMS credits in your Google Voice account to cover the number of messages you’re trying to send. You need at least 1 SMS credit per message."
-     ],
-     [
-      "• Confirm the phone numbers you’re sending to are properly formatted. They should be 10-digit numbers for US/Canada or start with a + and ",
-      {
-       "a": "/country-code/kiribati/",
-       "x": false,
-       "c": [
-        "country code"
-       ]
-      },
-      " for international numbers."
-     ],
-     [
-      "• Try sending to just one recipient at a time to check if there are any issues with particular numbers. This can help determine if certain recipients are causing the problem."
-     ],
-     [
-      "• As a last resort, you may need to contact Google Voice support to report the issue. Provide details on the error messages you’re receiving and the steps you’ve already tried. They should be able to determine if there are any problems on their end."
-     ],
-     [
-      "• If the issue continues, you may want to try an alternative service for your SMS messaging needs. Google Voice Bulk Texter relies solely on the Google Voice platform, so if there are ongoing service disruptions, it can impact the app’s functionality."
-     ]
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Alternatives to Google Voice for Bulk Text Messaging",
-    "anchor": "Alternatives_to_Google_Voice_for_Bulk_Text_Messaging"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If Google Voice does not meet your needs or budget for mass texting, there are several alternative services to consider:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Twilio",
-    "anchor": "Twilio"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Twilio is a popular API for adding messaging, voice, and video features to web and mobile applications. They offer a robust SMS API for sending bulk text messages. Pricing starts at $0.0075 per message. Twilio is a great choice if you need a more customized solution or require additional communication channels like voice and video."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "TextMagic",
-    "anchor": "TextMagic"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "TextMagic is an SMS gateway and mass texting service designed for businesses. They provide an easy-to-use interface for sending bulk SMS messages and managing contacts. TextMagic offers flexible pay-as-you-go pricing at $0.05 per message. They also have monthly plans available if you need to send high volumes."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Plivo",
-    "anchor": "Plivo"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Plivo is a global cloud communication platform providing SMS, voice, and video APIs. Their SMS API enables sending high-volume bulk text messages for alerting and notification use cases. Plivo has a simple pay-as-you-go pricing model at $0.007 per SMS message. They are a popular choice for enterprises requiring a reliable, scalable messaging solution."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "SAP Digital Interconnect",
-    "anchor": "SAP_Digital_Interconnect"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Formerly known as SAP Mobile Services, SAP Digital Interconnect provides cloud-based communication services including SMS, voice, email, and push notifications. Their SMS messaging platform can be used for high-volume bulk texting worldwide. Pricing for SMS messaging starts at $0.06 per message. SAP Digital Interconnect may be a good fit if you already use other SAP enterprise solutions."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In summary, there are capable and affordable alternatives to Google Voice for your mass texting needs. Evaluate options based on your specific use case, volume requirements, and budget to choose a service that suits you best. With the range of choices available today for bulk SMS messaging, you can find a solution to meet any need."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/google-voice-bulk-texter/cxty.webp",
-    "alt": "bulk text google voice",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "h2",
-    "text": "The Future of Google Voice Bulk Texter",
-    "anchor": "The_Future_of_Google_Voice_Bulk_Texter"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With Google Voice Bulk Texter quickly becoming a ",
-     {
-      "a": "/blog/what-does-mk-mean/",
+      "a": "/pricing/",
       "x": false,
       "c": [
-       "popular choice for free mass texting"
+       "pricing page"
       ]
      },
-     ", the future looks bright. As the service continues to expand, several promising developments are on the horizon."
+     " for current rates."
     ]
    },
    {
-    "type": "h3",
-    "text": "Improved User Experience",
-    "anchor": "Improved_User_Experience"
+    "type": "h2",
+    "text": "Before you send bulk texts on any platform",
+    "anchor": "Before_you_send_bulk_texts_on_any_platform"
    },
    {
-    "type": "p",
-    "rich": [
-     "The Google Voice Bulk Texter interface will likely become even more intuitive and user-friendly over time. Expect simplified menus, dashboard customization options, and enhanced account management features. The ability to save frequently used groups and messages will streamline the process of sending bulk SMS texts."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Increased Message Volume",
-    "anchor": "Increased_Message_Volume"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice Bulk Texter currently allows up to 1,000 free text messages per day. This threshold may be raised in the coming years to accommodate the needs of larger organizations and more frequent marketing campaigns. If limits are adjusted, Google Voice Bulk Texter will remain a free platform but may offer affordable paid plans with higher daily message volumes for professional users."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Advanced Analytics",
-    "anchor": "Advanced_Analytics"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Voice Bulk Texter provides basic metrics like delivery rates and click-through rates. Future versions could incorporate more sophisticated analytics such as geolocation data, optimal sending times, and responses by recipient demographics. Access to enhanced data and insights would empower marketers to improve engagement and target key audiences more effectively."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "API Integration",
-    "anchor": "API_Integration"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For developers, Google Voice Bulk Texter may release an API to facilitate integration with other applications and services. An API would allow bulk texting functionality to be embedded within a company’s existing tools and workflows. Businesses could automatically trigger SMS alerts and notifications ",
-     {
-      "a": "https://www.hubspot.com/products/crm",
-      "x": true,
-      "c": [
-       "through their CRM"
-      ]
-     },
-     ", ecommerce, or project management platforms."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The continued progress of Google Voice Bulk Texter will broaden its appeal and value for personal and professional use. With an ever-improving experience and new capabilities on the horizon, Google Voice Bulk Texter is poised to become the preeminent free mass texting solution. Marketers, organizations, and individuals alike will benefit from the platform’s ongoing innovation and growth."
+    "type": "ul",
+    "items": [
+     [
+      "Get permission from each person before you text them, and keep a record of it."
+     ],
+     [
+      "Tell people how to stop the messages, for example by replying STOP, and remove them quickly when they do."
+     ],
+     [
+      "Follow the law where your recipients live. In the US, many marketing texts are covered by the TCPA (",
+      {
+       "a": "https://www.fcc.gov/general/telemarketing-and-robocalls",
+       "x": true,
+       "c": [
+        "FCC"
+       ]
+      },
+      ")."
+     ],
+     [
+      "Send at reasonable times in the recipient’s time zone."
+     ],
+     [
+      "Say who you are in the message."
+     ]
     ]
    },
    {
@@ -75580,57 +74966,33 @@
    {
     "type": "p",
     "rich": [
-     "You now have all the information you need to use Google Voice Bulk Texter for fast, free mass texting. This innovative service can help small businesses, nonprofits, schools, and organizations of all kinds reach their contacts and customers efficiently."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With a few simple steps, you’ll be sending bulk SMS messages to connect with your audience in an affordable, eco-friendly way. Why waste time and money on expensive texting services when this easy-to-use tool is available at no cost? Take advantage of Google Voice Bulk Texter today to spread your message to the masses."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The possibilities for enhanced communication and engagement are endless."
+     "Google Voice works well for personal texting, but it is not a bulk texting service, and tools that try to make it one go against Google’s rules. For messages to many people, use a platform built for bulk SMS and only text people who have agreed to hear from you."
     ]
    }
   ],
   "faqs": [
    {
-    "q": "What phone numbers can I text?",
+    "q": "Can I send bulk texts with Google Voice?",
     "rich": [
-     "You can send bulk SMS text messages to verified mobile phone numbers in the U.S. and Canada. Landline numbers, VOIP lines, and phone numbers outside North America are not supported."
+     "No. Google says Voice messaging is for one-to-one, personal conversations, and its Acceptable Use Policy prohibits bulk and automated messaging."
     ]
    },
    {
-    "q": "How many texts can I send at once?",
+    "q": "How many people can be in a Google Voice group text?",
     "rich": [
-     "The free version of Google Voice Bulk Texter allows you to send up to 100 SMS text messages per day and 50 messages per hour from your Google Voice number. If you need to send more texts, you can upgrade to a paid plan with higher limits."
+     "Up to 8 people, including you, according to Google Voice Help."
     ]
    },
    {
-    "q": "Are there any costs involved in bulk texter google voice?",
+    "q": "Does Google Voice have a daily texting limit?",
     "rich": [
-     "Google Voice Bulk Texter is free to use for limited bulk SMS messaging. However, standard carrier text messaging rates may apply to recipients. Google Voice does not charge you for sending the texts from your Google Voice number. If you frequently need to send high volumes of texts, you may want to consider a paid plan to avoid additional carrier charges for recipients."
+     "Google does not publish a fixed number. It says Voice may temporarily stop you from sending if you send many messages in a short time or if people mark them as spam."
     ]
    },
    {
-    "q": "Can I use bulk text messaging google voice for spam or marketing?",
+    "q": "What should a business use instead?",
     "rich": [
-     "No, Google Voice Bulk Texter should only be used for personal SMS messaging and non-commercial purposes. Sending unsolicited bulk spam or marketing texts is against Google’s terms of service and could result in suspension of your Google account."
-    ]
-   },
-   {
-    "q": "Is my account information secure with bulk texting google voice?",
-    "rich": [
-     "Google Voice Bulk Texter uses OAuth to access your Google account and send texts from your Google Voice number. The Chrome extension itself does not access or store your Google account password or other private information. However, you should still take normal precautions to keep your Google account secure."
-    ]
-   },
-   {
-    "q": "How do I get started with bulk text google voice?",
-    "rich": [
-     "To use Google Voice Bulk Texter, install the free Chrome extension, connect it to your Google Voice account, add recipient phone numbers, enter your message, and send your bulk SMS text! Detailed setup instructions can be found on the Google Voice Bulk Texter website."
+     "An SMS platform built for bulk messaging, which can handle large lists, opt-outs and delivery reports. Only text people who have given permission."
     ]
    }
   ]
@@ -86215,9 +85577,9 @@
   },
   "publishedISO": "2024-09-14T07:30:07",
   "modifiedISO": "2026-04-20T10:30:27",
-  "readTime": "10 min read",
-  "words": 2157,
-  "excerpt": "Introduction Sending SMS through PHP offers a streamlined way for developers to integrate messaging capabilities directly into their web applications. Whether it’s sending notifications, alerts, or marketing messages, the flexibility of PHP combined with SM…",
+  "readTime": "11 min read",
+  "words": 2236,
+  "excerpt": "Sending SMS through PHP offers a streamlined way for developers to integrate messaging capabilities directly into their web applications. Whether it’s sending notifications, alerts, or marketing messages, the flexibility of PHP combined with SMS gateways…",
   "cover": "/blog/send-sms-through-php/6.webp",
   "sourceCover": "/blog/send-sms-through-php/6.webp",
   "coverAlt": "Send SMS Through PHP: Setup, Security, API & Two-Way Messaging",
@@ -86604,7 +85966,7 @@
    {
     "type": "p",
     "rich": [
-     "First, ensure you have a functioning PHP environment on your server or local machine. You’ll also need to create an account with an SMS gateway provider, such as Twilio or Nexmo. After signing up, you’ll receive an API key, which is necessary to authenticate and send SMS through the provider’s API."
+     "First, make sure PHP is installed on your server or computer with the cURL extension turned on. You’ll also need an account with an SMS provider. After signing up, you get an API key, which you use to authenticate every request."
     ]
    },
    {
@@ -86649,6 +86011,57 @@
     "alt": "Step-by-Step Guide: Setting Up PHP to Send SMS",
     "width": 1280,
     "height": 720
+   },
+   {
+    "type": "h3",
+    "text": "PHP Example: Send an SMS With cURL",
+    "anchor": "PHP_Example_Send_an_SMS_With_cURL"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "This example uses PHP’s built-in cURL extension, so you don’t need to install a library. It sends one message with the SMSLocal API: a POST request with your access key in a Token header and a JSON body with from, to and content."
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "php",
+    "text": "<?php\n// Send one SMS with the SMSLocal API.\n// Keep your access key in an environment variable, not in your code.\n$token = getenv('SMSLOCAL_TOKEN');\n\n$payload = json_encode([\n    'from'    => 'SMSLOCAL',       // your sender ID\n    'to'      => '14155550123',    // number with country code, no +\n    'content' => 'Your code is 481920.',\n]);\n\n$ch = curl_init('https://secure.smslocal.com/api/service/enterprise-service/external/sms');\ncurl_setopt_array($ch, [\n    CURLOPT_POST           => true,\n    CURLOPT_HTTPHEADER     => ['Token: ' . $token, 'Content-Type: application/json'],\n    CURLOPT_POSTFIELDS     => $payload,\n    CURLOPT_RETURNTRANSFER => true,\n    CURLOPT_TIMEOUT        => 15,\n]);\n$body   = curl_exec($ch);\n$status = curl_getinfo($ch, CURLINFO_HTTP_CODE);\n$error  = curl_error($ch);\ncurl_close($ch);\n\nif ($body === false) {\n    exit('Request failed: ' . $error);\n}\n\n$result = json_decode($body, true);\nif ($status >= 200 && $status < 300 && isset($result['errorcode']) && (int) $result['errorcode'] === 0) {\n    echo 'Accepted. Message ID: ' . $result['msgid'];\n} else {\n    echo 'Not sent (HTTP ' . $status . '): ' . $body;\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "When the message is accepted, the API returns a message ID (msgid) and an errorcode of 0:"
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "json",
+    "text": "{\n  \"msgid\": \"9f2a7c10\",\n  \"errorcode\": 0\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "Save the msgid with your own record. A delivery report with the same msgid is sent to your ",
+      {
+       "a": "/developers/webhooks/",
+       "x": false,
+       "c": [
+        "callback URL"
+       ]
+      },
+      " when the message is delivered or fails. See the ",
+      {
+       "a": "/developers/api-reference/",
+       "x": false,
+       "c": [
+        "API reference"
+       ]
+      },
+      " for the full list of fields."
+     ]
+    ]
    },
    {
     "type": "h3",
@@ -87152,15 +86565,7 @@
    {
     "type": "p",
     "rich": [
-     "Effectively managing your contacts is a crucial step in ",
-     {
-      "a": "https://www.facebook.com/permalink.php?story_fbid=pfbid025AB8nev5hTzw6njtjzgaob3hyyMsNWfzCMm8tiarVPdLn3voJHDXLYVNZgR5gQtkl&id=100088309807965",
-      "x": true,
-      "c": [
-       "successful bulk text messaging"
-      ]
-     },
-     ". Importing contact lists efficiently is essential to avoid errors and ensure accurate delivery. Organizing contacts into groups or segments allows for targeted and personalized messaging, increasing engagement and response rates. Additionally, maintaining and ",
+     "Effectively managing your contacts is a crucial step in successful bulk text messaging. Importing contact lists efficiently is essential to avoid errors and ensure accurate delivery. Organizing contacts into groups or segments allows for targeted and personalized messaging, increasing engagement and response rates. Additionally, maintaining and ",
      {
       "a": "/blog/create-an-sms-database/",
       "x": false,
@@ -87268,9 +86673,7 @@
    {
     "type": "p",
     "rich": [
-     "Ensuring message delivery and avoiding spam filters are essential for the success of your ",
-     "bulk",
-     " text messaging campaigns. Complying with strict anti-spam regulations helps protect your business reputation and ensures that your messages reach the intended recipients."
+     "Ensuring message delivery and avoiding spam filters are essential for the success of your bulk text messaging campaigns. Complying with strict anti-spam regulations helps protect your business reputation and ensures that your messages reach the intended recipients."
     ]
    },
    {
@@ -100289,9 +99692,9 @@
   },
   "publishedISO": "2023-12-27T09:52:56",
   "modifiedISO": "2026-11-27T12:00:00",
-  "readTime": "13 min read",
-  "words": 2813,
-  "excerpt": "Effective communication is crucial for businesses to establish and maintain relationships with their clients. SMS has proven to be an efficient and reliable means of communication, and with the help of Send SMS API PHP, businesses can now integrate powerful…",
+  "readTime": "16 min read",
+  "words": 3111,
+  "excerpt": "Effective communication is crucial for businesses to establish and maintain relationships with their clients. SMS has proven to be an efficient and reliable means of communication, and with the help of Send SMS API PHP, businesses can now integrate…",
   "cover": "/blog/send-sms-api-php/Send-SMS-API-PHP.png",
   "sourceCover": "/blog/send-sms-api-php/Send-SMS-API-PHP.png",
   "coverAlt": "Send SMS API PHP: 5 Quick Steps for Powerful Messaging",
@@ -100836,32 +100239,24 @@
    },
    {
     "type": "h3",
-    "text": "Step 2: Obtain API Credentials",
-    "anchor": "Step_2_Obtain_API_Credentials"
+    "text": "Step 2: Get Your API Access Key",
+    "anchor": "Step_2_Get_Your_API_Access_Key"
    },
    {
     "type": "p",
     "rich": [
-     "Log in to the SMS API account and get the API credentials, including the API access key and API access secret, which allow you to authenticate requests to the API."
+     "Log in to your account and get your API access key. SMSLocal uses one key, sent in a Token header with every request. Keep it secret and store it outside your code, for example in an environment variable."
     ]
    },
    {
     "type": "h3",
-    "text": "Step 3: Generate API Endpoint URLs",
-    "anchor": "Step_3_Generate_API_Endpoint_URLs"
+    "text": "Step 3: Use the Send Endpoint",
+    "anchor": "Step_3_Use_the_Send_Endpoint"
    },
    {
     "type": "p",
     "rich": [
-     "Generate API endpoint URLs for the ",
-     {
-      "a": "/blog/what-is-an-sms/",
-      "x": false,
-      "c": [
-       "SMS messaging service"
-      ]
-     },
-     " that you want to use. A PHP SMS API supports multiple endpoints for different messaging services."
+     "To send a message, make a POST request to https://secure.smslocal.com/api/service/enterprise-service/external/sms."
     ]
    },
    {
@@ -100872,7 +100267,7 @@
    {
     "type": "p",
     "rich": [
-     "Format the message you want to send using the appropriate API endpoint, authentication credentials, and message parameters. Use the JSON syntax to structure the message and include all required fields."
+     "Send the message as JSON with three fields: from (your sender ID), to (the number with its country code) and content (the text)."
     ]
    },
    {
@@ -100883,15 +100278,58 @@
    {
     "type": "p",
     "rich": [
-     "Handle any API error responses and HTTP status ",
-     {
-      "a": "/blog/251-area-code/",
-      "x": false,
-      "c": [
-       "codes returned from Send SMS"
-      ]
-     },
-     " API PHP. Use appropriate error-handling mechanisms to ensure that your application can handle any issues related to messaging."
+     "Check the HTTP status and the errorcode in the response. An errorcode of 0 means the message was accepted. Log anything else so you can find the problem."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "PHP Example: Send One SMS",
+    "anchor": "PHP_Example_Send_One_SMS"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "This example uses PHP’s built-in cURL extension, so you don’t need to install a library. It sends one message with the SMSLocal API: a POST request with your access key in a Token header and a JSON body with from, to and content."
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "php",
+    "text": "<?php\n// Send one SMS with the SMSLocal API.\n// Keep your access key in an environment variable, not in your code.\n$token = getenv('SMSLOCAL_TOKEN');\n\n$payload = json_encode([\n    'from'    => 'SMSLOCAL',       // your sender ID\n    'to'      => '14155550123',    // number with country code, no +\n    'content' => 'Your code is 481920.',\n]);\n\n$ch = curl_init('https://secure.smslocal.com/api/service/enterprise-service/external/sms');\ncurl_setopt_array($ch, [\n    CURLOPT_POST           => true,\n    CURLOPT_HTTPHEADER     => ['Token: ' . $token, 'Content-Type: application/json'],\n    CURLOPT_POSTFIELDS     => $payload,\n    CURLOPT_RETURNTRANSFER => true,\n    CURLOPT_TIMEOUT        => 15,\n]);\n$body   = curl_exec($ch);\n$status = curl_getinfo($ch, CURLINFO_HTTP_CODE);\n$error  = curl_error($ch);\ncurl_close($ch);\n\nif ($body === false) {\n    exit('Request failed: ' . $error);\n}\n\n$result = json_decode($body, true);\nif ($status >= 200 && $status < 300 && isset($result['errorcode']) && (int) $result['errorcode'] === 0) {\n    echo 'Accepted. Message ID: ' . $result['msgid'];\n} else {\n    echo 'Not sent (HTTP ' . $status . '): ' . $body;\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "When the message is accepted, the API returns a message ID (msgid) and an errorcode of 0:"
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "json",
+    "text": "{\n  \"msgid\": \"9f2a7c10\",\n  \"errorcode\": 0\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "Save the msgid with your own record. A delivery report with the same msgid is sent to your ",
+      {
+       "a": "/developers/webhooks/",
+       "x": false,
+       "c": [
+        "callback URL"
+       ]
+      },
+      " when the message is delivered or fails. See the ",
+      {
+       "a": "/developers/api-reference/",
+       "x": false,
+       "c": [
+        "API reference"
+       ]
+      },
+      " for the full list of fields."
+     ]
     ]
    },
    {
@@ -102379,9 +101817,9 @@
   "routePath": "/blog/text-message-forwarding-with-our-easy-guide",
   "sourceUrl": "https://www.smslocal.com/blog/text-message-forwarding-with-our-easy-guide/",
   "sourceType": "post",
-  "title": "Master Text Message Forwarding with our Easy Guide",
-  "metaTitle": "Text Message Forwarding: 5 Best Smart Ways to Enhance",
-  "metaDescription": "Discover text message forwarding conveniences with us! Our easy guide at Smslocal will empower you to manage your messages like never before.",
+  "title": "Text Message Forwarding: How to Forward Texts on iPhone and Android",
+  "metaTitle": "Text Message Forwarding on iPhone and Android",
+  "metaDescription": "How to forward a text on iPhone and Android, how to see iPhone texts on your Mac or iPad, and how businesses route customer replies.",
   "keywords": " Text Message Forwarding",
   "category": "SMS Insights",
   "categories": [],
@@ -102398,1163 +101836,212 @@
   },
   "publishedISO": "2023-10-16T17:27:17",
   "modifiedISO": "2026-11-30T12:00:00",
-  "readTime": "20 min read",
-  "words": 4484,
-  "excerpt": "Text message forwarding is a powerful tool for staying in sync and communicating seamlessly. At Smslocal, we offer an easy guide to help you master this essential skill. Mastering text message forwarding is an essential skill for staying in sync and communi…",
+  "readTime": "3 min read",
+  "words": 563,
+  "excerpt": "“Text message forwarding” can mean two different things: sending a copy of a message to someone else, or having your texts show up on another device. This guide covers both, on iPhone and Android, and explains how businesses handle replies from customers.",
   "cover": "/blog/text-message-forwarding-with-our-easy-guide/jb9g.jpg",
   "sourceCover": "/blog/text-message-forwarding-with-our-easy-guide/jb9g.jpg",
-  "coverAlt": "Master Text Message Forwarding with our Easy Guide",
+  "coverAlt": "Text Message Forwarding: How to Forward Texts on iPhone and Android",
   "body": [
    {
-    "type": "p",
-    "rich": [
-     {
-      "b": [
-       "Text message forwarding"
-      ]
-     },
-     " is a powerful tool for staying in sync and communicating seamlessly. At ",
-     {
-      "a": "https://www.facebook.com/profile.php?id=100088309807965",
-      "x": true,
-      "c": [
-       {
-        "b": [
-         "Smslocal"
-        ]
-       }
-      ]
-     },
-     ", we offer an easy guide to help you master this essential skill."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Mastering ",
-     {
-      "b": [
-       "text message forwarding"
-      ]
-     },
-     " is an essential skill for staying in sync and communicating effectively. For Android devices, users can easily forward a text message by selecting the message, tapping the three vertical dots, and choosing “Forward” to select the contact or create a new message. iPhone users can forward a ",
-     {
-      "a": "/blog/recover-deleted-text-messages/",
-      "x": false,
-      "c": [
-       "text by pressing and holding the message"
-      ]
-     },
-     ", selecting “More…”, tapping the arrow icon, and entering the recipient’s name."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Alternatively, a texting service like SimpleTexting offers convenient methods for forwarding messages, including Account Level Forwarding and ",
-     {
-      "b": [
-       "Keyword Opt-In Forwarding"
-      ]
-     },
-     ". These methods allow users to forward all incoming messages or specific keywords to their email or text notifications. SimpleTexting also provides the option to text-enable existing landline numbers or create new numbers for ",
-     {
-      "a": "/blog/how-to-attach-a-file-to-a-text-message/",
-      "x": false,
-      "c": [
-       "text messaging"
-      ]
-     },
-     " and call forwarding."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SimpleTexting is a user-friendly and budget-conscious business text messaging service that meets communication needs for SMS marketing campaigns and more. Small businesses can benefit from ",
-     {
-      "b": [
-       "text marketing"
-      ]
-     },
-     " to refresh and grow their customer base, with EZ Texting being a leading provider of ",
-     {
-      "b": [
-       "SMS marketing solutions"
-      ]
-     },
-     "."
-    ]
-   },
-   {
     "type": "h2",
-    "text": "Key Takeaways:",
+    "text": "Introduction",
+    "anchor": "Introduction"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "“Text message forwarding” can mean two different things: sending a copy of a message to someone else, or having your texts show up on another device. This guide covers both, on iPhone and Android, and explains how businesses handle replies from customers."
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Key Takeaways",
     "anchor": "Key_Takeaways"
    },
    {
     "type": "ul",
     "items": [
      [
-      "Mastering ",
-      {
-       "b": [
-        "text message forwarding"
-       ]
-      },
-      " is essential for effective communication."
+      "On iPhone and Android you can forward a single message by touching and holding it."
      ],
      [
-      {
-       "a": "/blog/how-to-print-text-messages/",
-       "x": false,
-       "c": [
-        "Android and iPhone users can easily ",
-        {
-         "b": [
-          "forward text messages"
-         ]
-        }
-       ]
-      },
-      " with a few taps."
+      "iPhone’s Text Message Forwarding setting shows your texts on your own Mac and iPad, not on someone else’s phone."
      ],
      [
-      "SimpleTexting offers convenient methods for ",
-      {
-       "a": "/blog/text-message-forwarding-with-our-easy-guide/",
-       "x": false,
-       "c": [
-        "forwarding messages"
-       ]
-      },
-      ", including Account Level Forwarding and ",
-      {
-       "b": [
-        "Keyword Opt-In Forwarding"
-       ]
-      },
-      "."
+      "Businesses usually route customer replies to their own system instead of forwarding them by phone."
      ],
      [
-      "With SimpleTexting, users can text-enable existing landline numbers or create new numbers for text messaging and call forwarding."
-     ],
-     [
-      "SMS marketing with EZ Texting can help small businesses grow their customer base and improve engagement."
+      "Never forward one-time passcodes, and only share messages that are yours to share."
      ]
     ]
    },
    {
     "type": "h2",
-    "text": "The Importance of Text Message Forwarding",
-    "anchor": "The_Importance_of_Text_Message_Forwarding"
+    "text": "Forward a single text on iPhone",
+    "anchor": "Forward_a_single_text_on_iPhone"
    },
    {
-    "type": "p",
-    "rich": [
-     "In today’s fast-paced world, being able to ",
-     {
-      "b": [
-       "forward text messages"
-      ]
-     },
-     " is essential for staying organized and ensuring important information reaches the right people. Whether you’re managing personal communications or running a business, text ",
-     {
-      "b": [
-       "message forwarding"
-      ]
-     },
-     " allows you to easily share messages with others, saving time and improving collaboration."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For Android users, forwarding a text message is simple. Just select the message, tap the three vertical dots, and choose “Forward” to select the contact or create a new message. iPhone users can also forward texts with ease. Press and hold the message, select “More…”, tap the arrow icon, and enter the recipient’s name. These steps ensure that important messages are shared efficiently."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "However, manual forwarding can become tedious, especially when dealing with a large volume of messages. That’s where texting services like SimpleTexting come in. SimpleTexting offers convenient methods for forwarding messages, such as Account Level Forwarding and ",
-     {
-      "b": [
-       "Keyword Opt-In Forwarding"
-      ]
-     },
-     ". With these features, you can automatically forward incoming messages or specific keywords to your email or receive text notifications. This ensures that important information is never missed."
-    ]
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of Text Message Forwarding with SimpleTexting"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "Saves time and improves efficiency by automating ",
-       {
-        "b": [
-         "message forwarding"
-        ]
-       }
-      ]
-     ],
-     [
-      [
-       "Ensures important messages are always shared with the right people"
-      ]
-     ],
-     [
-      [
-       "Increases collaboration and communication within teams"
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Furthermore, SimpleTexting offers additional features to enhance your text messaging capabilities. You can text-enable your existing landline numbers or create new numbers for text messaging and call forwarding. These options allow you to seamlessly integrate text messaging into your existing communication systems. This provides a unified and efficient experience for both you and your customers."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For small businesses, ",
-     {
-      "b": [
-       "text marketing"
-      ]
-     },
-     " can be a game-changer. With ",
-     {
-      "b": [
-       "SMS marketing"
-      ]
-     },
-     "solutions like EZ Texting, you can leverage the power of text messages to reach and engage your target audience. SMS marketing offers benefits such as speed, directness, reporting capabilities, and increased customer engagement."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By following a simple process to get started with SMS marketing, including signing up with an SMS platform like EZ Texting and obtaining proper customer opt-ins, you can unlock the potential of this powerful marketing tool."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9l.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "However, it’s important to remember that compliance is key when it comes to ",
-     {
-      "b": [
-       "text marketing"
-      ]
-     },
-     ". EZ Texting provides compliance tips and resources to ensure you adhere to rules and regulations, such as obtaining proper opt-ins and allowing easy opt-outs. By following best practices, you can maintain a positive reputation and build trust with your audience."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Mastering text ",
-     {
-      "b": [
-       "message forwarding"
-      ]
-     },
-     " is crucial in today’s digital age. Whether you’re forwarding messages manually or utilizing a text messaging service like SimpleTexting, text message forwarding allows you to stay organized, collaborate effectively, and harness the power of SMS marketing for your business."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Forwarding Text Messages on Android Devices",
-    "anchor": "Forwarding_Text_Messages_on_Android_Devices"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Android users can effortlessly ",
-     {
-      "b": [
-       {
-        "a": "/blog/block-text-messages/",
-        "x": false,
-        "c": [
-         "forward text messages"
-        ]
-       }
-      ]
-     },
-     " by following a few simple steps on their devices. Whether you want to share an important message with a colleague or send a funny meme to a friend, text message forwarding can help you stay connected and share information seamlessly."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To forward a text message on Android, start by selecting the message you want to forward. Tap on the three vertical dots in the top right corner of the messaging app to access additional options. From the menu that appears, choose “Forward”. You will then have the option to select a contact to forward the message to or create a new message."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By utilizing the built-in forwarding feature on Android devices, you can easily share important information, collaborate with others, and keep everyone in the loop. It’s a simple and efficient way to stay connected and communicate effectively."
-    ]
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      {
-       "a": "/blog/how-to-stop-spam-texts/",
-       "x": false,
-       "c": [
-        "Steps for Forwarding Text"
-       ]
-      },
-      " Messages on Android:"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "1. Select the text message to forward."
-      ]
-     ],
-     [
-      [
-       "2. Tap the three vertical dots in the top right corner."
-      ]
-     ],
-     [
-      [
-       "3. Choose “Forward” from the menu."
-      ]
-     ],
-     [
-      [
-       "4. Select a contact or create a new message."
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9i.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If you’re looking for a reliable and user-friendly solution for managing your ",
-     {
-      "a": "/blog/text-messaging-benefits/",
-      "x": false,
-      "c": [
-       "text messages, ",
-       {
-        "b": [
-         "Smslocal"
-        ]
-       }
-      ]
-     },
-     " is the perfect choice. With ",
-     {
-      "b": [
-       "Smslocal"
-      ]
-     },
-     ", you can not only forward text messages on your Android device but also enjoy a wide range of other features and benefits."
-    ]
-   },
-   {
-    "type": "ul",
+    "type": "ol",
     "items": [
      [
-      "Streamline your communication by organizing and categorizing messages."
+      "Open Messages and go to the conversation."
      ],
      [
-      "Boost your productivity with ",
+      "Touch and hold the message bubble you want to forward, then tap More."
+     ],
+     [
+      "Select any other messages you want to include."
+     ],
+     [
+      "Tap the Forward button, enter a recipient, then tap Send."
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "rich": [
+     "If you don’t see More, update your iPhone and try again, or copy the text and paste it into a new message."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Forward a single text on Android (Google Messages)",
+    "anchor": "Forward_a_single_text_on_Android_Google_Messages"
+   },
+   {
+    "type": "ol",
+    "items": [
+     [
+      "Open Google Messages and open the conversation."
+     ],
+     [
+      "Touch and hold the message."
+     ],
+     [
+      "Tap More, then Forward. On some versions, these options are in the menu at the top of the screen."
+     ],
+     [
+      "Choose a contact, then tap Send."
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "Other Android messaging apps work in a similar way. See ",
       {
-       "a": "/blog/automation-anywhere-api/",
-       "x": false,
+       "a": "https://support.google.com/messages/answer/6080324",
+       "x": true,
        "c": [
-        "powerful automation"
+        "Google Messages Help"
        ]
       },
-      " tools."
-     ],
-     [
-      "Enhance security and privacy with end-to-end encryption."
-     ],
-     [
-      "Customize your messaging experience with personalized settings."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Whether you’re an individual user or a business owner, Smslocal offers a comprehensive solution for your text messaging needs. Sign up for ",
-     {
-      "a": "/",
-      "x": false,
-      "c": [
-       "Smslocal"
-      ]
-     },
-     " today and take control of your communication."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Forwarding Text Messages on iPhone",
-    "anchor": "Forwarding_Text_Messages_on_iPhone"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "iPhone users can easily forward text messages with just a few taps on their devices. To forward a message, simply open the Messages app and locate the text you wish to forward. Press and hold the message until a menu appears. Select “More…” from the options provided."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9f.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Next, tap the arrow icon in the bottom-right corner of the screen. This will bring up the forwarding options. Enter the name of the contact you want to forward the message to or select a new contact from your address book. Once you have entered the recipient, tap “Send” to forward the message."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With these simple steps, iPhone users can effortlessly forward text messages to keep others in the loop or share important information. The ability to ",
-     {
-      "b": [
-       "forward messages"
-      ]
-     },
-     " quickly and easily is an invaluable tool for effective communication and staying organized."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Forwarding Text Messages with SimpleTexting",
-    "anchor": "Forwarding_Text_Messages_with_SimpleTexting"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SimpleTexting provides a range of options for forwarding text messages, making it effortless to manage your messages. Whether you need to forward all incoming messages or want to set up specific keywords for forwarding, SimpleTexting has you covered. One convenient method offered by SimpleTexting is Account Level Forwarding. With this feature, you can automatically forward all incoming messages to your email or receive text notifications."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "This ensures that you never miss an important message and can easily stay in sync with your contacts. Another useful feature is Keyword Opt-In Forwarding. With Keyword Opt-In, you can set up specific keywords for forwarding."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "When someone texts that keyword to your designated number, their message will be automatically forwarded to your email or sent as a text notification. This is perfect for managing inquiries, feedback, or any other specific keywords you specify."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In addition to these options, SimpleTexting also allows you to text-enable your existing landline numbers. This means you can forward text messages to your landline and effectively manage your communications all in one place. Alternatively, if you prefer, you can create new numbers for text messaging and call forwarding with SimpleTexting."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To get started with SimpleTexting’s ",
-     {
-      "b": [
-       "message forwarding service"
-      ]
-     },
-     ", simply sign up for an account and explore the various options available. With its user-friendly interface and budget-conscious pricing, SimpleTexting is an ideal choice for businesses looking to streamline their communication process."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "So why wait? Take advantage of SimpleTexting’s convenient methods for text ",
-     {
-      "a": "/blog/how-to-forward-a-text-message-on-iphone-and-android/",
-      "x": false,
-      "c": [
-       "message forwarding"
-      ]
-     },
-     " and experience the ease of managing your messages efficiently and effectively."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9m.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of SMS Marketing for Small Businesses"
-     ],
-     [
-      "Getting Started with SMS Marketing"
-     ],
-     [
-      "Compliance Tips and Resources for SMS Marketing"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "Speed and directnessReporting capabilitiesGenerate business and increase brand awarenessAmplify website traffic and customer engagementConvert leads and integrate with other apps"
-      ],
-      [
-       "Sign up with an SMS platform like EZ TextingObtain permission from customers to receive marketing messagesStart ",
-       {
-        "a": "/blog/send-mass-text-messages-free-from-computer/",
-        "x": false,
-        "c": [
-         "sending targeted text messages"
-        ]
-       },
-       " for sales promotions, event notifications, appointment reminders, and order confirmations"
-      ],
-      [
-       "Ensure proper opt-ins and explain recurring text programsMake it easy for customers to opt outEnsure appropriate content and comply with rules and regulationsTake advantage of compliance tips and resources provided by EZ Texting"
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "cta",
-    "heading": [
-     "Engage Smarter with SMSLocal!"
-    ],
-    "text": [
-     "Make your messages stand out with reliable, fast, and effective communication. Elevate your texting game today!"
-    ],
-    "buttonText": "Contact Us",
-    "buttonHref": "/contact-us/",
-    "buttonExternal": false
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may also know:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "a": "/blog/what-does-bulk-mean-in-text/",
-      "x": false,
-      "c": [
-       "Learn How to Send Bulk Text Messages and Get Started with a Bulk SMS Sender"
-      ]
-     }
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Account Level Forwarding",
-    "anchor": "Account_Level_Forwarding"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With Account Level Forwarding, you can choose to have all incoming messages forwarded to your email or receive text notifications. This convenient feature provided by SimpleTexting ensures that you never miss an important message and allows you to stay in sync with your communication. By selecting the forwarding option that suits your preferences, you can effortlessly manage and organize your messages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If you opt to have messages forwarded to your email, you can easily access and respond to them from your preferred email client. This is especially beneficial for those who prefer to handle their messages from a desktop or laptop computer. On the other hand, if you prefer to receive text notifications, you can stay updated on your messages in real time, ensuring prompt and timely responses."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Managing Forwarding Preferences",
-    "anchor": "Managing_Forwarding_Preferences"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To set up Account Level Forwarding, simply navigate to the settings section of your SimpleTexting account. From there, you can choose the forwarding option that works best for you. Whether you prefer email notifications or text alerts, SimpleTexting has you covered. With just a few clicks, you can configure your forwarding preferences and start enjoying the benefits of effortless message management."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "As an example, let’s say you’re a busy entrepreneur who wants to stay on top of all incoming messages even when away from your phone. By selecting email forwarding, you can have all messages automatically sent to your designated email address. This way, you can easily track and respond to important messages no matter where you are."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9j.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of Account Level Forwarding"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "1. Real-time message notifications"
-      ]
-     ],
-     [
-      [
-       "2. Effortless management of incoming messages"
-      ]
-     ],
-     [
-      [
-       "3. Increased productivity and responsiveness"
-      ]
-     ],
-     [
-      [
-       "4. Seamless integration with your preferred communication channels"
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By taking advantage of Account Level Forwarding, you can streamline your message management and ensure that you never miss an important communication. Whether you choose email forwarding or text notifications, you’ll be able to stay in sync and respond to messages promptly, keeping your business running smoothly."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Keyword Opt-In Forwarding",
-    "anchor": "Keyword_Opt-In_Forwarding"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Keyword Opt-In Forwarding allows you to ",
-     {
-      "b": [
-       "forward messages"
-      ]
-     },
-     " containing specific keywords to your email or receive text notifications. This feature is particularly useful for businesses that want to stay on top of certain keywords or phrases in their text communication. With SimpleTexting’s ",
-     {
-      "b": [
-       "message forwarding service"
-      ]
-     },
-     ", you can easily set up Keyword Opt-In Forwarding to ensure you never miss important messages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Setting up Keyword Opt-In Forwarding is a breeze. Once you’ve logged into your SimpleTexting account, navigate to the settings menu and select “Keyword Opt-In Forwarding”. From there, you can define the keywords you’re interested in monitoring. Whether it’s a particular product name, a hot topic, or a specific event, you can stay in the loop effortlessly."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "When a message containing one of your defined keywords is received, SimpleTexting will automatically forward it to your designated email address or send you a text notification. This allows you to stay informed and take immediate action wherever you are. Whether you’re out of the office or simply want to streamline your communication, Keyword Opt-In Forwarding is a powerful tool to master."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Benefits of Keyword Opt-In Forwarding",
-    "anchor": "Benefits_of_Keyword_Opt-In_Forwarding"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Keyword Opt-In Forwarding offers a range of benefits for businesses. Firstly, it saves you time and effort by automatically filtering messages for you. Instead of manually checking each message for important keywords, SimpleTexting does the work for you, ensuring you never miss a crucial message."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Additionally, Keyword Opt-In Forwarding helps you stay organized and efficient. By forwarding specific messages to your email or sending you text notifications, you can easily keep track of important conversations, inquiries, or feedback that require your immediate attention. This allows you to prioritize and respond promptly, enhancing your customer service and overall communication effectiveness."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Keyword Opt-In Forwarding is a valuable feature offered by SimpleTexting’s ",
-     {
-      "b": [
-       "message-forwarding service"
-      ]
-     },
-     ". By enabling you to automatically ",
-     {
-      "b": [
-       "forward messages"
-      ]
-     },
-     " containing specific keywords to your email or receive text notifications, it helps you stay on top of important conversations and responses. Take advantage of this powerful tool to streamline your communication and enhance your overall efficiency."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9o.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of Keyword Opt-In Forwarding"
-     ],
-     [
-      "How to Set Up Keyword Opt-In Forwarding"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "1. Saves time and effort"
-      ],
-      [
-       "1. Log into your SimpleTexting account"
-      ]
-     ],
-     [
-      [
-       "2. Ensures you never miss important messages"
-      ],
-      [
-       "2. Navigate to the settings menu"
-      ]
-     ],
-     [
-      [
-       "3. Helps you stay organized and efficient"
-      ],
-      [
-       "3. Select “Keyword Opt-In Forwarding”"
-      ]
+      " for the latest steps."
      ]
     ]
    },
    {
     "type": "h2",
-    "text": "Text-Enable Existing Landline Numbers",
-    "anchor": "Text-Enable_Existing_Landline_Numbers"
+    "text": "See your iPhone texts on your Mac or iPad",
+    "anchor": "See_your_iPhone_texts_on_your_Mac_or_iPad"
    },
    {
     "type": "p",
     "rich": [
-     "SimpleTexting allows you to text-enable your existing landline numbers, ensuring seamless communication and message forwarding. This feature enables you to leverage your current business ",
-     {
-      "a": "/blog/216-area-code/",
-      "x": false,
-      "c": [
-       "phone number"
-      ]
-     },
-     " for text messaging, expanding your reach and convenience."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By text-enabling your existing landline numbers, you can maintain consistency in your brand identity and communication channels. This means that customers can easily reach you through their preferred method of communication, whether it’s a phone call or a text message. Plus, it eliminates the need for customers to remember multiple contact numbers."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "How it Works",
-    "anchor": "How_it_Works"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With SimpleTexting, setting up text message forwarding for your existing landline numbers is quick and easy. Once you’ve signed up for the service, you’ll be provided with a dedicated texting number. This number will be linked to your existing landline number, allowing you to send and receive text messages directly through your landline."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To text-enable your existing landline number, simply forward your calls to the dedicated texting number provided by SimpleTexting. This ensures that all incoming calls are seamlessly routed to your business phone, while text messages are forwarded to your SimpleTexting account for easy management and response."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By consolidating your communication channels and utilizing text message forwarding, you can streamline your business operations and enhance customer satisfaction. With SimpleTexting’s text-enabling feature, you can stay connected with your customers and respond promptly, ensuring efficient communication and boosting your overall business productivity."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9h.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SimpleTexting offers the flexibility to create new numbers for text messaging and call forwarding, allowing you to streamline your communication channels. Whether you need a dedicated number for your digital marketing campaigns or want to separate personal and business messages, SimpleTexting makes it easy to set up and manage multiple phone numbers."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With SimpleTexting’s ",
-     {
-      "b": [
-       "text message forwarding software"
-      ]
-     },
-     ", you can choose a local or toll-free number that fits your business needs. Having separate numbers for different departments or specific campaigns allows you to track and measure the effectiveness of your messaging efforts."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By text-enabling your existing landline number, you can seamlessly transition your communication to the digital realm without losing the credibility associated with your current business phone number. This enables you to reach your customers through text messages and even forward calls to ensure you never miss a valuable opportunity."
-    ]
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of Creating New Numbers for Text Messaging and Call Forwarding:"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "Efficiently manage different purposes and campaigns. Track and measure the success of your messaging efforts. Seamlessly transition traditional communication to digital channels. Text-enable your existing landline number for added convenience. Forward calls to ensure prompt customer support and opportunities."
-      ]
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By utilizing SimpleTexting’s text message forwarding service, you can take full control of your communication channels and optimize your messaging strategies. Whether you’re a small business or a large enterprise, having dedicated numbers for text messaging and call forwarding can significantly enhance your customer engagement and overall communication efficiency."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9k.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS marketing provides numerous benefits for small businesses looking to engage their customers and drive business growth. With its high open and response rates, SMS marketing offers a direct and efficient way to reach customers and deliver targeted messages. Here are some key advantages of incorporating SMS marketing into your business strategy:"
+     "Apple’s Text Message Forwarding setting shows the SMS, MMS and RCS messages from your iPhone on your other Apple devices, so you can reply from your Mac or iPad."
     ]
    },
    {
     "type": "ol",
     "items": [
      [
-      {
-       "b": [
-        "Speed:"
-       ]
-      },
-      " SMS messages are delivered instantly, allowing businesses to connect with customers in real time. This speed is particularly valuable for time-sensitive promotions and announcements."
+      "Sign in to every device with the same Apple Account as your iPhone."
      ],
      [
-      {
-       "b": [
-        "Directness:"
-       ]
-      },
-      " Unlike other marketing channels, SMS marketing allows businesses to communicate directly with customers on their personal devices. This direct and intimate connection fosters a sense of trust and loyalty."
+      "On your iPhone, go to Settings > Apps > Messages."
      ],
      [
-      {
-       "b": [
-        "Reporting capabilities:"
-       ]
-      },
-      " SMS platforms provide comprehensive reporting and analytics, allowing businesses to track the success of their campaigns, measure engagement rates, and make data-driven decisions."
+      "Tap Text Message Forwarding and turn on each device you want to use."
      ]
     ]
    },
    {
     "type": "p",
     "rich": [
-     "SMS marketing is a powerful tool for lead generation and customer engagement. It helps businesses build brand awareness, amplify website traffic, increase customer engagement, convert leads into sales, and integrate with other business applications. By implementing SMS marketing strategies, small businesses can create personalized and targeted messages, effectively engage with their audience, and stay ahead of the competition."
+     [
+      "Your iPhone must be on and connected to Wi-Fi or mobile data. If you don’t see the option, Apple suggests turning iMessage off and on again (",
+      {
+       "a": "https://support.apple.com/102545",
+       "x": true,
+       "c": [
+        "Apple Support"
+       ]
+      },
+      "). This setting only works with your own Apple devices. It does not send your texts to another person’s phone number."
+     ]
     ]
    },
    {
-    "type": "h3",
-    "text": "Compliance Tips and Resources for SMS Marketing",
-    "anchor": "Compliance_Tips_and_Resources_for_SMS_Marketing"
+    "type": "h2",
+    "text": "Forwarding texts to another phone number automatically",
+    "anchor": "Forwarding_texts_to_another_phone_number_automatically"
    },
    {
     "type": "p",
     "rich": [
-     "When conducting SMS marketing campaigns, it is crucial for businesses to comply with rules and regulations to ensure a positive user experience and maintain trust with customers. Here are some compliance tips to keep in mind:"
+     "Phones do not usually include a standard setting that copies every text to a different phone number. Some carriers and third-party apps offer it. Before you use one, check what access it needs and how it stores your messages, because your texts can include private information."
     ]
+   },
+   {
+    "type": "h2",
+    "text": "Forwarding customer replies for businesses",
+    "anchor": "Forwarding_customer_replies_for_businesses"
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "Businesses that text customers usually don’t forward messages from a phone. Instead, replies go to a system the whole team can use. With the SMSLocal ",
+      {
+       "a": "/products/cpaas/sms-api/",
+       "x": false,
+       "c": [
+        "SMS API"
+       ]
+      },
+      ", replies to your messages arrive at your ",
+      {
+       "a": "/developers/webhooks/",
+       "x": false,
+       "c": [
+        "callback URL"
+       ]
+      },
+      ", where your software can send them to a support tool, an inbox or a CRM."
+     ]
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Privacy tips",
+    "anchor": "Privacy_tips"
    },
    {
     "type": "ul",
     "items": [
      [
-      {
-       "b": [
-        "Obtain proper opt-ins:"
-       ]
-      },
-      " Always obtain explicit consent from customers before sending them marketing messages. This can be done through opt-in forms, online sign-up processes, or keyword-based opt-ins."
+      "Never forward one-time passcodes or verification codes. Anyone with the code may be able to get into your account."
      ],
      [
-      {
-       "b": [
-        "Explain recurring text programs:"
-       ]
-      },
-      " If you plan to send recurring marketing messages, clearly explain the frequency and nature of the messages to your customers. Provide an easy way for them to opt out if they no longer wish to receive your messages."
+      "Ask before forwarding a private message from someone else."
      ],
      [
-      {
-       "b": [
-        "Allow easy opt-outs:"
-       ]
-      },
-      " Make it simple for customers to opt out of receiving your SMS marketing messages. Include clear instructions on how they can unsubscribe, such as by replying with a specific keyword."
+      "Check group chats before forwarding, so you don’t share something with the wrong people."
      ],
      [
-      {
-       "b": [
-        "Ensure appropriate content:"
-       ]
-      },
-      " Review and approve all messages to ensure they comply with relevant advertising laws and regulations. Avoid using misleading or deceptive content that may confuse or mislead customers."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For additional guidance on SMS marketing compliance, small businesses can turn to resources provided by SMS marketing platforms like EZ Texting. These resources offer industry best practices, legal guidelines, and tips to help businesses stay compliant and avoid any potential legal issues."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By implementing SMS marketing with EZ Texting, small businesses can directly engage with customers, increase their visibility, and enjoy the benefits of personalized communication. Take advantage of this powerful marketing channel to engage your audience and drive business growth."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9p.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Starting an SMS marketing campaign is simple and effective with the right SMS platform, such as EZ Texting. As a leading provider of ",
-     {
-      "b": [
-       "SMS marketing solutions"
-      ]
-     },
-     ", EZ Texting offers small businesses the tools they need to reach their target audience and boost customer engagement."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "First, sign up with EZ Texting to create an account. Once you’re registered, you can start building your contact list by obtaining permission from your customers to receive marketing messages. This can be done through opt-in forms on your website, in-store sign-ups, or through keyword opt-ins via text message."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Once you have a list of subscribers, you can begin sending targeted text messages for sales promotions, event notifications, appointment reminders, and order confirmations. With EZ Texting, you have the flexibility to schedule messages in advance, ensuring that your customers receive timely updates."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS marketing offers a range of benefits for small businesses. The speed and directness of text messages allow you to reach your customers instantly, increasing the chances of them taking action. With reporting capabilities, you can track the success of your campaigns and make data-driven decisions for future marketing efforts."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS marketing also helps generate more business, increase brand awareness, amplify website traffic, engage customers, convert leads, and integrate with other business tools and applications."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "It’s important to adhere to the rules and regulations set for text marketing. Ensure that you have proper opt-ins from your customers, clearly explain any recurring text programs, and make it easy for subscribers to opt out if they no longer wish to receive messages. Additionally, always ensure that your content is appropriate and complies with applicable laws and regulations."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With EZ Texting, you have access to compliance tips and resources to help you navigate the legal aspects of SMS marketing. This ensures that you stay on the right side of the law while effectively reaching your audience."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9n.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By implementing text message marketing with EZ Texting, small businesses can directly engage with customers and reap the benefits of increased visibility and personalized communication. Start your SMS marketing campaign today and experience the power of effective customer communication."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Ensuring compliance with SMS marketing regulations is crucial for maintaining customer trust and avoiding legal issues. As a responsible business, we prioritize following the rules and providing a positive user experience."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Here are some compliance tips and resources to help you navigate the world of SMS marketing:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "1. Obtain proper opt-ins: Before sending any marketing messages, it’s essential to have explicit permission from your customers. Use clear and concise language to explain what they’re signing up for and obtain their consent."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "2. Explain recurring text programs: If you offer recurring text programs, such as subscription services or ongoing promotions, make sure to inform your customers about the frequency and nature of these messages. Transparency builds trust and ensures compliance."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "3. Allow easy opt-outs: Give your customers the option to opt out of receiving further text messages at any time. Include clear instructions on how they can unsubscribe, such as by replying with a specific keyword or contacting your customer support."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "4. Ensure appropriate content: ",
-     {
-      "a": "/blog/sms-marketing/",
-      "x": false,
-      "c": [
-       "SMS marketing messages"
-      ]
-     },
-     " should adhere to relevant guidelines and regulations."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Avoid sending prohibited content such as spam, misleading information, or offensive material. Keep your messages relevant, valuable, and respectful."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Take advantage of the speed, directness, and reporting capabilities of SMS marketing to amplify your business’s reach and achieve your marketing goals. Remember, compliance is a key aspect of SMS marketing success. By following the rules, your business can build strong customer relationships, increase conversions, and avoid potential legal issues."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/text-message-forwarding-with-our-easy-guide/jb9q.jpg",
-    "alt": "Text message forwarding",
-    "width": 1344,
-    "height": 768
-   },
-   {
-    "type": "table",
-    "head": [
-     [
-      "Benefits of SMS Marketing:"
-     ]
-    ],
-    "rows": [
-     [
-      [
-       "Speed"
-      ],
-      [
-       "Directness"
-      ]
-     ],
-     [
-      [
-       "Reporting capabilities"
-      ],
-      [
-       "Business generation"
-      ]
-     ],
-     [
-      [
-       "Brand awareness"
-      ],
-      [
-       "Traffic amplification"
-      ]
-     ],
-     [
-      [
-       "Customer engagement"
-      ],
-      [
-       "Lead conversions"
-      ]
-     ],
-     [
-      [
-       "App integration"
-      ]
+      "If you set up any automatic forwarding, review it from time to time and turn it off when you no longer need it."
      ]
     ]
    },
@@ -103566,102 +102053,33 @@
    {
     "type": "p",
     "rich": [
-     "Mastering text ",
-     "message forwarding",
-     " and leveraging the power of SMS marketing can significantly enhance communication and drive business growth. With the increasing reliance on mobile devices for communication, it is crucial to be able to forward text messages effortlessly."
+     "To forward one text, touch and hold it and choose Forward. To read your iPhone texts on your Mac or iPad, turn on Text Message Forwarding. For business messaging, send customer replies to a shared system rather than forwarding them from a phone."
     ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Android users can easily forward messages by selecting the message, tapping the three vertical dots, and choosing “Forward” to select the contact or create a new message. iPhone users can forward messages by pressing and holding the message, selecting “More…”, tapping the arrow icon, and entering the recipient’s name."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "However, for a more streamlined and efficient approach to text message forwarding, utilizing a texting service like SimpleTexting offers a range of convenient methods. Their Account Level Forwarding feature allows users to forward all incoming messages or specific keywords to their email or text notifications. The Keyword Opt-In Forwarding feature enables users to forward messages based on specific keywords, ensuring that relevant messages are directed to the right place."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Furthermore, SimpleTexting also provides options to text-enable existing landline numbers or create new numbers for text messaging and call forwarding. This flexibility allows businesses to seamlessly integrate ",
-     "text message",
-     " communications into their existing landline or create dedicated numbers for improved customer engagement."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In addition to text message forwarding, SMS marketing can be a game-changer for small businesses looking to refresh and grow their customer base. By signing up with an SMS platform like EZ Texting, businesses can obtain permission from customers to receive marketing messages and start sending targeted text messages for various purposes such as sales promotions, event notifications, appointment reminders, and order confirmations."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS marketing offers numerous benefits, including speed, directness, reporting capabilities, business generation, brand awareness, and traffic amplification. It allows businesses to engage with customers on a personal level, leading to increased customer engagement, improved lead conversions, and seamless app integration."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "However, it is crucial to comply with rules and regulations for text marketing, such as obtaining proper opt-ins, explaining recurring text programs. This allows easy opt-outs, and ensuring appropriate content."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "EZ Texting provides compliance tips and resources to ensure businesses adhere to these rules and regulations. By implementing text message marketing with EZ Texting, small businesses can directly engage with customers and reap the benefits of increased visibility and personalized communication."
-    ]
-   },
-   {
-    "type": "cta",
-    "heading": [
-     "Streamline Your Communication with SMSLocal"
-    ],
-    "text": [
-     "Master text message forwarding and boost your business with seamless SMS management. Start with SMSLocal today!"
-    ],
-    "buttonText": "Contact Us",
-    "buttonHref": "/contact-us/",
-    "buttonExternal": false
-   },
-   {
-    "type": "h2",
-    "text": "FAQ",
-    "anchor": "FAQ"
    }
   ],
   "faqs": [
    {
-    "q": "How can I forward text messages on Android?",
+    "q": "How do I forward a text on iPhone?",
     "rich": [
-     "To forward text messages on Android, select the message, tap the three vertical dots, choose “Forward,” and then select the contact or create a new message."
+     "Touch and hold the message, tap More, select any other messages, tap Forward, enter a recipient and tap Send."
     ]
    },
    {
-    "q": "Can I forward text messages on iPhone?",
+    "q": "How do I forward a text on Android?",
     "rich": [
-     "Yes, on iPhone, press and hold the message, select “More…,” tap the arrow icon, and enter the recipient’s name to forward the message."
+     "In Google Messages, touch and hold the message, tap More, then Forward, choose a contact and tap Send."
     ]
    },
    {
-    "q": "What is Account Level Forwarding in SimpleTexting?",
+    "q": "What does Text Message Forwarding do on iPhone?",
     "rich": [
-     "Account Level Forwarding allows you to automatically forward all incoming messages to your email or text notifications, ensuring you never miss important messages."
+     "It shows the texts from your iPhone on your other Apple devices signed in with the same Apple Account, such as a Mac or iPad."
     ]
    },
    {
-    "q": "Can I text-enable my existing landline number?",
+    "q": "Can I automatically forward texts to another number?",
     "rich": [
-     "Yes, you can text-enable your existing landline number, enabling text message communication alongside your regular calls."
-    ]
-   },
-   {
-    "q": "What are the benefits of SMS marketing for small businesses?",
-    "rich": [
-     "SMS marketing offers fast delivery, higher engagement rates, personalized communication, and the ability to track and improve campaigns, helping businesses grow."
+     "Phones do not usually offer this as a standard setting. Some carriers and apps do. Check their privacy terms first."
     ]
    }
   ]
@@ -115917,8 +114335,8 @@
   "routePath": "/blog/send-sms-via-php",
   "sourceUrl": "https://www.smslocal.com/blog/send-sms-via-php/",
   "sourceType": "post",
-  "title": "Send SMS via PHP: Triple Efficiency with 24-Hour Delivery",
-  "metaTitle": "Send SMS via PHP: 5 Steps for Fast, Reliable Delivery",
+  "title": "Send SMS via PHP: A Step-by-Step Guide With Code",
+  "metaTitle": "Send SMS via PHP: Step-by-Step Guide With Code",
   "metaDescription": "Learn five steps to send SMS via PHP efficiently: choose an SMS API, authenticate, send a message and handle delivery. A quick guide for developers.",
   "keywords": null,
   "category": "SMS API",
@@ -115936,12 +114354,12 @@
   },
   "publishedISO": "2023-12-28T11:26:23",
   "modifiedISO": "2025-05-21T13:23:52",
-  "readTime": "11 min read",
-  "words": 2545,
-  "excerpt": "Efficient communication is vital in today’s applications. SMS messaging remains one of the most effective methods for conveying information to target audiences quickly. With the integration of SMS functionality in PHP, using technologies like the Send SMS v…",
+  "readTime": "13 min read",
+  "words": 2509,
+  "excerpt": "Efficient communication is vital in today’s applications. SMS messaging remains one of the most effective methods for conveying information to target audiences quickly. With the integration of SMS functionality in PHP, using technologies like the Send SMS…",
   "cover": "/blog/send-sms-via-php/Send-SMS-via-PHP-Triple-Efficiency.png",
   "sourceCover": "/blog/send-sms-via-php/Send-SMS-via-PHP-Triple-Efficiency.png",
-  "coverAlt": "Send SMS via PHP: Triple Efficiency with 24-Hour Delivery",
+  "coverAlt": "Send SMS via PHP: A Step-by-Step Guide With Code",
   "body": [
    {
     "type": "h2",
@@ -116130,13 +114548,13 @@
    },
    {
     "type": "h3",
-    "text": "Step 2: Install the SmsLocal PHP Library",
-    "anchor": "Step_2_Install_the_SmsLocal_PHP_Library"
+    "text": "Step 2: Make Sure PHP cURL Is Available",
+    "anchor": "Step_2_Make_Sure_PHP_cURL_Is_Available"
    },
    {
     "type": "p",
     "rich": [
-     "Once developers have obtained the API credentials, they can proceed to install the SmsLocal PHP library. This library provides functions and methods for interfacing with the Group SMS API and simplifies the integration process significantly. Installation typically involves downloading the library, extracting the files, and placing them in the appropriate location in the PHP project directory."
+     "No SDK is needed. The API is plain REST, so PHP’s built-in cURL extension can send the request."
     ]
    },
    {
@@ -116174,7 +114592,7 @@
    {
     "type": "p",
     "rich": [
-     "After building the SMS message content, developers can proceed to send the API request to SmsLocal’s Group SMS API. This typically involves calling the appropriate library functions and passing the necessary parameters, such as the API key, token, and message details. Once the request is sent, SmsLocal processes the message and delivers it to the recipient numbers specified in the API call."
+     "After building the message, send a POST request with your access key in a Token header and the message as JSON. A full PHP example is shown later in this guide."
     ]
    },
    {
@@ -116421,70 +114839,18 @@
    {
     "type": "p",
     "rich": [
-     "Once you have set up your account, you can obtain the API credentials necessary for SMS integration. Navigate to your SmsLocal dashboard and click on “API Credentials.” Enter your application name and select the API features you require, such as sending SMS or checking your account balance. Click on “Generate Credentials” to get your API Key and API Secret. Keep these credentials safe, as they are needed for API requests."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With your SmsLocal account set up and API credentials obtained, you can move on to the next step of the SMS integration process – installing and configuring the required PHP libraries."
+     "Once your account is set up, get your API access key. You send it in a Token header with every request, so keep it secret and store it outside your code."
     ]
    },
    {
     "type": "h2",
-    "text": "Step 2: Installing and Configuring PHP Libraries",
-    "anchor": "Step_2_Installing_and_Configuring_PHP_Libraries"
+    "text": "Step 2: Check That PHP cURL Is Available",
+    "anchor": "Step_2_Check_That_PHP_cURL_Is_Available"
    },
    {
     "type": "p",
     "rich": [
-     "To send ",
-     {
-      "a": "/blog/sent-as-sms-via-server/",
-      "x": false,
-      "c": [
-       "SMS via"
-      ]
-     },
-     " PHP using SmsLocal, the developer must first install and configure the required PHP libraries. This involves downloading the SmsLocal PHP library and integrating it into their application."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The process for installing the SmsLocal PHP library is straightforward:"
-    ]
-   },
-   {
-    "type": "ol",
-    "items": [
-     [
-      "Download the library from the SmsLocal website."
-     ],
-     [
-      "Extract the contents of the downloaded zip file to a folder on the developer’s computer."
-     ],
-     [
-      "Copy the extracted folder to the project directory."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Once the library is installed, the developer must include it in their code, typically by adding the following line at the beginning of their PHP file:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "require_once('/path/to/SmsLocal/autoload.php');"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With the library properly installed and included, the developer can proceed to configure it for use with SmsLocal’s API."
+     "You don’t need a special library to use the SMSLocal API. PHP’s cURL extension is enough, and it is included in most PHP installations. To check, run php -m on your server and look for curl in the list."
     ]
    },
    {
@@ -116512,39 +114878,60 @@
     ]
    },
    {
+    "type": "h3",
+    "text": "PHP Example: Send the Request",
+    "anchor": "PHP_Example_Send_the_Request"
+   },
+   {
     "type": "p",
     "rich": [
-     "Once the message content is crafted, developers need to format the API request properly before sending it to SmsLocal. This involves including the recipient’s phone number, the sender ID, and the message text as parameters in the API URL."
+     "This example uses PHP’s built-in cURL extension, so you don’t need to install a library. It sends one message with the SMSLocal API: a POST request with your access key in a Token header and a JSON body with from, to and content."
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "php",
+    "text": "<?php\n// Send one SMS with the SMSLocal API.\n// Keep your access key in an environment variable, not in your code.\n$token = getenv('SMSLOCAL_TOKEN');\n\n$payload = json_encode([\n    'from'    => 'SMSLOCAL',       // your sender ID\n    'to'      => '14155550123',    // number with country code, no +\n    'content' => 'Your code is 481920.',\n]);\n\n$ch = curl_init('https://secure.smslocal.com/api/service/enterprise-service/external/sms');\ncurl_setopt_array($ch, [\n    CURLOPT_POST           => true,\n    CURLOPT_HTTPHEADER     => ['Token: ' . $token, 'Content-Type: application/json'],\n    CURLOPT_POSTFIELDS     => $payload,\n    CURLOPT_RETURNTRANSFER => true,\n    CURLOPT_TIMEOUT        => 15,\n]);\n$body   = curl_exec($ch);\n$status = curl_getinfo($ch, CURLINFO_HTTP_CODE);\n$error  = curl_error($ch);\ncurl_close($ch);\n\nif ($body === false) {\n    exit('Request failed: ' . $error);\n}\n\n$result = json_decode($body, true);\nif ($status >= 200 && $status < 300 && isset($result['errorcode']) && (int) $result['errorcode'] === 0) {\n    echo 'Accepted. Message ID: ' . $result['msgid'];\n} else {\n    echo 'Not sent (HTTP ' . $status . '): ' . $body;\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     "When the message is accepted, the API returns a message ID (msgid) and an errorcode of 0:"
+    ]
+   },
+   {
+    "type": "code",
+    "lang": "json",
+    "text": "{\n  \"msgid\": \"9f2a7c10\",\n  \"errorcode\": 0\n}"
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "Save the msgid with your own record. A delivery report with the same msgid is sent to your ",
+      {
+       "a": "/developers/webhooks/",
+       "x": false,
+       "c": [
+        "callback URL"
+       ]
+      },
+      " when the message is delivered or fails. See the ",
+      {
+       "a": "/developers/api-reference/",
+       "x": false,
+       "c": [
+        "API reference"
+       ]
+      },
+      " for the full list of fields."
+     ]
     ]
    },
    {
     "type": "p",
     "rich": [
-     "For example, to send a message to a single recipient, the API request would be as follows:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "https://api.smslocal.com/send/?apikey=YourApiKey&numbers=919999999999&sender=SenderID&message=This+is+a+test+message."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Keep in mind that the URL must be properly encoded to ensure accurate transmission of data."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For sending requests to multiple recipients simultaneously, developers can leverage the Group SMS API from SmsLocal, as explained in the previous section."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "It is important to test the SMS functionality thoroughly after sending the requests to ensure message accuracy and delivery. This can be done using the Bulk SMS Text Messenger feature provided by SmsLocal, as discussed in the following section."
+     "Test with your own phone number before you send to customers."
     ]
    },
    {
@@ -122897,9 +121284,9 @@
   "routePath": "/blog/tracking-sms-in-google-analytics",
   "sourceUrl": "https://www.smslocal.com/blog/tracking-sms-in-google-analytics/",
   "sourceType": "post",
-  "title": "Track SMS marketing",
-  "metaTitle": "Tracking SMS 101: A Beginner’s Guide to Master SMS Marketing",
-  "metaDescription": "Tracking SMS marketing Analytics is a powerful web analytics solution that offers companies to monitor insightful data on the traffic to their websites.",
+  "title": "How to Track SMS Campaigns in Google Analytics With UTM Links",
+  "metaTitle": "Track SMS Campaigns in Google Analytics (GA4) With UTMs",
+  "metaDescription": "Track the website visits and sales your SMS campaigns bring with UTM links in Google Analytics 4, plus what SMS delivery reports can and can’t tell you.",
   "keywords": "Tracking SMS",
   "category": "SMS Insights",
   "categories": [],
@@ -122916,12 +121303,12 @@
   },
   "publishedISO": "2022-09-22T08:31:53",
   "modifiedISO": "2026-11-30T12:00:00",
-  "readTime": "18 min read",
-  "words": 4028,
-  "excerpt": "Introduction An SMS tracker is software that collects precise data on the delivery and content of text and photo messages. It enables anyone to examine a single message or a set of messages to determine delivery patterns, encoding information, and error sit…",
+  "readTime": "3 min read",
+  "words": 555,
+  "excerpt": "When you send an SMS campaign with a link, you want to know how many people visited your website and what they did next. Google Analytics can show you, as long as you tag the link correctly. This guide shows how to do it in Google Analytics 4 (GA4).",
   "cover": "/blog/tracking-sms-in-google-analytics/Track-SMS-marketing-2-1.webp",
   "sourceCover": "/blog/tracking-sms-in-google-analytics/Track-SMS-marketing-2-1.webp",
-  "coverAlt": "Track SMS marketing",
+  "coverAlt": "How to Track SMS Campaigns in Google Analytics With UTM Links",
   "body": [
    {
     "type": "h2",
@@ -122931,910 +121318,192 @@
    {
     "type": "p",
     "rich": [
-     "An SMS tracker is software that collects precise data on the delivery and content of text and photo messages. It enables anyone to examine a single message or a set of messages to determine delivery patterns, encoding information, and error situations."
+     "When you send an SMS campaign with a link, you want to know how many people visited your website and what they did next. Google Analytics can show you, as long as you tag the link correctly. This guide shows how to do it in Google Analytics 4 (GA4)."
     ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "There are numerous points of failure between the time you (or your application) start a new message and the time it reaches the recipient’s phone screen. We take it for granted that an SMS or MMS would come quickly and without incident. Nonetheless, it almost always does."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In each scenario, this indicates that the message was correctly delivered by the handset or application, encoded and segmented for the downstream carrier, successfully crossed the worldwide carrier network, and was assembled and displayed correctly on the recipient’s handset."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If something goes wrong along the road, an SMS tracker can help you figure out what went wrong promptly. It can detect when a delay or failure condition occurred, as well as which component of the communication chain was to blame."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/tracking-sms-in-google-analytics/Track-sms-marketing-5-1-1-768x512-1-1.webp",
-    "alt": "What is sms tracking",
-    "width": 768,
-    "height": 512
    },
    {
     "type": "h3",
     "text": "Key Takeaways",
-    "anchor": null
+    "anchor": "Key_Takeaways"
    },
    {
     "type": "ul",
     "items": [
      [
-      "SMS tracking shows delivery receipts, open rates, click-through rates and unsubscribes."
+      "Add UTM parameters to every link in your SMS so Google Analytics knows the visit came from your campaign."
      ],
      [
-      "You need an SMS tracking platform or software to track campaigns."
+      "Always include utm_source, utm_medium and utm_campaign."
      ],
      [
-      "Tracking results lets you measure campaigns and improve the next one."
+      "Use “sms” as the source or medium so GA4 can group the visits in its SMS channel."
      ],
      [
-      "Remember the legal requirements for SMS marketing, such as proper consent."
+      "Delivery reports come from your SMS provider. Standard SMS does not report whether a message was opened."
      ]
     ]
    },
    {
     "type": "h2",
-    "text": "What Is SMS Tracking?",
-    "anchor": "What_Is_SMS_Tracking"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS tracking, also known as SMS analytics, allows you to monitor the performance and effectiveness of your ",
-     {
-      "a": "https://www.linkedin.com/posts/sms-local_smsmarketing-mobilemarketing-textmarketing-activity-7041320901132304384-HZB4?utm_source=share&utm_medium=member_desktop",
-      "x": true,
-      "c": [
-       "SMS marketing campaigns"
-      ]
-     },
-     ". It provides insights into how your subscribers are interacting with your messages by tracking details like:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Open rates:"
-      ]
-     },
-     " The percentage of subscribers who opened your message. This helps determine how engaging your subject lines and content are."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Click-through rates:"
-      ]
-     },
-     " The percentage of subscribers who clicked any links in your message. This shows how compelling your call-to-action is."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Conversion rates:"
-      ]
-     },
-     " The percentage of subscribers who took a desired action after clicking a link like making a purchase or signing up for a trial. This indicates how well your messaging is achieving your business goals."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Location:"
-      ]
-     },
-     " The geographic areas where most of your opens and clicks are coming from. This can help with targeted local marketing."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Time of opens:"
-      ]
-     },
-     " The days and times when your subscribers tend to open and read your messages. This allows you to determine the best time to send for maximum engagement."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Device types:"
-      ]
-     },
-     " Whether your subscribers are mostly opening on mobile phones, tablets or desktops. This influences how you design your messages for optimal viewing."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• ",
-     {
-      "b": [
-       "Unsubscribe rates:"
-      ]
-     },
-     " The percentage of subscribers who unsubscribed from your messages. Lower unsubscribe rates mean higher subscriber satisfaction and retention."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "By closely monitoring these key metrics, you gain valuable insight into your subscribers’ behaviors and preferences. You can then optimize your SMS marketing strategy by improving your content, target ",
-     {
-      "a": "https://usermaven.com/segments",
-      "x": true,
-      "c": [
-       "segmentation"
-      ]
-     },
-     ", frequency, and more. The end result is higher open and click rates, increased conversions, lower opt-outs, and an overall better experience for your subscribers."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "The Benefits of Tracking Your SMS Marketing Campaigns",
-    "anchor": "The_Benefits_of_Tracking_Your_SMS_Marketing_Campaigns"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To get the most out of your SMS marketing campaigns, you need to track the results. Campaign tracking shows how your messages are performing so you can improve them."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Increased Engagement",
-    "anchor": "Increased_Engagement"
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "a": "https://pin.it/62t13As",
-      "x": true,
-      "c": [
-       "Tracking your SMS campaigns"
-      ]
-     },
-     " allows you to see open and click-through rates, which indicate how many recipients engaged with your messages. You can then adjust the content, timing and targeting to boost future engagement."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Improved Conversion Rates",
-    "anchor": "Improved_Conversion_Rates"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Seeing which messages and offers drove the most conversions helps you focus your SMS strategy. Track call-to-actions, URLs, promo codes and more to determine what resonates most with your audience."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Enhanced Customer Understanding",
-    "anchor": "Enhanced_Customer_Understanding"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Analyzing SMS tracking data provides a wealth of information about your customers and their behaviors, needs and interests. You gain visibility into their location, device usage, most active days and times and preferred content. Use these insights to provide more relevant, valuable messages."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Optimized Spending",
-    "anchor": "Optimized_Spending"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "When you know which messages are most effective, you can allocate your SMS marketing budget more efficiently. Focus funds on high-performing campaigns and make changes to underperforming ones. Tracking results helps maximize your return on investment.It also promotes better ",
-     {
-      "a": "https://productive.io/blog/project-accounting/",
-      "x": true,
-      "c": [
-       "project accounting practices"
-      ]
-     },
-     " and gives you greater control over expenses."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Future Success",
-    "anchor": "Future_Success"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The data and knowledge gained from SMS tracking translates to future success. You have a blueprint for creating engaging, relevant content and campaigns tailored to your audience. You can also set benchmarks and metrics to measure the impact of optimization changes over time."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS tracking is essential for excelling at SMS marketing. Analyzing how your messages perform provides actionable insights to boost customer engagement, increase conversions, gain valuable customer understanding, optimize your spending and set yourself up for future success. When you know what’s working, you can do more of it and achieve the results you want."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "How does an SMS tracker work?",
-    "anchor": "How_does_an_SMS_tracker_work"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "An SMS tracking system records what happens to the messages your business sends, such as delivery status, encoding and error conditions. You can view this information in your SMS platform."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Delivery Status",
-    "anchor": "Delivery_Status"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "A SMS tracker provides real-time information about the status of a message, including when it is queued, sent, successfully delivered, or not delivered by the carrier. It also provides helpful error information for delivery failures, such as when:"
-    ]
+    "text": "What you can and can’t track",
+    "anchor": "What_you_can_and_can_t_track"
    },
    {
     "type": "ul",
     "items": [
      [
-      "The receiving phone is turned off or unavailable."
+      "Delivery: whether each message was delivered or failed. This comes from your SMS provider, not Google Analytics."
      ],
      [
-      "The ",
+      "Visits and actions: how many people came to your website from the link, and what they did there, such as buying or signing up. This comes from Google Analytics."
+     ],
+     [
+      "Replies and opt-outs: shown by your SMS provider."
+     ],
+     [
+      "Opens: standard SMS does not report when a message is opened, so treat any “open rate” for SMS with care."
+     ]
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Step 1: Build a tagged link",
+    "anchor": "Step_1_Build_a_tagged_link"
+   },
+   {
+    "type": "p",
+    "rich": [
+     [
+      "A UTM link is your normal web address with extra labels at the end. Google’s ",
       {
-       "a": "/blog/216-area-code/",
-       "x": false,
+       "a": "https://support.google.com/analytics/answer/10917952",
+       "x": true,
        "c": [
-        "phone number"
+        "URL builder guidance"
        ]
       },
-      " cannot receive SMS, possibly because it is not a mobile number or is blocked."
-     ],
-     [
-      "The content of the message violates the carrier’s rules."
-     ],
-     [
-      "Too many messages are sent too quickly."
+      " says to always include these three:"
      ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With SmsLocal, you have the ability to receive direct notifications about the delivery status of your SMS through a webhook, which is a user-defined HTTP callback. The following guide will explain how to set up this feature. You can also access detailed information about individual messages through the web-based Console view. It will appear similar to the example below:"
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/tracking-sms-in-google-analytics/55-3-3-1.webp",
-    "alt": "",
-    "width": 1536,
-    "height": 719
-   },
-   {
-    "type": "h4",
-    "text": "Message Content",
-    "anchor": "Message_Content"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The content of your message can determine how it is sent (as an SMS or MMS) and what encoding mechanism is used. Different carriers around the world use different encoding methods. This can sometimes affect how your message appears to the recipient compared to how you sent it."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With an SMS Tracker, you can learn how the message content was formatted or encoded, and you can log the actual text and picture content for compliance purposes. Furthermore, you can use services like IBM Watson to retrieve sentiment and keyword analysis about the messages."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "This allows you to gain insights into the overall content of a group of messages without having to read each one individually."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Conversation Tracking",
-    "anchor": "Conversation_Tracking"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You also have the ability to track SMS conversations between two specific phone numbers using HTTP cookies. To do this, you must create a unique cookie for each pair of phone numbers involved in the conversation and store the messages sent between them. For example, the cookie used for messages between 650-555-2222 and 212-555-9999 will be different from the cookie used in a text conversation between 408-555-3333 and 925-555-1111."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "User Actions",
-    "anchor": "User_Actions"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "While infrastructure can provide valuable information about delivery and content, direct user feedback is irreplaceable. SmsLocal, for instance, programmatically collects information about user actions related to an SMS. By using SmsLocal’s API, you can build an application where users can:"
     ]
    },
    {
     "type": "ul",
     "items": [
      [
-      "Receive a passcode via SMS and enter it into a website or app."
+      "utm_source: where the visit came from, for example sms."
      ],
      [
-      "Enter a temporary password."
+      "utm_medium: the type of marketing, for example sms."
      ],
      [
-      "Reply to a message with a call or SMS."
-     ],
-     [
-      "Click on a unique link provided in a message."
+      "utm_campaign: the name of this campaign, for example spring_sale."
      ]
     ]
    },
    {
     "type": "p",
     "rich": [
-     "You can then analyze these actions to identify network issues and improve message delivery rates. An sms tracker web utilizes network data, various monitoring techniques, and direct user feedback to enhance delivery and give you a comprehensive view of the messages you send and receive. It provides you access to this data and helps inform carrier routing decisions to ensure your messages are consistently delivered quickly and reliably."
+     "Here is an example:"
     ]
    },
    {
-    "type": "img",
-    "src": "/blog/tracking-sms-in-google-analytics/SMS-Campaigns-and-Surprise-Your-Customers-1-1-768x512-1-1.webp",
-    "alt": "",
-    "width": 768,
-    "height": 512
-   },
-   {
-    "type": "h2",
-    "text": "Monitoring Open Rates With SMS Tracking",
-    "anchor": "Monitoring_Open_Rates_With_SMS_Tracking"
+    "type": "code",
+    "lang": "text",
+    "text": "https://www.example.com/sale/?utm_source=sms&utm_medium=sms&utm_campaign=spring_sale"
    },
    {
     "type": "p",
     "rich": [
-     "SMS tracking allows you to monitor the open rates of your SMS marketing campaigns. By tracking opens, you gain valuable insights into how your messages are being received and which ones resonate most with your subscribers."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Viewing Open Rates",
-    "anchor": "Viewing_Open_Rates"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Once you’ve sent an SMS campaign, you can view its open rates in the SMSLocal dashboard. Go to the “Campaigns” page and locate your message. The “Opens” column will display the percentage of recipients who opened your SMS. You can also click into the campaign for a more detailed opens report, including:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
      [
-      "Opens over time: See how opens accumulate from the first hour of sending through the lifetime of the campaign. Look for spikes that may indicate the best times to reach your subscribers."
-     ],
-     [
-      "Geographic opens: View opens by country and region. This can help determine where your ",
+      "GA4 puts a visit in its SMS channel when the source or the medium is exactly “sms” (",
       {
-       "a": "/blog/unlock-business-with-effective-sms-blasting/",
-       "x": false,
+       "a": "https://support.google.com/analytics/answer/9756891",
+       "x": true,
        "c": [
-        "SMS marketing is most effective"
+        "Google Analytics Help"
        ]
       },
-      "."
-     ],
-     [
-      "Device opens: See the percentage of opens on iOS vs Android devices. Tailor future messages to optimize for the platforms your subscribers prefer."
-     ],
-     [
-      "Individual opens: For smaller campaigns, you may be able to view opens on a subscriber-by-subscriber basis. Look for any contacts who haven’t opened to potentially remove from future campaigns."
+      "). You can also add utm_content to compare two versions of a message."
      ]
     ]
    },
    {
-    "type": "h4",
-    "text": "Improving Your Open Rates",
-    "anchor": "Improving_Your_Open_Rates"
+    "type": "h2",
+    "text": "Step 2: Keep the link short and test it",
+    "anchor": "Step_2_Keep_the_link_short_and_test_it"
    },
    {
     "type": "p",
     "rich": [
-     "There are several best practices you can follow to increase the open rates of your SMS messages:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Personalize your messages using subscribers’ first names. People are more likely to open messages addressed directly to them."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Keep your message concise while conveying value. Subscribers appreciate SMS that are short, clear and useful."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Send messages at optimal times. Pay attention to when your open rates spike and focus sends during those periods. Early mornings or mid-afternoons often work well."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Review and remove non-openers. If a contact never opens your SMS, they likely won’t engage in the future. Remove them from campaigns to improve your overall open rate."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Promote your SMS program to build your list. The more subscribers you have, the higher your potential open rates. Market your SMS on social media, email, and your website."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "• Test and optimize. Try different wording, lengths, and send times to determine what resonates most with your subscribers. Make data-driven decisions to increase opens."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS tracking provides actionable insights to boost engagement with your SMS marketing campaigns. By monitoring open rates and optimizing based on your learnings, you’ll reach more subscribers and drive better results."
+     "Long links use up characters, and a longer SMS may be split into several billed parts. If you use a link shortener, check that the full tagged address, including the UTM labels, opens after the redirect. Send the message to your own phone, tap the link and make sure the right page loads."
     ]
    },
    {
     "type": "h2",
-    "text": "Using Click Tracking to Optimize Your SMS Links",
-    "anchor": "Using_Click_Tracking_to_Optimize_Your_SMS_Links"
+    "text": "Step 3: Send the campaign and check delivery",
+    "anchor": "Step_3_Send_the_campaign_and_check_delivery"
    },
    {
     "type": "p",
     "rich": [
-     "To fully optimize your SMS marketing campaigns, you need to track the performance of your SMS links. SMS click tracking allows you to see which links in your messages are getting the most clicks so you can refine your messaging and better engage your subscribers."
+     [
+      "Only send to people who have agreed to receive your messages, and include a way to opt out. After sending, check your provider’s delivery reports. With SMSLocal, a status report is sent to your ",
+      {
+       "a": "/developers/webhooks/",
+       "x": false,
+       "c": [
+        "callback URL"
+       ]
+      },
+      " when each message is delivered or fails."
+     ]
     ]
    },
    {
-    "type": "h3",
-    "text": "Enabling Click Tracking",
-    "anchor": "Enabling_Click_Tracking"
+    "type": "h2",
+    "text": "Step 4: See the results in Google Analytics",
+    "anchor": "Step_4_See_the_results_in_Google_Analytics"
+   },
+   {
+    "type": "ol",
+    "items": [
+     [
+      "In GA4, open Reports and go to the Traffic acquisition report."
+     ],
+     [
+      "Change the main column to Session campaign, or to Session source / medium."
+     ],
+     [
+      "Find your campaign name to see its sessions, engaged sessions and key events, such as purchases."
+     ]
+    ]
    },
    {
     "type": "p",
     "rich": [
-     "To enable click tracking in SMSLocal, simply insert the URL you want to track into your SMS message. Our system will automatically generate a trackable link and replace the URL in your message with it. Your subscribers will receive the trackable link which will redirect them to your original URL when tapped."
+     "New visits can take a while to appear in standard reports. If your campaign shows under “Unassigned”, check that the UTM values are spelled the same way each time."
     ]
    },
    {
-    "type": "h4",
-    "text": "Viewing Your Click Data",
-    "anchor": "Viewing_Your_Click_Data"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In your SMSLocal dashboard, you can view a detailed breakdown of your click data. This includes:"
-    ]
+    "type": "h2",
+    "text": "Tips for clean SMS tracking",
+    "anchor": "Tips_for_clean_SMS_tracking"
    },
    {
     "type": "ul",
     "items": [
      [
-      "The total number of clicks for each link"
+      "Use lowercase and the same spelling every time, for example always “sms”."
      ],
      [
-      "A click-through rate percentage showing how many subscribers tapped the link"
+      "Give each campaign its own utm_campaign name."
      ],
      [
-      "A timestamp showing when each click occurred"
+      "Keep a simple list of the campaign names you have used."
      ],
      [
-      "The phone number that clicked the link"
+      "Compare clicks and sales with delivery numbers from your SMS provider to see the full picture."
      ]
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Optimizing Your Messaging",
-    "anchor": "Optimizing_Your_Messaging"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Analyzing your click data can help you optimize your SMS campaigns in several ways:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Focus your messaging on the links and offers that get the highest click rates. This shows you what resonates most with your subscribers."
-     ],
-     [
-      "Refine the messaging around links with lower click rates to make them more compelling. You may need to be more specific about the offer or highlight key benefits."
-     ],
-     [
-      "Identify the times of day when subscribers are most engaged with your messages based on when clicks are highest. Send important offers or announcements at those peak times."
-     ],
-     [
-      "See which subscriber groups are most interested in certain types of offers or content based on who clicks which links. Tailor future messages to match those interests."
-     ],
-     [
-      "Track how long it takes for click rates to drop off after a message is sent. This can help you determine the ideal frequency for your SMS campaigns."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Using click tracking and optimizing based on the data is key to running a ",
-     {
-      "a": "/blog/creative-sms-marketing-ideas-for-businesses-texting-your-way-to-success/",
-      "x": false,
-      "c": [
-       "successful SMS marketing"
-      ]
-     },
-     " program. Continually refining and improving your messaging will lead to higher engagement, more link clicks, and better results from your SMS campaigns."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "It’s crucial to understand your Google SMS marketing campaign’s return on investment in the quick-paced world of digital marketing. Fortunately and Google Analytics offers a simple method for tracking your google SMS marketing campaigns and gaining insightful data."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You may learn what works and doesn’t by using this guide to set up Google Analytics tracking for your Tracking SMS campaigns. but You may enhance your ROI and maintain a finger on the pulse of the newest google track SMS marketing trends by understanding the performance of your campaign and making the required adjustments."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/tracking-sms-in-google-analytics/new-2-1-1.webp",
-    "alt": "",
-    "width": 1920,
-    "height": 1080
-   },
-   {
-    "type": "h2",
-    "text": "How to Set Up SMS Tracking in SMSLocal?",
-    "anchor": "How_to_Set_Up_SMS_Tracking_in_SMSLocal"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To set up SMS tracking in SMSLocal, follow these steps:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Enable Tracking in Your Account",
-    "anchor": "Enable_Tracking_in_Your_Account"
-   },
-   {
-    "type": "p",
-    "rich": [
-     {
-      "a": "/signup/",
-      "x": false,
-      "c": [
-       "Log in to your SMSLocal account"
-      ]
-     },
-     " and navigate to the “Tracking” page under the “Settings” menu. Toggle the switch next to “Enable SMS Tracking” to turn on the feature. This will allow you to view reports on the performance of your SMS campaigns."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Choose Your Tracking Options",
-    "anchor": "Choose_Your_Tracking_Options"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Select how you want to track your SMS messages. The two options are:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Track Clicks: This will allow you to see how many recipients clicked any links in your SMS messages. Enable this to gain insight into your audience’s level of engagement."
-     ],
-     [
-      "Track Replies: This option will track any replies or responses to your SMS messages. Enable this to monitor feedback and engage in two-way conversations with your subscribers."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "You can enable one or both options depending on your needs."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Add Tracking Codes to Your Messages",
-    "anchor": "Add_Tracking_Codes_to_Your_Messages"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To start tracking your SMS messages, you’ll need to add tracking codes to the content. These are short codes that get inserted into your messages and allow the system to monitor clicks and replies."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The click tracking code is: {click_link}"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "The reply tracking code is: {reply_code}"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Simply insert these codes into your SMS content in place of any links or at the end of your message. For example:"
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Check out our latest product! Visit {click_link} to learn more."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Reply {reply_code} to get 10% off your next order!"
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "View Your Tracking Reports",
-    "anchor": "View_Your_Tracking_Reports"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Once your messages have been delivered, you can view tracking reports to see how your subscribers are engaging. Go to the “Reports” menu and select “SMS Tracking.” Here you’ll find data on:"
-    ]
-   },
-   {
-    "type": "ul",
-    "items": [
-     [
-      "Clicks: The number of times your click tracking link was tapped. See which links are getting the most interest."
-     ],
-     [
-      "Replies: The messages sent in reply to your SMS. View replies to gain valuable customer feedback and insights."
-     ],
-     [
-      "Most Active Subscribers: See which of your subscribers are the most engaged based on their clicks and replies. Target them for future campaigns."
-     ]
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS tracking provides powerful insights into how your audience interacts with your SMS messages. Monitor your reports regularly to optimize your mobile marketing and better engage your subscribers."
-    ]
-   },
-   {
-    "type": "img",
-    "src": "/blog/tracking-sms-in-google-analytics/new-3-1-1.webp",
-    "alt": "",
-    "width": 1920,
-    "height": 1080
-   },
-   {
-    "type": "h2",
-    "text": "The Character Of Google Analytics In SMS Marketing Campaign",
-    "anchor": "The_Character_Of_Google_Analytics_In_SMS_Marketing_Campaign"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Google Analytics is a powerful ",
-     {
-      "a": "https://usermaven.com/",
-      "x": true,
-      "c": [
-       "web analytics solution"
-      ]
-     },
-     " that offers companies insightful data on the traffic to their websites. It monitors and reports information on website traffic to gauge the efficacy of marketing initiatives and pinpoint areas in need of development."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "After that, You may decide on your Google track SMS marketing plan and narrow down your target demographic by knowing where and how your website traffic originates from. Any company that takes its internet presence seriously needs Google Analytics."
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "What is UTM, and How Can It Help An Tracking SMS Campaign?",
-    "anchor": "What_is_UTM_and_How_Can_It_Help_An_Tracking_SMS_Campaign"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Urchin Tracking Module (UTM) codes are a crucial tool for evaluating the success of your digital marketing activities and it shortcodes that you can add to any URL to Track SMS marketing the advancement of your campaign throughout all online mediums."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "So this particular data is subsequently transferred to Google Analytics, however, provides a clear view of what is and isn’t working. And you could know arketing dollars are being used wisely."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Tracking SMS Without UTM codes, you could lose out on important information that could be the difference between failure and success for your",
-     {
-      "a": "https://www.mycountrymobile.com/",
-      "x": true,
-      "c": [
-       "company"
-      ]
-     },
-     "."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Advantage of UTM",
-    "anchor": "Advantage_of_UTM"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "There are many benefits of using UTM. You can fine-tune your marketing plan for better results by tagging your links with a UTM code that allows you to observe precisely how consumers engage with your website. After that, UTM tagging offers valuable information about the types of user behavior on your site."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "This data can segment audiences and target specific clients with tailored promotions. So any company that wishes to maximize the return on investment from its marketing effort must use UTM tracking. So stop waiting and start tagging your links right away with Smslocal messenger."
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "Tips for Improving Your SMS Tracking Data",
-    "anchor": "Tips_for_Improving_Your_SMS_Tracking_Data"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "To get the most out of your SMS tracking data, follow these tips:"
-    ]
-   },
-   {
-    "type": "h3",
-    "text": "Review Aggregate Data Regularly",
-    "anchor": "Review_Aggregate_Data_Regularly"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Analyze your overall SMS marketing metrics at least monthly to identify trends. Look at open rates, click-through rates (CTR), conversions, and other key performance indicators (KPIs) over time. Notice any significant changes or patterns to optimize your future SMS campaigns."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Track Individual Campaigns with SMS tracker App",
-    "anchor": "Track_Individual_Campaigns_with_SMS_tracker_App"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "In addition to aggregate reports, evaluate the success of each individual SMS promotion. See which messages and offers resonate most with your subscribers. You may find certain days of the week, times of day or types of content perform better. Apply these insights to enhance future campaigns."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Check Conversion Rates",
-    "anchor": "Check_Conversion_Rates"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Track how well your SMS messages convert readers into customers or leads. Monitor not just clicks but actions like purchases, sign-ups, downloads or inquiries. Conversion rates show the true return on investment (ROI) of your SMS marketing efforts."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Analyze Recipient Behavior",
-    "anchor": "Analyze_Recipient_Behavior"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "See which subscribers engage most with your SMS messages. Look at open and click-through rates by customer segments like age, location or purchase history. You may detect opportunities to tailor content to different recipient groups. However, avoid making assumptions based on personal attributes."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Review Keyword Clicks",
-    "anchor": "Review_Keyword_Clicks"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "If you include links in your SMS messages, analyze which keywords and phrases receive the most clicks. Keywords can point you to the content and subjects that most interest your subscribers. Use this information to optimize both your SMS content and the landing pages you link to."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Check For Dead Links or Non-Deliverables",
-    "anchor": "Check_For_Dead_Links_or_Non-Deliverables"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Be sure any links, phone numbers or email addresses included in your SMS messages remain active and valid. Also, look for any messages that did not reach recipients due to issues like invalid phone numbers. Update your SMS contact list regularly to maximize message deliverability."
-    ]
-   },
-   {
-    "type": "h4",
-    "text": "Survey Subscribers For Feedback",
-    "anchor": "Survey_Subscribers_For_Feedback"
-   },
-   {
-    "type": "p",
-    "rich": [
-     "For the best insights into your SMS campaign success, ask your subscribers directly. Occasionally survey them with simple questions about their preferences, experiences and opinions of your SMS content or program. Let their responses guide you in better serving their needs going forward."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "Following these tips will provide actionable data to increase the effectiveness of your SMS marketing efforts. Continually enhance your messaging and subscriber experiences based on the information your SMS tracking reports reveal."
     ]
    },
    {
@@ -123845,94 +121514,33 @@
    {
     "type": "p",
     "rich": [
-     "In conclusion, Do you wish to learn more about the effectiveness of your Google Track SMS marketing efforts but are unsure where to begin? And you can simply evaluate how your campaigns are performing, and make changes as necessary with the new SMS tracking option for Google Analytics. So start using Smslocal and track your messages to take your business to a higher level."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "As you have learned, SMS marketing is an invaluable tool for engaging customers and boosting sales. By implementing the strategies discussed, such as personalization, relevance, and consistency, you now have the knowledge to create effective SMS marketing campaigns. Track your SMS marketing performance, optimize based on insights, and continue refining your approach."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "With practice, you will gain experience and see improved results over time. The key is to start simple by choosing one of the techniques covered, set up tracking, analyze how customers respond, and build from there."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS marketing is a low-cost, high-impact channel, so take advantage of it to stay connected with your customers in a meaningful way."
-    ]
-   },
-   {
-    "type": "p",
-    "rich": [
-     "SMS tracking is a must for any effective SMS marketing campaign. By understanding how your audience interacts with your messages, you can improve open rates, boost engagement and get the highest ROI from your efforts. With the right SMS tracking tool, you’ll gain valuable insights to optimize your SMS marketing."
+     "Tag every SMS link with utm_source, utm_medium and utm_campaign, test the link before you send, and check the Traffic acquisition report in GA4. Together with your provider’s delivery reports, this shows how many people your campaign reached and what they did next."
     ]
    }
   ],
   "faqs": [
    {
-    "q": "What can I track with sms tracker free?",
+    "q": "Can Google Analytics track SMS messages?",
     "rich": [
-     "With SMS tracking, you can track:",
-     " Delivery receipts: See if/when your messages were delivered to recipients; Open rates: Find out how many people opened your message; Click-through rates: Track how many people clicked any links in your message; Unsubscribes: Monitor how many people opted out of your SMS program."
+     "It can track the visits from links in your SMS when the links have UTM parameters. Delivery is tracked by your SMS provider."
     ]
    },
    {
-    "q": "How to track sms from another number work?",
+    "q": "Which UTM parameters do I need for SMS?",
     "rich": [
-     "SMS tracking uses special short codes or keywords to track user interaction. When a message is delivered, opened or a link is clicked, the short code sends a signal to your SMS tracking software reporting the action. The data is recorded so you can view reports and analytics."
+     "Always include utm_source, utm_medium and utm_campaign. Using “sms” as the source or medium lets GA4 group the visits in its SMS channel."
     ]
    },
    {
-    "q": "Do I need special software for SMS tracking?",
+    "q": "Where do I see SMS campaign results in GA4?",
     "rich": [
-     "Yes, to track your SMS marketing campaigns, you need an SMS tracking platform or software. Services like SMSLocal provide SMS tracking features that give you insights into your campaign performance. Their easy-to-use interface makes it simple to view reports, analytics and data on all your SMS marketing efforts."
+     "In the Traffic acquisition report, with Session campaign or Session source / medium as the main column."
     ]
    },
    {
-    "q": "Will my recipients know I’m tracking them?",
+    "q": "Can I see how many people opened my SMS?",
     "rich": [
-     "Be open with your recipients. Explain in your sign-up terms and privacy notice what you track, such as delivery and link clicks, get the consent your local law requires, and let people opt out."
-    ]
-   },
-   {
-    "q": "How much does SMS tracking cost?",
-    "rich": [
-     "The cost of SMS tracking depends on the platform you choose. Many SMS marketing services like SMSLocal include SMS tracking features as part of their monthly subscription plans. Fees typically range from $30 to $300 per month depending on the number of messages you need."
-    ]
-   },
-   {
-    "q": "Can I track sms by phone number on any mobile device?",
-    "rich": [
-     "Yes, SMS tracking can be implemented on any mobile device as long as suitable tracking beacons and links are incorporated into the SMS messages."
-    ]
-   },
-   {
-    "q": "How can I measure the success of my SMS marketing campaigns?",
-    "rich": [
-     "The success of your SMS marketing campaigns can be measured by tracking metrics such as delivery rate, open rate, click-through rate, conversion rate, and subscriber churn rate."
-    ]
-   },
-   {
-    "q": "Are there any legal requirements or restrictions for SMS marketing?",
-    "rich": [
-     "Yes, there are legal requirements and regulations that govern SMS marketing, such as obtaining proper consent, providing opt-out options, and adhering to time restrictions."
-    ]
-   },
-   {
-    "q": "Is Free SMS Tracker Online suitable for all types of businesses?",
-    "rich": [
-     "Yes, SMS tracking can be beneficial for businesses across various industries, as it provides a direct and personal communication channel with customers."
-    ]
-   },
-   {
-    "q": "How often should I send SMS messages to my subscribers?",
-    "rich": [
-     "The frequency of sending SMS messages should strike a balance between staying top-of-mind and respecting boundaries. Tailor your frequency to your specific audience and monitor their response to optimize engagement."
+     "Standard SMS does not report opens. You can see deliveries from your provider, and link clicks and website visits in Google Analytics."
     ]
    }
   ]

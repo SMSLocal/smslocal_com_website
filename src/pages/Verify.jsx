@@ -209,7 +209,7 @@ function Verify() {
               <span className="signup-step-dot" />
             </div>
 
-            <h1 className="signup-title">Check your inbox</h1>
+            <h2 className="signup-title">Check your inbox</h2>
             <p className="signup-subtitle">
               We sent a 6-digit code to <strong style={{ color: 'var(--ink)' }}>{email}</strong>
             </p>
