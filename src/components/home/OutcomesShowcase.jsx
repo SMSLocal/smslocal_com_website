@@ -91,7 +91,7 @@ const CARD_SECTIONS = [
 // Quiet proof points instead of the buttons this section used to end on —
 // informational, not an ask.
 const STATS = [
-  { value: "Live", label: "Delivery reports" },
+  { value: "Real-time", label: "Delivery reports" },
   { value: "42ms", label: "Avg. send time" },
   { value: "24/7", label: "Live monitoring" },
 ];
