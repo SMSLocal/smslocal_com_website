@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import './styles/theme.css'
 import './styles/home-tailwind.css'
@@ -30,10 +30,30 @@ const pageReady = component?.preload ? component.preload().catch(() => {}) : Pro
 
 const ready = Promise.all([bodyReady, pageReady])
 
+// English pages are prerendered from the same React tree, so React can adopt
+// that markup (hydrate) instead of throwing it away and painting the page a
+// second time, which delayed the largest paint on slow phones. Locale pages
+// are translated on the server, so their markup no longer matches what React
+// renders; those keep the full client render.
+const isLocale = stripLocaleFromPathname(window.location.pathname) !== window.location.pathname
+const rootEl = document.getElementById('root')
+const app = (
+  <StrictMode>
+    <App />
+  </StrictMode>
+)
+
 ready.then(() => {
-  createRoot(document.getElementById('root')).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
+  if (!isLocale && rootEl.hasChildNodes()) {
+    hydrateRoot(rootEl, app, {
+      // A mismatch makes React re-render that part on the client, so the page
+      // still works; keep a count so a check can spot pages that need fixing.
+      onRecoverableError: (err) => {
+        ;(window.__hydrationErrors ||= []).push(String(err?.message || err).slice(0, 300))
+        if (import.meta.env.DEV) console.warn('hydration fell back to a client render:', err)
+      },
+    })
+  } else {
+    createRoot(rootEl).render(app)
+  }
 })

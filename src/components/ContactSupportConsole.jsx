@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './ContactSupportConsole.css'
 
 const STATUS_ROWS = [
-  { value: '99.9%', label: 'Uptime SLA', desc: 'Carrier-grade infrastructure, monitored continuously.' },
+  { value: 'Live', label: 'Platform monitoring', desc: 'Our infrastructure is monitored continuously.' },
   { value: '24/7', label: 'Worldwide availability', desc: 'Reach us any time, from anywhere — the team is always on.' },
   { value: '190+', label: 'Countries reached', desc: 'Direct carrier routes for reliable global delivery.' },
 ]

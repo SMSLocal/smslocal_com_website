@@ -457,8 +457,8 @@ function SceneVisual({ id }) {
   }
 
   // 4 — Send a Campaign, Watch It Land: the cursor presses send, the
-  // progress bar fills, and the real stats this hero already backs up
-  // elsewhere on the page (2,418 recipients, 99.7% delivered) land after.
+  // progress bar fills, and sample campaign counts (sent, delivered,
+  // replied) land after. They are illustrative, not company figures.
   if (id === 3) {
     return (
       <div className="relative mx-auto h-full w-full max-w-[560px]">
@@ -507,7 +507,7 @@ function SceneVisual({ id }) {
             >
               {[
                 { v: "2,418", l: "Sent" },
-                { v: "99.7%", l: "Delivered" },
+                { v: "2,401", l: "Delivered" },
                 { v: "312", l: "Replied" },
               ].map((s) => (
                 <span key={s.l} className="flex-1 text-center">

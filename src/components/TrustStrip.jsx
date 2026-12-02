@@ -3,7 +3,7 @@ import { IconShield, IconBolt, IconGlobe, IconGear } from './icons.jsx'
 
 const ITEMS = [
   { icon: <IconShield />, label: 'Secure & compliant' },
-  { icon: <IconBolt />, label: '99.7% delivery' },
+  { icon: <IconBolt />, label: 'Delivery reports' },
   { icon: <IconGlobe />, label: 'AI in 8 languages' },
   { icon: <IconGear />, label: 'Free trial credit' },
 ]

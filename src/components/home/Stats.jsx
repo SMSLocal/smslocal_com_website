@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 
 const STATS = [
   { icon: ShieldCheck, title: "Secure & compliant", color: "text-emerald-400" },
-  { icon: Send, title: "99.7% delivery", color: "text-sky-400" },
+  { icon: Send, title: "Delivery reports", color: "text-sky-400" },
   { icon: Languages, title: "AI in Multiple languages", color: "text-violet-400" },
   { icon: Gift, title: "Free trial credit", color: "text-orange-400" },
 ];

@@ -14,7 +14,7 @@ import './Contact.css'
 const CHANNELS = [
   { icon: <IconMail />, tint: 'blue', label: 'Email', value: 'hello@smslocal.com', href: 'mailto:hello@smslocal.com' },
   { icon: <IconPhone />, tint: 'pink', label: 'Phone', value: '+1 559 549 5149', href: 'tel:+15595495149' },
-  { icon: <IconClock />, tint: 'green', label: 'Response Time', value: 'Within one business hour' },
+  { icon: <IconClock />, tint: 'green', label: 'Response Time', value: 'Within one business day' },
   { icon: <IconGlobe />, tint: 'purple', label: 'Availability', value: '24/7 worldwide' },
 ]
 

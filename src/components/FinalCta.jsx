@@ -5,7 +5,7 @@ const TRUST_ITEMS = [
   'Enterprise-grade security',
   'Data encrypted in transit',
   'GDPR-ready',
-  '99.9% uptime SLA',
+  'Continuously monitored platform',
 ]
 
 function FinalCta() {

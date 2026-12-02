@@ -10,7 +10,7 @@ const STATS = [
   { value: 'One', label: 'Unified platform', desc: 'Messaging, chatbots and AI agents in a single place.' },
   { value: '190+', label: 'Countries reached', desc: 'Direct carrier routes for reliable global delivery.' },
   { value: '10+', label: 'Channels supported', desc: 'SMS, WhatsApp, RCS, email, voice and more.' },
-  { value: '99.9%', label: 'Uptime SLA', desc: 'Carrier-grade infrastructure, monitored continuously.' },
+  { value: 'Live', label: 'Platform monitoring', desc: 'Our infrastructure is monitored continuously.' },
 ]
 
 const VALUES = [

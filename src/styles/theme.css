@@ -1,3 +1,15 @@
+/* Shown until Geist arrives from Google Fonts. Arial scaled to Geist's width
+   and line height (measured in Chrome), so text does not reflow and push the
+   page down when the web font swaps in on a slow connection. */
+@font-face {
+  font-family: 'Geist Fallback';
+  src: local('Arial'), local('ArialMT'), local('Arimo'), local('Liberation Sans');
+  size-adjust: 102.2%;
+  ascent-override: 98.8%;
+  descent-override: 29.4%;
+  line-gap-override: 0%;
+}
+
 :root {
   /* Palette synced with the finished homepage (origin/main globals.css) */
   --navy: #154989;
@@ -42,7 +54,7 @@
      pages. They must NOT be the canonical definition: Tailwind's own
      theme.css redeclares --font-sans/--font-serif on :root, so home-tailwind
      re-points those aliases at the stacks below via @theme inline. */
-  --font-geist: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-geist: 'Geist', 'Geist Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-instrument: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-geist);
   --font-serif: var(--font-instrument);

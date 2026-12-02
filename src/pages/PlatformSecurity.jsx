@@ -6,7 +6,7 @@ import SecTrustColumns from '../components/SecTrustColumns.jsx'
 import SecRbacMatrix from '../components/SecRbacMatrix.jsx'
 
 const HERO_STATS = [
-  { value: '99.9%+', label: 'Uptime SLA' },
+  { value: '24/7', label: 'Platform monitoring' },
   { value: 'SOC 2', label: 'Type II audited' },
   { value: 'AES-256', label: 'Encryption at rest' },
 ]

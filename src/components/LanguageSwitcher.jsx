@@ -90,6 +90,8 @@ function LanguageSwitcher() {
                 alt=""
                 width="16"
                 height="12"
+                loading="lazy"
+                decoding="async"
                 className="rounded-[2px]"
               />
               {native}

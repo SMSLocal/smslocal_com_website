@@ -91,7 +91,7 @@ const CARD_SECTIONS = [
 // Quiet proof points instead of the buttons this section used to end on —
 // informational, not an ask.
 const STATS = [
-  { value: "99.7%", label: "Delivery rate" },
+  { value: "Live", label: "Delivery reports" },
   { value: "42ms", label: "Avg. send time" },
   { value: "24/7", label: "Live monitoring" },
 ];
@@ -210,7 +210,7 @@ export default function OutcomesShowcase() {
                   </p>
                   <span className="mt-4 flex h-7 w-full items-center justify-center gap-1 rounded-full bg-emerald-50 text-[11px] font-semibold text-emerald-600">
                     <Check className="h-3 w-3" strokeWidth={3} />
-                    99.7% delivered
+                    12,431 delivered
                   </span>
                 </div>
 

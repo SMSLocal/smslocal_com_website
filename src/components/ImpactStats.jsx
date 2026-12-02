@@ -26,9 +26,9 @@ const STATS = [
         <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" />
       </svg>
     ),
-    value: '99.9%',
-    label: 'Uptime SLA',
-    desc: 'Platform uptime, monitored continuously across every channel.',
+    value: 'Live',
+    label: 'Platform monitoring',
+    desc: 'Platform health, monitored continuously across every channel.',
   },
   {
     icon: (

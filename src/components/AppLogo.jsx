@@ -57,6 +57,8 @@ function AppLogo({ name, color, size = 24, className = '' }) {
         alt={`${name} logo`}
         width={size}
         height={size}
+        loading="lazy"
+        decoding="async"
         onError={() => setErr(true)}
       />
     </span>
