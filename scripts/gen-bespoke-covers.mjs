@@ -577,13 +577,13 @@ BANNERS['469-area-code'] = () => {
   const map = usMap({ x: 528, y: 158, w: 448, highlight: 'Texas', accent })
   return frame(
     `${washBg}
-    ${masthead('Three Codes, One Dallas', accent)}
+    ${masthead('Four Codes, One Dallas', accent)}
     ${caps(68, 180, 'Area Code', { fill: accent, size: 22 })}
     ${num(68, 324, '469', { size: 172, fill: INK })}
-    ${txt(68, 382, 'Dallas, Northeast Texas', { size: 40, family: SERIF, fill: INK })}
+    ${txt(68, 382, 'Dallas, North Texas', { size: 40, family: SERIF, fill: INK })}
     ${rule(68, 412, 430)}
     ${caps(68, 452, 'Shares the ground with', { size: 21, fill: SLATE })}
-    ${tags({ x: 68, y: 470, items: ['214', '972'], accent, dir: 'row', size: 26 })}
+    ${tags({ x: 68, y: 470, items: ['214', '972', '945'], accent, dir: 'row', size: 26 })}
     ${map.svg}
     ${pin({ cx: map.cx + 30, cy: map.cy - 46, label: 'Dallas · 469', accent, dir: 'up' })}
     ${statRule(['Central Time', 'Overlay plan'], 526)}`,

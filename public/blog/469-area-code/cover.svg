@@ -11,7 +11,7 @@
   <ellipse cx="512" cy="300" rx="620" ry="420" fill="url(#glow)"/>
     
   <text x="512" y="60" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" font-weight="400"
-    fill="#101a33" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">Three Codes, One Dallas</text>
+    fill="#101a33" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">Four Codes, One Dallas</text>
   <rect x="206" y="86" width="220" height="1.4" fill="#d9dfe9"/>
   <rect x="598" y="86" width="220" height="1.4" fill="#d9dfe9"/>
   <rect x="505" y="80" width="14" height="14" transform="rotate(45 512 87)" fill="#c2410c"/>
@@ -20,7 +20,7 @@
     <text x="68" y="324" font-family="'Instrument Serif', 'Times New Roman', Times, serif" font-size="172" font-weight="400"
     fill="#101a33" text-anchor="start" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">469</text>
     <text x="68" y="382" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="40" font-weight="400"
-    fill="#101a33" text-anchor="start" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">Dallas, Northeast Texas</text>
+    fill="#101a33" text-anchor="start" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">Dallas, North Texas</text>
     <rect x="68" y="412" width="430" height="1.4" fill="#d9dfe9"/>
     <text x="68" y="452" font-family="Geist, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21" font-weight="700"
     fill="#5b6478" text-anchor="start" letter-spacing="2" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">SHARES THE GROUND WITH</text>
@@ -30,7 +30,10 @@
     fill="#c2410c" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">214</text><rect x="167" y="470" width="83" height="52" rx="26"
         fill="#ffffff" stroke="#d9dfe9" stroke-width="2.2"/>
         <text x="208.5" y="500" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="26" font-weight="400"
-    fill="#101a33" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">972</text>
+    fill="#101a33" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">972</text><rect x="266" y="470" width="83" height="52" rx="26"
+        fill="#ffffff" stroke="#d9dfe9" stroke-width="2.2"/>
+        <text x="307.5" y="500" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="26" font-weight="400"
+    fill="#101a33" text-anchor="middle" letter-spacing="0" opacity="1" font-variant-numeric="lining-nums" font-feature-settings="'lnum' 1, 'onum' 0">945</text>
     <g transform="translate(528, 158) scale(0.448)"><path d="M680.2,392.1L714.5,389L720.2,409.5L728.6,439.5L731.7,446L734.3,449.6L733.7,452L736.2,453.2L733.1,456.7L733.6,459.7L732.3,464L735.1,471L734.4,477.5L737.4,483.9L727.3,485.1L684.1,489.5L683.7,492.7L688.8,496.9L688.3,500.9L690.1,502.8L687.3,506.6L684.6,507.7L679,504.1L677.9,498.2L676.3,497.7L674.7,502.4L674.4,506.8L669,506L664.5,469.2L665.4,422.8L666,396L663.7,393.6L680.2,392.1Z" fill="#cdd8f7"
         stroke="#ffffff" stroke-width="2.2" opacity="0.85"/><path d="M262.3,333.9L243.4,470.6L202.1,464.5L179.9,451.6L132,423.2L134.9,418.2L139,418.1L140.5,416.2L140.3,411.5L137.6,410.9L138.1,401.7L142.7,399.1L143.9,395.7L144.3,389.9L147.5,386.2L150.9,385.2L153.8,382.5L150.7,378.4L149.2,371.6L146.9,367L147.5,364L149.3,361L149.7,356.4L149.1,351.5L150.7,337.3L157.8,337.8L159.6,341.1L161.5,341.3L164.2,337.6L167.9,318.4L234.8,329.8L262.3,333.9Z" fill="#c9efe2"
         stroke="#ffffff" stroke-width="2.2" opacity="0.85"/><path d="M540.2,362.9L623.3,359.8L625.3,364.4L622.5,367.5L619.7,372.2L632.2,371.5L631.9,376L629.1,377.5L628.7,381.3L625.3,385.5L626,391.4L624.3,395.8L622.5,396.6L623.8,398.6L620.8,400.7L619.6,404.9L617.6,406.1L618.2,410.8L614.7,412.4L614.9,414L611,418.2L612.3,420.8L609,424.8L606.2,432.5L609.8,435.5L608.2,437.6L609.6,442.6L608.2,446L559,447.4L550.3,447.6L550,434.7L547.2,433.7L543.2,435L541.1,432.7L541.5,389.9L537.5,363L540.2,362.9Z" fill="#f9d4e6"
