@@ -68,6 +68,13 @@ function pageStyles(route) {
     .join('')
 }
 
+// Lets api/i18n-ssr.js tell a page from this deployment apart from one still
+// served by the previous deployment, so it never caches a translation of an
+// old page. Vercel sets the commit SHA at build time and at run time.
+const BUILD_META = process.env.VERCEL_GIT_COMMIT_SHA
+  ? `<meta name="smslocal-build" content="${process.env.VERCEL_GIT_COMMIT_SHA}">`
+  : ''
+
 function buildPage(body, route, htmlAttrs = 'lang="en"') {
   // Marked so the client can drop them once React has rendered its own copies —
   // React hoists its tags into <head> without noticing these, and two <title>
@@ -83,7 +90,7 @@ function buildPage(body, route, htmlAttrs = 'lang="en"') {
     : template
   return base
     .replace(/<html[^>]*>/, `<html ${htmlAttrs}>`)
-    .replace('</head>', () => `${pageStyles(route)}${lifted.join('')}</head>`)
+    .replace('</head>', () => `${pageStyles(route)}${lifted.join('')}${BUILD_META}</head>`)
     .replace(MOUNT, () => `<div id="root">${rest}</div>`)
 }
 
