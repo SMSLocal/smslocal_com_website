@@ -9683,7 +9683,7 @@
    "url": "https://in.linkedin.com/in/sadik-patel-1b4a78168"
   },
   "publishedISO": "2024-11-07T13:19:28",
-  "modifiedISO": "2026-07-24T08:29:07",
+  "modifiedISO": "2026-12-07T12:00:00",
   "readTime": "9 min read",
   "words": 1968,
   "excerpt": "Introduction Our smartphones are a big part of our lives today, but they also bring a risk of text message scams and fraud. Have you ever got a text that seemed too good to be true? Knowing how to identify a fake text message can save you from scams and kee…",
@@ -10026,15 +10026,7 @@
    {
     "type": "p",
     "rich": [
-     "Remember: Legitimate companies, including those offering technical tools like an ",
-     {
-      "a": "https://powerdmarc.com/spf-record-generator/",
-      "x": true,
-      "c": [
-       "SPF Generator"
-      ]
-     },
-     ", will never pressure you to act immediately or share sensitive information via text. When in doubt, contact the company directly using their official website or phone number."
+     "Remember: Legitimate companies will never pressure you to act immediately or share sensitive information via text. When in doubt, contact the company directly using their official website or phone number."
     ]
    },
    {
@@ -10437,7 +10429,15 @@
    {
     "type": "p",
     "rich": [
-     "By cultivating this awareness, individuals can take proactive steps to delete or block spam messages, thereby reducing the risk of becoming victims of more sophisticated online scams."
+     "By cultivating this awareness, individuals can take proactive steps to delete or block spam messages, thereby reducing the risk of becoming victims of more sophisticated online scams. Businesses can also run a ",
+     {
+      "a": "https://www.aikido.dev/blog/best-phishing-simulation-tools/",
+      "x": true,
+      "c": [
+       "Phishing Simulation"
+      ]
+     },
+     " to help staff practise spotting these tricks before a real scam reaches them."
     ]
    },
    {
