@@ -300,6 +300,10 @@
   border-bottom: 1px solid var(--border);
   vertical-align: top;
   color: var(--text);
+  /* The article sets overflow-wrap: anywhere for long URLs, which lets a table
+     column shrink until its words break letter by letter. Break only between
+     words here; a table too wide for the screen scrolls inside .tableScroll. */
+  overflow-wrap: break-word;
 }
 
 .table thead th {
