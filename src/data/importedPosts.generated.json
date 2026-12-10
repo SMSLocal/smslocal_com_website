@@ -43966,13 +43966,7 @@
       ]
      },
      "On iOS 16 or later, first check the Recently Deleted folder in Messages. According to ",
-     {
-      "a": "https://support.apple.com/en-us/102615",
-      "x": true,
-      "c": [
-       "Apple’s guide"
-      ]
-     },
+     "Apple’s guide (support.apple.com/en-us/102615)",
      ", you can recover messages deleted within the last 30 to 40 days. Restoring an iCloud backup means erasing your iPhone first, so newer information can be lost."
     ]
    },
