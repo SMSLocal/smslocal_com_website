@@ -127584,7 +127584,15 @@
        "Someone or something to answer."
       ]
      },
-     " A person reads the reply and responds, or software handles a simple one automatically, such as a \"C\" to confirm an appointment. Anything unusual goes to a person."
+     " A person reads the reply and responds, or software handles a simple one automatically, such as a \"C\" to confirm an appointment. Customers who would rather talk can be routed into a live call through a ",
+     {
+      "a": "https://telnyx.com/products/voice-api",
+      "x": true,
+      "c": [
+       "voice API"
+      ]
+     },
+     ", keeping the conversation in the same thread. Anything unusual goes to a person."
     ]
    },
    {
