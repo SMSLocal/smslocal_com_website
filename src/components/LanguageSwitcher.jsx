@@ -5,6 +5,7 @@ import { addLocaleToPath } from '../lib/locale.js'
 import { LANGUAGES } from '../data/languages.js'
 import { hasTranslatedPage } from '../data/translatedRoutes.js'
 import { stripSlash, withSlash } from '../lib/url.js'
+import { SITE_ORIGIN } from './Canonical.jsx'
 
 // English isn't in LANGUAGES (that list is the 19 translation targets), but
 // needs the same {code, native, country} shape to sit in the same list here.
@@ -35,9 +36,21 @@ function LanguageSwitcher() {
 
   const current = ALL.find((l) => l.code === locale) ?? ALL[0]
 
-  function goTo(code) {
+  const pathFor = (code) => (code === 'en' ? withSlash(clean) : addLocaleToPath(clean, code))
+
+  // Each option is a real <a href> so crawlers can follow it — as <button>s
+  // with an onClick, the 19 translated versions had no crawlable internal
+  // link from any page; only hreflang pointed at them. The href is absolute
+  // on purpose: both translators (scripts/i18n/html-translator.mjs on the
+  // server, applyTranslations.js in the browser) prefix every root-relative
+  // href with the current locale, which would turn /fr/pricing/ into
+  // /ru/fr/pricing/ on a Russian page and the English option into
+  // /ru/pricing/. Absolute URLs are skipped by both. The click is still
+  // handled here so local/preview hosts stay on their own origin.
+  function goTo(e, code) {
+    e.preventDefault()
     if (detailsRef.current) detailsRef.current.open = false
-    window.location.href = code === 'en' ? withSlash(clean) : addLocaleToPath(clean, code)
+    window.location.assign(pathFor(code))
   }
 
   // Closes on a click or focus move outside the whole widget — <details>
@@ -77,13 +90,15 @@ function LanguageSwitcher() {
         {ALL.map(({ code, native, country }) => (
           <li key={code} className="m-0 p-0">
             {/* [font:inherit] / text-inherit: this renders inside the
-                plain-CSS navbar, outside the `home-tw` Tailwind reset, so a
-                <button> would otherwise fall back to the browser default
-                (Arial 13px, black) instead of the site's own type. */}
-            <button
-              type="button"
-              onClick={() => goTo(code)}
-              className="flex w-full cursor-pointer items-center gap-2 border-0 bg-transparent px-3 py-1.5 text-left text-inherit [font:inherit]"
+                plain-CSS navbar, outside the `home-tw` Tailwind reset, so the
+                link would otherwise fall back to the browser default link
+                style instead of the site's own type. */}
+            <a
+              href={`${SITE_ORIGIN}${pathFor(code)}`}
+              hrefLang={code}
+              lang={code}
+              onClick={(e) => goTo(e, code)}
+              className="flex w-full cursor-pointer items-center gap-2 border-0 bg-transparent px-3 py-1.5 text-left text-inherit no-underline [font:inherit]"
             >
               <img
                 src={`/flags/${country}.svg`}
@@ -95,7 +110,7 @@ function LanguageSwitcher() {
                 className="rounded-[2px]"
               />
               {native}
-            </button>
+            </a>
           </li>
         ))}
       </ul>

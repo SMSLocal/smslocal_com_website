@@ -114,13 +114,18 @@ const countryRoutes = JSON.parse(
 
 const routes = [...staticRoutes, ...postRoutes, ...countryRoutes]
 
-// Translated pages are not listed in any sitemap, deliberately. They are not
-// separate pages: /fr/pricing/ is the French rendering of /pricing/, produced
-// at request time from that same file. Listing 5,491 of them declared each one
-// as its own unique URL and inflated the sitemap by 19×. The hreflang
-// alternates on every English page still tell Google that /fr/pricing/ is the
-// French version of /pricing/, which is the signal that actually matters — and
-// the one that stops the translations reading as duplicate content.
+// Translated pages get one sitemap per language (sitemap-<code>.xml), each URL
+// as its own <url> entry carrying the full set of alternates. That is the
+// format Google documents for hreflang in sitemaps: "create a separate <url>
+// element for each URL", each listing every language version including
+// itself. Until now only the English URLs were entries and the translations
+// appeared solely as alternates under them, so the locale URLs were never
+// submitted for crawling in their own right. They stay out of the English
+// sub-sitemaps so those keep describing English pages only.
+//
+// SITEMAP_LOCALES decides which languages are submitted. All 19 by default;
+// trim it (e.g. to the languages that have had a human review) without
+// touching anything else — hreflang in <head> is unaffected either way.
 const { LANGUAGES } = await import(new URL('../src/data/languages.js', import.meta.url))
 const { isTranslatedRoute } = await import(new URL('../src/data/i18nScope.js', import.meta.url))
 // Every route the site has, minus the handful that opt out — the same
@@ -159,17 +164,30 @@ const routeOf = (p) => p.routePath ?? `/blog/${p.slug}`
 
 // Split by page type, not by blog category: area-code posts are blog posts like
 // any other, so two sub-sitemaps for them was a division without a difference.
-const groups = [
+const englishGroups = [
   { file: 'page-sitemap.xml', routes: listedRoutes },
   { file: 'post-sitemap.xml', routes: posts.map(routeOf) },
   { file: 'country-code-sitemap.xml', routes: countryRoutes },
-].filter((g) => g.routes.length)
+]
+
+// See the note above TRANSLATED_ROUTES. Same listed routes as the English
+// sitemaps (so no signup-step or opted-out page), filtered to the ones that
+// actually exist in every language.
+const SITEMAP_LOCALES = LANGUAGES.map((l) => l.code)
+const localeRoutes = englishGroups.flatMap((g) => g.routes).filter(isTranslatedRoute)
+const localeGroups = SITEMAP_LOCALES.map((code) => ({
+  file: `sitemap-${code}.xml`,
+  routes: localeRoutes,
+  locale: code,
+}))
+
+const groups = [...englishGroups, ...localeGroups].filter((g) => g.routes.length)
 
 // The same alternates every page already carries in its <head> (HreflangTags.jsx),
-// repeated here so a crawler reading only the sitemap discovers the 19 translated
-// versions too. These annotate the existing <url> entries; the translated URLs
-// are still not listed as entries of their own (see the note above). Routes
-// that opt out of translation get none, matching the head.
+// repeated on every <url> entry, English and translated alike — the set is
+// identical for each language version of a page, and includes the entry's own
+// URL, as Google's sitemap hreflang format requires. Routes that opt out of
+// translation get none, matching the head.
 const TRANSLATED_SET = new Set(TRANSLATED_ROUTES)
 const alternate = (hreflang, href) =>
   `\n    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}"/>`
@@ -183,20 +201,23 @@ function alternatesFor(route, loc) {
   )
 }
 
-const urlsetFor = (list, dateFor = lastmodFor) =>
+const urlsetFor = (list, locale = null, dateFor = lastmodFor) =>
   `<?xml version="1.0" encoding="UTF-8"?>\n${STYLE}\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n` +
   list
     .map((route) => {
+      // A translation is rendered from the English file at request time, so it
+      // changes exactly when the English page does and shares its lastmod.
       const lastmod = dateFor(route)
       // Trailing slash: the served form (vercel.json trailingSlash: true). A
       // sitemap listing the slash-less URL would list a redirect.
       const loc = route.endsWith('/') ? route : `${route}/`
-      return `  <url>\n    <loc>${SITE}${loc}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}${alternatesFor(route, loc)}\n  </url>`
+      const own = locale ? `/${locale}${loc}` : loc
+      return `  <url>\n    <loc>${SITE}${own}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}${alternatesFor(route, loc)}\n  </url>`
     })
     .join('\n') +
   `\n</urlset>\n`
 
-for (const g of groups) writeFileSync(join(dist, g.file), urlsetFor(g.routes))
+for (const g of groups) writeFileSync(join(dist, g.file), urlsetFor(g.routes, g.locale ?? null))
 
 // The index's lastmod per sub-sitemap is the newest page inside it, so it moves
 // only when something in that group actually changed.
