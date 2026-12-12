@@ -1871,15 +1871,6 @@
       ]
     },
     {
-      "source": "/sitemap.xsl",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/xsl; charset=utf-8"
-        }
-      ]
-    },
-    {
       "source": "/404.html",
       "headers": [
         {

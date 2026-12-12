@@ -140,10 +140,11 @@ const TRANSLATED_ROUTES = routes.filter(isTranslatedRoute)
 // declares in its own schema. No priority/changefreq: Google ignores both, so
 // inventing values would only add noise.
 //
-// Each file carries an <?xml-stylesheet?> pointing at /sitemap.xsl, which makes
-// browsers render a styled page. Crawlers ignore it and read the raw XML.
+// Each file carries an <?xml-stylesheet?> pointing at /sitemap.css, which makes
+// browsers render a readable list. Crawlers ignore it and read the raw XML.
+// It was an XSLT stylesheet until Chrome removed XSLT support.
 const SITE = 'https://www.smslocal.com'
-const STYLE = '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>'
+const STYLE = '<?xml-stylesheet type="text/css" href="/sitemap.css"?>'
 // Country pages have no per-page date of their own; they change when the
 // authored content does, so they inherit the date of that file's last commit.
 // gen-page-dates.mjs records it (a checkout mtime would be the deploy date, which
