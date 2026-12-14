@@ -117,6 +117,11 @@
   columns: 2;
   column-gap: 24px;
 }
+/* Unselected continents stay in the HTML (so crawlers can follow every
+   country link) but are never shown, whatever display .rows gets later. */
+.rows[hidden] {
+  display: none;
+}
 
 .row {
   display: flex;

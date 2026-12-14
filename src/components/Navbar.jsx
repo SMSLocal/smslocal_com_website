@@ -274,10 +274,16 @@ function ItemLink({ item, onNavigate }) {
 }
 
 // Sidebar-mega shared by Products and Solutions: a category rail + a body grid.
-function CategoryMega({ categories, activeKey, setActiveKey, onNavigate }) {
+//
+// Every category's links are rendered, with the inactive ones `hidden`, and the
+// menu itself is always in the document (see Navbar). Rendering only the open
+// menu's active category meant the static HTML — what crawlers read — had none
+// of the ~40 menu links on any page, and ten product/solution pages had no
+// crawlable inbound link at all. What a visitor sees is unchanged.
+function CategoryMega({ categories, activeKey, setActiveKey, onNavigate, hidden }) {
   const active = categories.find((c) => c.key === activeKey) ?? categories[0]
   return (
-    <div className="mega-menu-wrapper">
+    <div className="mega-menu-wrapper" hidden={hidden}>
       <div className="product-menu">
         <div className="product-menu-nav">
           <span className="product-menu-eyebrow">Explore</span>
@@ -297,24 +303,36 @@ function CategoryMega({ categories, activeKey, setActiveKey, onNavigate }) {
               </span>
             </button>
           ))}
-          <Link to={active.viewAllHref} className="view-all product-menu-viewall" onClick={onNavigate}>{active.viewAllLabel} →</Link>
+          {categories.map((cat) => (
+            <Link
+              key={cat.key}
+              to={cat.viewAllHref}
+              className="view-all product-menu-viewall"
+              onClick={onNavigate}
+              hidden={cat.key !== active.key}
+            >
+              {cat.viewAllLabel} →
+            </Link>
+          ))}
         </div>
 
-        <div className="product-menu-body">
-          <span className="product-menu-eyebrow">{active.label}</span>
-          <p className="product-menu-desc">{active.desc}</p>
-          <div className="product-menu-grid">
-            {active.items.map((item) => (
-              <Link key={item.t} to={item.href} className="product-grid-item" onClick={onNavigate}>
-                <span className="item-icon">{item.i}</span>
-                <span className="item-text">
-                  <span className="item-title">{item.t}</span>
-                  <span className="item-desc">{item.d}</span>
-                </span>
-              </Link>
-            ))}
+        {categories.map((cat) => (
+          <div key={cat.key} className="product-menu-body" hidden={cat.key !== active.key}>
+            <span className="product-menu-eyebrow">{cat.label}</span>
+            <p className="product-menu-desc">{cat.desc}</p>
+            <div className="product-menu-grid">
+              {cat.items.map((item) => (
+                <Link key={item.t} to={item.href} className="product-grid-item" onClick={onNavigate}>
+                  <span className="item-icon">{item.i}</span>
+                  <span className="item-text">
+                    <span className="item-title">{item.t}</span>
+                    <span className="item-desc">{item.d}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
-        </div>
+        ))}
       </div>
     </div>
   )
@@ -372,14 +390,13 @@ function Navbar() {
             <button type="button" className={triggerClass('products')} onClick={() => toggleMenu('products')} aria-haspopup="true" aria-expanded={openMenu === 'products'}>
               Products
             </button>
-            {openMenu === 'products' && (
-              <CategoryMega
-                categories={PRODUCT_CATEGORIES}
-                activeKey={activeProductCat}
-                setActiveKey={setActiveProductCat}
-                onNavigate={closeAll}
-              />
-            )}
+            <CategoryMega
+              categories={PRODUCT_CATEGORIES}
+              activeKey={activeProductCat}
+              setActiveKey={setActiveProductCat}
+              onNavigate={closeAll}
+              hidden={openMenu !== 'products'}
+            />
           </div>
 
           {/* Platform — simple grid dropdown */}
@@ -387,17 +404,15 @@ function Navbar() {
             <button type="button" className={triggerClass('platform')} onClick={() => toggleMenu('platform')} aria-haspopup="true" aria-expanded={openMenu === 'platform'}>
               Platform
             </button>
-            {openMenu === 'platform' && (
-              <div className="dropdown-wrapper">
-                <div className="dropdown dropdown--grid">
-                  <ul>
-                    {PLATFORM.map((item) => (
-                      <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
-                    ))}
-                  </ul>
-                </div>
+            <div className="dropdown-wrapper" hidden={openMenu !== 'platform'}>
+              <div className="dropdown dropdown--grid">
+                <ul>
+                  {PLATFORM.map((item) => (
+                    <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
+                  ))}
+                </ul>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Solutions — sidebar mega with 3 sub-divisions */}
@@ -405,14 +420,13 @@ function Navbar() {
             <button type="button" className={triggerClass('solutions')} onClick={() => toggleMenu('solutions')} aria-haspopup="true" aria-expanded={openMenu === 'solutions'}>
               Solutions
             </button>
-            {openMenu === 'solutions' && (
-              <CategoryMega
-                categories={SOLUTION_CATEGORIES}
-                activeKey={activeSolutionCat}
-                setActiveKey={setActiveSolutionCat}
-                onNavigate={closeAll}
-              />
-            )}
+            <CategoryMega
+              categories={SOLUTION_CATEGORIES}
+              activeKey={activeSolutionCat}
+              setActiveKey={setActiveSolutionCat}
+              onNavigate={closeAll}
+              hidden={openMenu !== 'solutions'}
+            />
           </div>
 
           {/* Developers — simple grid dropdown */}
@@ -420,17 +434,15 @@ function Navbar() {
             <button type="button" className={triggerClass('developers')} onClick={() => toggleMenu('developers')} aria-haspopup="true" aria-expanded={openMenu === 'developers'}>
               Developers
             </button>
-            {openMenu === 'developers' && (
-              <div className="dropdown-wrapper">
-                <div className="dropdown dropdown--grid">
-                  <ul>
-                    {DEVELOPERS.map((item) => (
-                      <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
-                    ))}
-                  </ul>
-                </div>
+            <div className="dropdown-wrapper" hidden={openMenu !== 'developers'}>
+              <div className="dropdown dropdown--grid">
+                <ul>
+                  {DEVELOPERS.map((item) => (
+                    <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
+                  ))}
+                </ul>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Resources — two-panel flyout (now includes Pricing) */}
@@ -438,28 +450,26 @@ function Navbar() {
             <button type="button" className={triggerClass('resources')} onClick={() => toggleMenu('resources')} aria-haspopup="true" aria-expanded={openMenu === 'resources'}>
               Resources
             </button>
-            {openMenu === 'resources' && (
-              <div className="dropdown-wrapper">
-                <div className="dropdown resources-mega">
-                  <div className="resources-mega-panel">
-                    <span className="resources-mega-eyebrow">Resources</span>
-                    <ul>
-                      {RESOURCES_LEFT.map((item) => (
-                        <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="resources-mega-panel">
-                    <span className="resources-mega-eyebrow">&nbsp;</span>
-                    <ul>
-                      {RESOURCES_RIGHT.map((item) => (
-                        <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
-                      ))}
-                    </ul>
-                  </div>
+            <div className="dropdown-wrapper" hidden={openMenu !== 'resources'}>
+              <div className="dropdown resources-mega">
+                <div className="resources-mega-panel">
+                  <span className="resources-mega-eyebrow">Resources</span>
+                  <ul>
+                    {RESOURCES_LEFT.map((item) => (
+                      <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="resources-mega-panel">
+                  <span className="resources-mega-eyebrow">&nbsp;</span>
+                  <ul>
+                    {RESOURCES_RIGHT.map((item) => (
+                      <li key={item.t}><ItemLink item={item} onNavigate={closeAll} /></li>
+                    ))}
+                  </ul>
                 </div>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Pricing — plain link (Company links now live in the footer only) */}

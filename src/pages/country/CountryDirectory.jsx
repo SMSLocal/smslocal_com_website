@@ -67,9 +67,17 @@ function CountryDirectory({ countries, published, defaultRegion = 'Asia' }) {
     return m
   }, [countries, matches])
 
+  // Every continent's list is rendered, not just the selected one: the others
+  // are in the HTML with `hidden`. Rendering only the selected continent left
+  // ~170 of the 228 country pages with no crawlable link from the hub, so the
+  // only way a crawler found them was the sitemap. Visitors see no difference.
+  const byRegion = useMemo(
+    () => new Map(CONTINENTS.map((r) => [r, countries.filter((c) => c.region === r)])),
+    [countries],
+  )
   // Searching shows hits from every continent at once; otherwise the pane
   // shows the selected one.
-  const list = matches ?? countries.filter((c) => c.region === region)
+  const list = matches ?? byRegion.get(region) ?? []
 
   return (
     <div className={styles.browser}>
@@ -115,14 +123,24 @@ function CountryDirectory({ countries, published, defaultRegion = 'Asia' }) {
         </nav>
 
         <div className={styles.pane}>
-          {list.length === 0 ? (
-            <p className={styles.empty}>No country matches “{query}”.</p>
+          {matches ? (
+            matches.length === 0 ? (
+              <p className={styles.empty}>No country matches “{query}”.</p>
+            ) : (
+              <div className={styles.rows}>
+                {matches.map((c) => (
+                  <Row key={c.slug} c={c} linked={published.has(c.slug)} />
+                ))}
+              </div>
+            )
           ) : (
-            <div className={styles.rows}>
-              {list.map((c) => (
-                <Row key={c.slug} c={c} linked={published.has(c.slug)} />
-              ))}
-            </div>
+            CONTINENTS.map((r) => (
+              <div key={r} className={styles.rows} hidden={r !== region}>
+                {(byRegion.get(r) ?? []).map((c) => (
+                  <Row key={c.slug} c={c} linked={published.has(c.slug)} />
+                ))}
+              </div>
+            ))
           )}
         </div>
       </div>
