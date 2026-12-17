@@ -11271,7 +11271,7 @@
     ]
    },
    {
-    "type": "h3",
+    "type": "h2",
     "text": "Key Takeaways",
     "anchor": "Key_Takeaways"
    },
@@ -35976,7 +35976,7 @@
     ]
    },
    {
-    "type": "h3",
+    "type": "h2",
     "text": "Key Takeaways",
     "anchor": "Key_Takeaways"
    },
@@ -43987,13 +43987,7 @@
      ],
      [
       "Tap From iCloud Backup, sign in, and choose the backup that has your messages. See ",
-      {
-       "a": "https://support.apple.com/en-us/118105",
-       "x": true,
-       "c": [
-        "Apple’s restore guide"
-       ]
-      },
+      "Apple’s restore guide (support.apple.com/en-us/118105)",
       "."
      ],
      [
@@ -74707,7 +74701,7 @@
     ]
    },
    {
-    "type": "h3",
+    "type": "h2",
     "text": "Key Takeaways",
     "anchor": "Key_Takeaways"
    },
