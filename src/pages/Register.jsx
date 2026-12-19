@@ -164,7 +164,7 @@ function Register() {
                 <IconGift />
                 <span>Free trial credit included</span>
               </div>
-              <p>No card required to get started — you can send your first SMS the moment this form is submitted.</p>
+              <p>No card required to get started. You can send your first SMS once your account is ready.</p>
             </div>
           </div>
         </div>

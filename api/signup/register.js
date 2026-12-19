@@ -56,7 +56,7 @@ export default async function handler(req, res) {
 
   const ip = getClientIp(req)
 
-  const pre = await checkSignupAllowed({ phone, ip })
+  const pre = await checkSignupAllowed({ phone, ip, email })
   if (!pre.success) {
     return res.status(400).json({ success: false, message: pre.message || 'Signup is not allowed right now.' })
   }
@@ -111,6 +111,14 @@ export default async function handler(req, res) {
   // unexpected reply). Send the details to the team so the signup is not lost.
   if (!apiResult?.id) {
     console.error('register: platform did not create the account:', failure || 'unexpected response')
+    // The team already has this signup: say so instead of emailing them again.
+    if (pre.waiting) {
+      return res.status(200).json({
+        success: true,
+        pending: true,
+        message: 'We already have your details. Our team will finish setting up your account and contact you shortly.',
+      })
+    }
     const handedOff = await sendEmail(
       ADMIN_EMAILS,
       'ACTION NEEDED: signup could not be completed automatically',
@@ -120,7 +128,7 @@ export default async function handler(req, res) {
     if (!handedOff) {
       return res.status(502).json({ success: false, message: 'Something went wrong. Please try again.' })
     }
-    await recordSignup({ phone, ip }).catch((err) => console.error('register: recordSignup failed:', err))
+    await recordSignup({ phone, ip, pendingEmail: email }).catch((err) => console.error('register: recordSignup failed:', err))
     return res.status(200).json({
       success: true,
       pending: true,

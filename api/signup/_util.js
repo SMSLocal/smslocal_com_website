@@ -107,11 +107,20 @@ async function kv(...args) {
 const MONTHLY_SIGNUP_LIMIT = 10
 const IP_COUNTER_TTL_SECONDS = 60 * 60 * 24 * 35 // ~35 days, covers a full month
 
-async function checkSignupAllowed({ phone, ip }) {
+// Stored against the phone number when the platform could not create the
+// account, so the same visitor trying again is not turned away.
+const pendingMarker = (email) => `pending:${String(email).toLowerCase()}`
+
+async function checkSignupAllowed({ phone, ip, email }) {
   const phoneKey = `signup:phone:${phone}`
-  const phoneExists = await kv('EXISTS', phoneKey)
-  if (phoneExists) {
-    return { success: false, message: 'Phone already exists!' }
+  const existing = await kv('GET', phoneKey)
+  if (existing) {
+    // A retry of a signup the team is still setting up by hand.
+    if (existing === pendingMarker(email)) return { success: true, waiting: true }
+    return {
+      success: false,
+      message: 'This phone number has already been used to sign up. If you have not received your login details, please contact us.',
+    }
   }
 
   if (ip) {
@@ -126,8 +135,8 @@ async function checkSignupAllowed({ phone, ip }) {
   return { success: true }
 }
 
-async function recordSignup({ phone, ip }) {
-  await kv('SET', `signup:phone:${phone}`, '1')
+async function recordSignup({ phone, ip, pendingEmail }) {
+  await kv('SET', `signup:phone:${phone}`, pendingEmail ? pendingMarker(pendingEmail) : '1')
   if (ip) {
     const month = new Date().toISOString().slice(0, 7)
     const ipKey = `signup:ip:${ip}:${month}`
