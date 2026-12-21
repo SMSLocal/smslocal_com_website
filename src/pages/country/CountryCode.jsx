@@ -165,22 +165,13 @@ function CountryCode() {
 
   const url = `${SITE_ORIGIN}/country-code/${c.slug}/`
 
-  // Translated into ru/pl/it/ar a title runs up to ~1.8x English length, so
-  // it has to leave headroom to land under Google's ~60-char cutoff. "Country
-  // Code" is the phrase people actually search for, so it is included wherever
-  // the whole label stays within 28 characters (165 of 195 countries, e.g.
-  // "Afghanistan Country Code +93"); longer names such as "Saint Vincent and
-  // the Grenadines" keep the short "Name +dial" form that was measured to fit.
-  const codeTitle = `${c.name} Country Code ${c.dial}`
-  const title = codeTitle.length <= 28 ? codeTitle : `${c.name} ${c.dial}`
+  // People search by the code itself ("+44 country code"), so the title leads
+  // with it. Long country names drop the "Country Code" words, because
+  // translated titles run longer and Google cuts them at about 60 characters.
+  const codeTitle = `${c.dial} Country Code: ${c.name}`
+  const title = codeTitle.length <= 34 ? codeTitle : `${c.dial}: ${c.name}`
 
-  // Tail deliberately doesn't repeat the country name (descHead already has
-  // it) and stays short — translated into ru/pl/fr/it this still runs up to
-  // 1.5x English length, so English has to leave that headroom to land under
-  // Google's ~160-char cutoff once translated. Verified against the live
-  // translate endpoint for the two longest country names on the site.
-  const descHead = `${c.name} country code is ${c.dial} (ISO ${c.iso2}).`
-  const description = `${descHead} Dialing format and SMS sender ID rules.`
+  const description = `${c.dial} is the country code for ${c.name} (ISO ${c.iso2}). See how to dial it and the SMS sender ID rules.`
   const related = relatedCountries(c.slug)
   const v = variantOf(c.slug)
 
