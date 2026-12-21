@@ -1645,6 +1645,56 @@
       "permanent": true
     },
     {
+      "source": "/products/long-numbers/",
+      "destination": "/products/channels/did/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/products/long-numbers/",
+      "destination": "/:lang/products/channels/did/",
+      "permanent": true
+    },
+    {
+      "source": "/products/voice-otp/",
+      "destination": "/solutions/use-case/otp-authentication/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/products/voice-otp/",
+      "destination": "/:lang/solutions/use-case/otp-authentication/",
+      "permanent": true
+    },
+    {
+      "source": "/resources-and-regulations/",
+      "destination": "/resources/guides/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/resources-and-regulations/",
+      "destination": "/:lang/resources/guides/",
+      "permanent": true
+    },
+    {
+      "source": "/usa-landing-page/",
+      "destination": "/country-code/usa/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/usa-landing-page/",
+      "destination": "/:lang/country-code/usa/",
+      "permanent": true
+    },
+    {
+      "source": "/send/",
+      "destination": "/tools/send-text/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|fr|de|it|pt|nl|pl|ru|tr|ar|hi|zh|ja|ko|vi|id|th|sv|uk)/send/",
+      "destination": "/:lang/tools/send-text/",
+      "permanent": true
+    },
+    {
       "source": "/tools/",
       "destination": "/resources/tools/",
       "permanent": true
