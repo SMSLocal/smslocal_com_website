@@ -41777,15 +41777,7 @@
    {
     "type": "p",
     "rich": [
-     "Failure to follow legal and compliance regulations can result in significant penalties. Alongside meeting these requirements, businesses should strengthen their security controls through established cybersecurity and ",
-     {
-      "a": "https://www.oneleet.com/frameworks/soc-2",
-      "x": true,
-      "c": [
-       "compliance frameworks"
-      ]
-     },
-     "."
+     "Failure to follow legal and compliance regulations can result in significant penalties."
     ]
    },
    {
@@ -41815,6 +41807,20 @@
       },
       " access, which can disrupt your business’s messaging system."
      ]
+    ]
+   },
+   {
+    "type": "p",
+    "rich": [
+     "Alongside meeting these requirements, businesses should strengthen their security controls through established cybersecurity and ",
+     {
+      "a": "https://www.oneleet.com/frameworks/soc-2",
+      "x": true,
+      "c": [
+       "compliance frameworks"
+      ]
+     },
+     "."
     ]
    },
    {
