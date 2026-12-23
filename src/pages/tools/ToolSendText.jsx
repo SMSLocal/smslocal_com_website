@@ -14,6 +14,10 @@ const STEPS = [
 
 const FAQS = [
   {
+    q: 'How can I send free SMS online to a mobile?',
+    a: 'Enter your name and email, choose the country code, type the mobile number and click "Send message". The free test SMS is sent from your browser, so you do not need a phone or an app.',
+  },
+  {
     q: 'Is the free SMS test really free?',
     a: 'Yes. Sending the test message costs you nothing and needs no account or credit card. It exists so you can see SMSLocal delivery to your own country and network before you sign up.',
   },
@@ -47,15 +51,15 @@ function ToolSendText() {
   return (
     <>
       <Seo
-        title="Free SMS - Send Text Online Worldwide"
-        description="Send a free test SMS online to any country, including India, the US and Canada. No registration or app needed. Try SMSLocal delivery in seconds."
+        title="Send Free SMS Online to Any Mobile Number"
+        description="Send free SMS online to a mobile number in any country. Send a free test SMS from your browser: no registration, no app and no phone plan needed."
       />
       <section className="section contact-hero-section">
         <div className="container contact-hero-grid">
           <div className="contact-hero-content">
             <span className="contact-hero-eyebrow">Free SMS tool</span>
             <h1 className="contact-hero-title">
-              Free SMS – Send text online <span className="grad-word">worldwide</span>
+              Send free SMS online <span className="grad-word">worldwide</span>
             </h1>
             <p className="contact-hero-sub">
               Send a free test text message to a mobile number in any country, straight from your browser. No
@@ -73,11 +77,31 @@ function ToolSendText() {
 
       <section className="section section-alt">
         <div className="container tool-content">
-          <h2>Send text messages online, free and easy</h2>
+          <h2>Send free SMS online to a mobile number</h2>
           <p>
             International SMS from a mobile plan can be expensive, and you can't always try a messaging provider before
             you pay. This free tool sends a real SMS from the SMSLocal platform to the number you choose, so you can
             check delivery to your country and network in seconds.
+          </p>
+
+          <h2>How to send SMS online for free</h2>
+          <p>
+            To send a free SMS from this page, choose the country code, type the mobile number and click "Send
+            message". You don't need a SIM card, a phone plan or an app, and the person receiving it doesn't need
+            internet access. The free send uses one fixed test message. To write your own SMS, create an SMSLocal
+            account.
+          </p>
+
+          <h2>Why a free SMS may not arrive</h2>
+          <ul>
+            <li><strong>Wrong country code:</strong> pick the country where the number is registered.</li>
+            <li><strong>Extra leading zero:</strong> leave out the zero used for local calls.</li>
+            <li><strong>Landline number:</strong> many landlines can't receive text messages.</li>
+            <li><strong>Network filtering:</strong> some carriers block or delay messages from online senders.</li>
+          </ul>
+          <p>
+            Not sure what kind of number you have? Check it with the <Link to="/tools/carrier-lookup/">free carrier
+            lookup</Link> first.
           </p>
 
           <h2>What is "send text online"?</h2>
